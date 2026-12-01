@@ -1,12 +1,25 @@
 {
-  "version": "20261027.0056",
-  "generatedAt": "2026-10-27T00:56:56.507Z",
+  "version": "20261201.0052",
+  "generatedAt": "2026-12-01T00:52:53.001Z",
   "source": "https://webzine.daesoon.org/",
   "category": "철학과의 만남",
   "categoryId": "cat-6db0fe1c",
-  "articleCount": 34,
-  "latestIssueNo": 304,
+  "articleCount": 35,
+  "latestIssueNo": 312,
   "articles": [
+    {
+      "id": "w356-b10874-m5800",
+      "issueNo": 312,
+      "issueLabel": "312호",
+      "issueDateLabel": "대순156년(2026) 12월",
+      "webzineId": 356,
+      "order": 25,
+      "category": "철학과의 만남",
+      "title": "서구 근대 철학의 ‘자연 정복’ 담론",
+      "author": "",
+      "summary": "서구 근대 철학의 ‘자연 정복’ 담론_ 교무부 이호열 오늘날 기후 위기와 생태계 파괴는 단순한 과학자들의 경고를 넘어, 우리의 일상과 문명이 그대로 지속할 수 있을지 의문을 던지게 하는 현실의 문제로 다가왔다. 이러한 문제에 대하여 그동안 산업화에 따...",
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=356&menu_no=5800&bno=10874&page=1"
+    },
     {
       "id": "w348-b10657-m5708",
       "issueNo": 304,

@@ -1,8 +1,18 @@
 {
-  "version": "20261027.0056",
-  "generatedAt": "2026-10-27T00:56:55.639Z",
+  "version": "20261201.0052",
+  "generatedAt": "2026-12-01T00:52:52.226Z",
   "source": "https://webzine.daesoon.org/",
   "issues": [
+    {
+      "webzineId": 356,
+      "issueNo": 312,
+      "issueLabel": "312호",
+      "dateLabel": "대순156년(2026) 12월",
+      "coverUrl": "https://file.daesoon.org/webzine/cover/heoho312_cover.jpg",
+      "pdfUrl": "",
+      "articleCount": 29,
+      "filePath": "issues/311-320/312.json"
+    },
     {
       "webzineId": 355,
       "issueNo": 311,

@@ -1,12 +1,25 @@
 {
-  "version": "20261027.0056",
-  "generatedAt": "2026-10-27T00:56:56.502Z",
+  "version": "20261201.0052",
+  "generatedAt": "2026-12-01T00:52:52.987Z",
   "source": "https://webzine.daesoon.org/",
   "category": "생각이 있는 풍경",
   "categoryId": "cat-429aafe1",
-  "articleCount": 81,
-  "latestIssueNo": 309,
+  "articleCount": 82,
+  "latestIssueNo": 312,
   "articles": [
+    {
+      "id": "w356-b10872-m5798",
+      "issueNo": 312,
+      "issueLabel": "312호",
+      "issueDateLabel": "대순156년(2026) 12월",
+      "webzineId": 356,
+      "order": 23,
+      "category": "생각이 있는 풍경",
+      "title": "서리 속에서 피어나는 국화의 향기",
+      "author": "",
+      "summary": "서리 속에서 피어나는 국화의 향기_ 교무부 이정만 가을이 깊어지는 계절이 되면 도장 곳곳에서 국화(菊花)를 볼 수 있다. 다양한 색의 국화 가운데 특히 노란 꽃을 피우는 황국(黃菊)이 눈에 띈다. 도인들의 정성 어린 손길로 가꾼 국화를 바라보면, 예부...",
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=356&menu_no=5798&bno=10872&page=1"
+    },
     {
       "id": "w353-b10786-m5763",
       "issueNo": 309,

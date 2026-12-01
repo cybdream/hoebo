@@ -1,12 +1,25 @@
 {
-  "version": "20261027.0056",
-  "generatedAt": "2026-10-27T00:56:56.487Z",
+  "version": "20261201.0052",
+  "generatedAt": "2026-12-01T00:52:52.990Z",
   "source": "https://webzine.daesoon.org/",
   "category": "전경 속 이야기",
   "categoryId": "cat-7059d749",
-  "articleCount": 38,
-  "latestIssueNo": 311,
+  "articleCount": 39,
+  "latestIssueNo": 312,
   "articles": [
+    {
+      "id": "w356-b10866-m5793",
+      "issueNo": 312,
+      "issueLabel": "312호",
+      "issueDateLabel": "대순156년(2026) 12월",
+      "webzineId": 356,
+      "order": 17,
+      "category": "전경 속 이야기",
+      "title": "김경학이 상제님께서 곧 미륵이심을 깨닫다",
+      "author": "",
+      "summary": "김경학이 상제님께서 곧 미륵이심을 깨닫다_ 교무부 임정화 김경학의 여덟 살 난 아들이 병들어 여러 날 일어나지 못하거늘 상제께서 병실에 들어가 보시고 “일어나지 않으니 그런 법이 어디에 있느냐. 빨리 일어나라” 하시니 곧 병이 나았도다. (제생 28절...",
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=356&menu_no=5793&bno=10866&page=1"
+    },
     {
       "id": "w355-b10834-m5782",
       "issueNo": 311,

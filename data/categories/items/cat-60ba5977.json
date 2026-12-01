@@ -1,12 +1,38 @@
 {
-  "version": "20261027.0056",
-  "generatedAt": "2026-10-27T00:56:56.477Z",
+  "version": "20261201.0052",
+  "generatedAt": "2026-12-01T00:52:52.983Z",
   "source": "https://webzine.daesoon.org/",
   "category": "나누고 싶은 이야기",
   "categoryId": "cat-60ba5977",
-  "articleCount": 299,
-  "latestIssueNo": 311,
+  "articleCount": 301,
+  "latestIssueNo": 312,
   "articles": [
+    {
+      "id": "w356-b10877-m5802",
+      "issueNo": 312,
+      "issueLabel": "312호",
+      "issueDateLabel": "대순156년(2026) 12월",
+      "webzineId": 356,
+      "order": 27,
+      "category": "나누고 싶은 이야기",
+      "title": "스물네 살 철없던 새색시에서",
+      "author": "",
+      "summary": "스물네 살 철없던 새색시에서_ 영덕8 방면 선무 김광숙 1983년 내 나이 24살, 세상 물정도 모르는 철없던 새색시였다. 대구 수성구 상동 아홉 가구가 세 들어 사는 집으로 이사하게 되었고, 그저 눈인사만 하는 정도의 이웃인 선각을 만나게 되었다. ...",
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=356&menu_no=5802&bno=10877&page=1"
+    },
+    {
+      "id": "w356-b10878-m5802",
+      "issueNo": 312,
+      "issueLabel": "312호",
+      "issueDateLabel": "대순156년(2026) 12월",
+      "webzineId": 356,
+      "order": 28,
+      "category": "나누고 싶은 이야기",
+      "title": "봄… 다시 설렘",
+      "author": "",
+      "summary": "봄… 다시 설렘_ 자양 57 방면 교감 김정순(대순종학과 4학년) 포근한 날이 계속되던 입춘 무렵, 갑자기 찾아온 한파에 춘래불사춘(春來不似春)을 실감하며 5박 6일간의 수호를 하게 되었다. 수호 초소가 있는 B동 앞 화단에는 하얀 목련 두 그루와 자...",
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=356&menu_no=5802&bno=10878&page=2"
+    },
     {
       "id": "w355-b10841-m5789",
       "issueNo": 311,

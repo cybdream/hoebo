@@ -1,71 +1,106 @@
 {
-  "version": "20261027.0056",
-  "generatedAt": "2026-10-27T00:56:56.838Z",
+  "version": "20261201.0052",
+  "generatedAt": "2026-12-01T00:52:53.105Z",
   "source": "https://webzine.daesoon.org/",
-  "totalCategories": 609,
+  "totalCategories": 610,
   "categories": [
+    {
+      "category": "기획 연재",
+      "categoryId": "cat-06d353c4",
+      "articleCount": 6,
+      "latestIssueNo": 312,
+      "filePath": "categories/items/cat-06d353c4.json"
+    },
+    {
+      "category": "나누고 싶은 이야기",
+      "categoryId": "cat-60ba5977",
+      "articleCount": 301,
+      "latestIssueNo": 312,
+      "filePath": "categories/items/cat-60ba5977.json"
+    },
+    {
+      "category": "대순광장",
+      "categoryId": "cat-1943d1cd",
+      "articleCount": 198,
+      "latestIssueNo": 312,
+      "filePath": "categories/items/cat-1943d1cd.json"
+    },
+    {
+      "category": "대순청소년 겨울캠프 일정 안내",
+      "categoryId": "cat-9c5fe4fd",
+      "articleCount": 1,
+      "latestIssueNo": 312,
+      "filePath": "categories/items/cat-9c5fe4fd.json"
+    },
+    {
+      "category": "대순포커스",
+      "categoryId": "cat-40401c55",
+      "articleCount": 34,
+      "latestIssueNo": 312,
+      "filePath": "categories/items/cat-40401c55.json"
+    },
+    {
+      "category": "도전님 훈시",
+      "categoryId": "cat-6df5b8e9",
+      "articleCount": 259,
+      "latestIssueNo": 312,
+      "filePath": "categories/items/cat-6df5b8e9.json"
+    },
+    {
+      "category": "생각이 있는 풍경",
+      "categoryId": "cat-429aafe1",
+      "articleCount": 82,
+      "latestIssueNo": 312,
+      "filePath": "categories/items/cat-429aafe1.json"
+    },
+    {
+      "category": "알립니다",
+      "categoryId": "cat-554b8e98",
+      "articleCount": 865,
+      "latestIssueNo": 312,
+      "filePath": "categories/items/cat-554b8e98.json"
+    },
+    {
+      "category": "울타리",
+      "categoryId": "cat-0a506fb1",
+      "articleCount": 49,
+      "latestIssueNo": 312,
+      "filePath": "categories/items/cat-0a506fb1.json"
+    },
+    {
+      "category": "전경 성구",
+      "categoryId": "cat-4d54fa61",
+      "articleCount": 79,
+      "latestIssueNo": 312,
+      "filePath": "categories/items/cat-4d54fa61.json"
+    },
+    {
+      "category": "전경 속 이야기",
+      "categoryId": "cat-7059d749",
+      "articleCount": 39,
+      "latestIssueNo": 312,
+      "filePath": "categories/items/cat-7059d749.json"
+    },
+    {
+      "category": "종단소식",
+      "categoryId": "cat-5f5fb719",
+      "articleCount": 3230,
+      "latestIssueNo": 312,
+      "filePath": "categories/items/cat-5f5fb719.json"
+    },
+    {
+      "category": "철학과의 만남",
+      "categoryId": "cat-6db0fe1c",
+      "articleCount": 35,
+      "latestIssueNo": 312,
+      "filePath": "categories/items/cat-6db0fe1c.json"
+    },
     {
       "category": "고전 에세이",
       "categoryId": "cat-58e956dd",
       "articleCount": 23,
       "latestIssueNo": 311,
       "filePath": "categories/items/cat-58e956dd.json"
-    },
-    {
-      "category": "나누고 싶은 이야기",
-      "categoryId": "cat-60ba5977",
-      "articleCount": 299,
-      "latestIssueNo": 311,
-      "filePath": "categories/items/cat-60ba5977.json"
-    },
-    {
-      "category": "대순광장",
-      "categoryId": "cat-1943d1cd",
-      "articleCount": 197,
-      "latestIssueNo": 311,
-      "filePath": "categories/items/cat-1943d1cd.json"
-    },
-    {
-      "category": "대순포커스",
-      "categoryId": "cat-40401c55",
-      "articleCount": 33,
-      "latestIssueNo": 311,
-      "filePath": "categories/items/cat-40401c55.json"
-    },
-    {
-      "category": "도전님 훈시",
-      "categoryId": "cat-6df5b8e9",
-      "articleCount": 258,
-      "latestIssueNo": 311,
-      "filePath": "categories/items/cat-6df5b8e9.json"
-    },
-    {
-      "category": "알립니다",
-      "categoryId": "cat-554b8e98",
-      "articleCount": 864,
-      "latestIssueNo": 311,
-      "filePath": "categories/items/cat-554b8e98.json"
-    },
-    {
-      "category": "울타리",
-      "categoryId": "cat-0a506fb1",
-      "articleCount": 47,
-      "latestIssueNo": 311,
-      "filePath": "categories/items/cat-0a506fb1.json"
-    },
-    {
-      "category": "전경 성구",
-      "categoryId": "cat-4d54fa61",
-      "articleCount": 78,
-      "latestIssueNo": 311,
-      "filePath": "categories/items/cat-4d54fa61.json"
-    },
-    {
-      "category": "전경 속 이야기",
-      "categoryId": "cat-7059d749",
-      "articleCount": 38,
-      "latestIssueNo": 311,
-      "filePath": "categories/items/cat-7059d749.json"
     },
     {
       "category": "제37회 대순청소년 겨울캠프",
@@ -75,25 +110,11 @@
       "filePath": "categories/items/cat-1b728c3c.json"
     },
     {
-      "category": "종단소식",
-      "categoryId": "cat-5f5fb719",
-      "articleCount": 3215,
-      "latestIssueNo": 311,
-      "filePath": "categories/items/cat-5f5fb719.json"
-    },
-    {
       "category": "참관기",
       "categoryId": "cat-0a71a9ed",
       "articleCount": 7,
       "latestIssueNo": 311,
       "filePath": "categories/items/cat-0a71a9ed.json"
-    },
-    {
-      "category": "기획 연재",
-      "categoryId": "cat-06d353c4",
-      "articleCount": 5,
-      "latestIssueNo": 310,
-      "filePath": "categories/items/cat-06d353c4.json"
     },
     {
       "category": "대순문예",
@@ -108,13 +129,6 @@
       "articleCount": 28,
       "latestIssueNo": 310,
       "filePath": "categories/items/cat-193630fd.json"
-    },
-    {
-      "category": "생각이 있는 풍경",
-      "categoryId": "cat-429aafe1",
-      "articleCount": 81,
-      "latestIssueNo": 309,
-      "filePath": "categories/items/cat-429aafe1.json"
     },
     {
       "category": "종단 역사",
@@ -213,13 +227,6 @@
       "articleCount": 76,
       "latestIssueNo": 304,
       "filePath": "categories/items/cat-19367d59.json"
-    },
-    {
-      "category": "철학과의 만남",
-      "categoryId": "cat-6db0fe1c",
-      "articleCount": 34,
-      "latestIssueNo": 304,
-      "filePath": "categories/items/cat-6db0fe1c.json"
     },
     {
       "category": "기자 수첩",

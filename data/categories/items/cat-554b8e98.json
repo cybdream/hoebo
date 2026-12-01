@@ -1,12 +1,25 @@
 {
-  "version": "20261027.0056",
-  "generatedAt": "2026-10-27T00:56:56.483Z",
+  "version": "20261201.0052",
+  "generatedAt": "2026-12-01T00:52:52.987Z",
   "source": "https://webzine.daesoon.org/",
   "category": "알립니다",
   "categoryId": "cat-554b8e98",
-  "articleCount": 864,
-  "latestIssueNo": 311,
+  "articleCount": 865,
+  "latestIssueNo": 312,
   "articles": [
+    {
+      "id": "w356-b10879-m5803",
+      "issueNo": 312,
+      "issueLabel": "312호",
+      "issueDateLabel": "대순156년(2026) 12월",
+      "webzineId": 356,
+      "order": 29,
+      "category": "알립니다",
+      "title": "박물관 카페 OPEN",
+      "author": "",
+      "summary": "박물관 카페 OPEN",
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=356&menu_no=5803&bno=10879&page=1"
+    },
     {
       "id": "w355-b10845-m5790",
       "issueNo": 311,

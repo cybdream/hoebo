@@ -1,12 +1,25 @@
 {
-  "version": "20261027.0056",
-  "generatedAt": "2026-10-27T00:56:56.481Z",
+  "version": "20261201.0052",
+  "generatedAt": "2026-12-01T00:52:52.986Z",
   "source": "https://webzine.daesoon.org/",
   "category": "도전님 훈시",
   "categoryId": "cat-6df5b8e9",
-  "articleCount": 258,
-  "latestIssueNo": 311,
+  "articleCount": 259,
+  "latestIssueNo": 312,
   "articles": [
+    {
+      "id": "w356-b10850-m5791",
+      "issueNo": 312,
+      "issueLabel": "312호",
+      "issueDateLabel": "대순156년(2026) 12월",
+      "webzineId": 356,
+      "order": 1,
+      "category": "도전님 훈시",
+      "title": "우리의 진리를 바르게 인식하고 실천해 나가야 한다",
+      "author": "1992. 2. 8(음 1. 5)",
+      "summary": "도전님 훈시_우리의 진리를 바르게 인식하고 실천해 나가야 한다 그전에 대순을 잘 모를 때하고 지금은 완전히 다릅니다. 잘 알기 때문에 도인들의 말이나 행동 등 여러 가지 것을 조심해야 합니다. 더 어렵습니다. 학교도 세워졌기에 더 어렵습니다. 쉽게 말...",
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=356&menu_no=5791&bno=10850&page=1"
+    },
     {
       "id": "w355-b10818-m5779",
       "issueNo": 311,

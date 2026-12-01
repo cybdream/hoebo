@@ -1,12 +1,38 @@
 {
-  "version": "20261027.0056",
-  "generatedAt": "2026-10-27T00:56:56.486Z",
+  "version": "20261201.0052",
+  "generatedAt": "2026-12-01T00:52:52.989Z",
   "source": "https://webzine.daesoon.org/",
   "category": "울타리",
   "categoryId": "cat-0a506fb1",
-  "articleCount": 47,
-  "latestIssueNo": 311,
+  "articleCount": 49,
+  "latestIssueNo": 312,
   "articles": [
+    {
+      "id": "w356-b10869-m5796",
+      "issueNo": 312,
+      "issueLabel": "312호",
+      "issueDateLabel": "대순156년(2026) 12월",
+      "webzineId": 356,
+      "order": 20,
+      "category": "울타리",
+      "title": "대진고등학교, 입시 너머에서 재능을 발굴하다",
+      "author": "",
+      "summary": "대진고등학교, 입시 너머에서 재능을 발굴하다_ 출판팀 ▲ 수상작 ‘측면 발광 신호 기능이 있는 무전원 보행 신호등 갓’ 과학기술정보통신부가 주최하고 국립중앙과학관과 동아일보가 공동 주관해 7월부터 10월까지 진행한 제47회 전국학생과학발명품경진대회에서...",
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=356&menu_no=5796&bno=10869&page=1"
+    },
+    {
+      "id": "w356-b10870-m5796",
+      "issueNo": 312,
+      "issueLabel": "312호",
+      "issueDateLabel": "대순156년(2026) 12월",
+      "webzineId": 356,
+      "order": 21,
+      "category": "울타리",
+      "title": "대진여자고등학교의 행복한 하모니 ‘대진마을 음악회’",
+      "author": "출판팀",
+      "summary": "대진여자고등학교의 행복한 하모니 ‘대진마을 음악회’ 출판팀 11월 7일 대진여자고등학교가 서울특별시 노원구 노원문화예술회관에서 ‘노원구민과 함께하는 대진마을 음악회’를 개최했다. 음악회에서는 노원구민과 학부모, 대진여고 졸업생과 퇴직 교사가 초청되어 ...",
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=356&menu_no=5796&bno=10870&page=2"
+    },
     {
       "id": "w355-b10835-m5783",
       "issueNo": 311,

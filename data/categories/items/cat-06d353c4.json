@@ -1,12 +1,25 @@
 {
-  "version": "20261027.0056",
-  "generatedAt": "2026-10-27T00:56:56.500Z",
+  "version": "20261201.0052",
+  "generatedAt": "2026-12-01T00:52:52.982Z",
   "source": "https://webzine.daesoon.org/",
   "category": "기획 연재",
   "categoryId": "cat-06d353c4",
-  "articleCount": 5,
-  "latestIssueNo": 310,
+  "articleCount": 6,
+  "latestIssueNo": 312,
   "articles": [
+    {
+      "id": "w356-b10873-m5799",
+      "issueNo": 312,
+      "issueLabel": "312호",
+      "issueDateLabel": "대순156년(2026) 12월",
+      "webzineId": 356,
+      "order": 24,
+      "category": "기획 연재",
+      "title": "다시 보는 대순회보 부록 편 《대순회보》의 이모저모",
+      "author": "출판팀 최정훈",
+      "summary": "다시 보는 대순회보 부록 편 《대순회보》의 이모저모 출판팀 최정훈 부록 편은 1983년 7월 창간호부터 지금까지 43년간의 《대순회보》 역사 속에서 무심히 지나쳐 온 것들에 관해 이야기하려 한다. 《대순회보》를 잠시 대신해 준 《대순소식》 《대순회보》...",
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=356&menu_no=5799&bno=10873&page=1"
+    },
     {
       "id": "w354-b10810-m5773",
       "issueNo": 310,

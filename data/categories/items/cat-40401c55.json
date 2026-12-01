@@ -1,12 +1,25 @@
 {
-  "version": "20261027.0056",
-  "generatedAt": "2026-10-27T00:56:56.480Z",
+  "version": "20261201.0052",
+  "generatedAt": "2026-12-01T00:52:52.986Z",
   "source": "https://webzine.daesoon.org/",
   "category": "대순포커스",
   "categoryId": "cat-40401c55",
-  "articleCount": 33,
-  "latestIssueNo": 311,
+  "articleCount": 34,
+  "latestIssueNo": 312,
   "articles": [
+    {
+      "id": "w356-b10867-m5794",
+      "issueNo": 312,
+      "issueLabel": "312호",
+      "issueDateLabel": "대순156년(2026) 12월",
+      "webzineId": 356,
+      "order": 18,
+      "category": "대순포커스",
+      "title": "오오모토, 친환경 농업 현장을 방문하다",
+      "author": "",
+      "summary": "오오모토, 친환경 농업 현장을 방문하다_ 출판팀 이공균 10월 11일 일본 교단 오오모토(大本)에서 대순진리회 여주본부도장을 찾았다. 오오모토 가메오카본부 유타 야마다(山田歌) 본부장과 오오모토 평화연구소 야노 히로미(矢野裕己) 수석연구원 포함 총 5...",
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=356&menu_no=5794&bno=10867&page=1"
+    },
     {
       "id": "w355-b10833-m5781",
       "issueNo": 311,

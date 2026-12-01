@@ -1,12 +1,25 @@
 {
-  "version": "20261027.0056",
-  "generatedAt": "2026-10-27T00:56:56.487Z",
+  "version": "20261201.0052",
+  "generatedAt": "2026-12-01T00:52:52.990Z",
   "source": "https://webzine.daesoon.org/",
   "category": "전경 성구",
   "categoryId": "cat-4d54fa61",
-  "articleCount": 78,
-  "latestIssueNo": 311,
+  "articleCount": 79,
+  "latestIssueNo": 312,
   "articles": [
+    {
+      "id": "w356-b10871-m5797",
+      "issueNo": 312,
+      "issueLabel": "312호",
+      "issueDateLabel": "대순156년(2026) 12월",
+      "webzineId": 356,
+      "order": 22,
+      "category": "전경 성구",
+      "title": "행록 3장 47절, 율곡의 율시(律詩)",
+      "author": "",
+      "summary": "행록 3장 47절, 율곡의 율시(律詩)_ 교무부 최정락 상제께서 정미년 十월 어느 날 경석에게 돈 三十냥을 준비하게 하신 후 “이것은 너를 위하여 하는 일이라” 하시면서 어떤 법을 베푸시고 溪分洙泗派 峰秀武夷山 襟懷開霽月 談笑止狂瀾 活計經千卷 行裝屋數...",
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=356&menu_no=5797&bno=10871&page=1"
+    },
     {
       "id": "w355-b10836-m5784",
       "issueNo": 311,
