@@ -16,10 +16,25 @@ export function createViewController(deps) {
     setMobileIssuePanelOpen,
     scrollReaderIntoViewIfMobile,
     resetArticleScrollPosition,
-    updateQuickNavVisibility,
-    escapeHtml,
-    escapeAttribute
+    updateQuickNavVisibility
   } = deps;
+
+  // KO: HTML 텍스트를 안전하게 이스케이프합니다.
+  // EN: Escape text for safe HTML rendering.
+  function escapeHtml(value) {
+    return String(value ?? "")
+      .replaceAll("&", "&amp;")
+      .replaceAll("<", "&lt;")
+      .replaceAll(">", "&gt;")
+      .replaceAll('"', "&quot;")
+      .replaceAll("'", "&#39;");
+  }
+
+  // KO: 속성 값에 사용할 텍스트를 안전하게 이스케이프합니다.
+  // EN: Escape text for safe HTML attribute usage.
+  function escapeAttribute(value) {
+    return escapeHtml(value);
+  }
 
   // KO: 호수별 상단 네비게이션 표시 여부를 갱신합니다.
   // EN: Update visibility for the issue navigation bar.

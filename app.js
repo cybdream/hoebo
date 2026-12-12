@@ -96,9 +96,7 @@ viewController = createViewController({
   setMobileIssuePanelOpen,
   scrollReaderIntoViewIfMobile,
   resetArticleScrollPosition,
-  updateQuickNavVisibility,
-  escapeHtml,
-  escapeAttribute
+  updateQuickNavVisibility
 });
 
 boot();
