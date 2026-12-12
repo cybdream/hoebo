@@ -99,11 +99,13 @@ export function createDataController(deps) {
 
   // KO: 호수 모드/코너 모드를 전환하고 화면 상태를 맞춥니다.
   // EN: Switch between issue and corner modes and align UI state.
-  function switchViewMode(mode) {
+  // KO: preset으로 진입할 코너/기사를 미리 지정할 수 있습니다(공유 링크 복원용).
+  // EN: preset can pre-select a corner/article (used when restoring a shared link).
+  function switchViewMode(mode, preset = {}) {
     if (state.viewMode === mode) return;
     state.viewMode = mode;
-    state.selectedCorner = "";
-    state.selectedArticleId = null;
+    state.selectedCorner = preset.corner || "";
+    state.selectedArticleId = preset.articleId || null;
 
     if (el.cornerFilterField) {
       el.cornerFilterField.hidden = mode !== "corner";
@@ -152,7 +154,7 @@ export function createDataController(deps) {
   // EN: Prepare default corner and list data when entering corner mode.
   async function initializeCornerMode() {
     await loadCategoryIndex();
-    if (!state.selectedCorner) {
+    if (!state.selectedCorner || !getCornerCategories().includes(state.selectedCorner)) {
       state.selectedCorner = getDefaultCorner();
     }
     await ensureSelectedCornerLoaded();

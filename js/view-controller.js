@@ -16,7 +16,8 @@ export function createViewController(deps) {
     setMobileIssuePanelOpen,
     scrollReaderIntoViewIfMobile,
     resetArticleScrollPosition,
-    updateQuickNavVisibility
+    updateQuickNavVisibility,
+    syncLocation
   } = deps;
 
   // KO: HTML 텍스트를 안전하게 이스케이프합니다.
@@ -160,11 +161,17 @@ export function createViewController(deps) {
     el.heroMeta.textContent = `${issueCount}개 호, 총 ${totalArticles}개 기사 · 마지막 생성 ${generatedAt}`;
   }
 
+  // KO: "대순148년(2018) 11월"을 "2018년 11월"로 줄여 좁은 선택 상자에서도 잘리지 않게 합니다.
+  // EN: Shorten "대순148년(2018) 11월" to "2018년 11월" so it fits the narrow selector.
+  function shortDateLabel(label) {
+    return String(label || "").replace(/^대순\d+년\s*\((\d{4})\)\s*/, "$1년 ");
+  }
+
   // KO: 호수 선택 박스와 이전/다음 이동을 표시합니다.
   // EN: Render the issue selector and previous/next navigation.
   function renderIssueNav() {
     el.issueSelect.innerHTML = state.issues
-      .map((issue) => `<option value="${escapeAttribute(String(issue.webzineId))}"${String(issue.webzineId) === state.selectedIssueId ? " selected" : ""}>${escapeHtml(issue.issueLabel)} · ${escapeHtml(issue.dateLabel)}</option>`)
+      .map((issue) => `<option value="${escapeAttribute(String(issue.webzineId))}"${String(issue.webzineId) === state.selectedIssueId ? " selected" : ""}>${escapeHtml(issue.issueLabel)} · ${escapeHtml(shortDateLabel(issue.dateLabel))}</option>`)
       .join("");
 
     const idx = state.issues.findIndex((i) => String(i.webzineId) === state.selectedIssueId);
@@ -533,6 +540,7 @@ export function createViewController(deps) {
 
     state.lastRenderedArticleId = article.id;
     state.hasRenderedArticle = true;
+    syncLocation?.();
     updateQuickNavVisibilityInternal();
   }
 

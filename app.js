@@ -38,6 +38,7 @@ const el = {
   articleAuthor: document.querySelector("#articleAuthor"),
   articleBody: document.querySelector("#articleBody"),
   articleSourceLink: document.querySelector("#articleSourceLink"),
+  articleCopyLinkBtn: document.querySelector("#articleCopyLinkBtn"),
   issuePdfLink: document.querySelector("#issuePdfLink"),
   searchInput: document.querySelector("#searchInput"),
   categorySelect: document.querySelector("#categorySelect"),
@@ -97,7 +98,8 @@ viewController = createViewController({
   setMobileIssuePanelOpen,
   scrollReaderIntoViewIfMobile,
   resetArticleScrollPosition,
-  updateQuickNavVisibility
+  updateQuickNavVisibility,
+  syncLocation
 });
 
 boot();
@@ -105,6 +107,9 @@ boot();
 // [KO] 앱 초기 렌더 흐름을 실행하고 기본 화면 상태를 구성합니다.
 // [EN] Runs initial app bootstrap flow and sets up the default screen state.
 async function boot() {
+  // KO: 다른 렌더링이 주소를 바꾸기 전에 공유 링크(#a=기사ID&c=코너)를 먼저 읽어 둡니다.
+  // EN: Read the shared-link hash (#a=articleId&c=corner) before any render rewrites it.
+  const initialRoute = parseRoute();
   updateIssueNavVisibility();
   bindEvents();
   await loadData();
@@ -112,6 +117,13 @@ async function boot() {
   updateHero();
   renderIssueNav();
   renderIssuePdfLink();
+
+  const initialIssueId = issueIdFromArticleId(initialRoute.articleId);
+  if (initialIssueId && !initialRoute.corner) {
+    state.selectedIssueId = initialIssueId;
+    state.selectedArticleId = initialRoute.articleId;
+  }
+
   if (state.selectedIssueId && state.selectedIssueId !== "all") {
     await switchIssue(state.selectedIssueId);
   } else {
@@ -120,7 +132,83 @@ async function boot() {
     renderArticleDetail();
   }
 
+  if (initialRoute.corner) {
+    switchViewMode("corner", { corner: initialRoute.corner, articleId: initialRoute.articleId });
+  }
+
   updateIssueNavVisibility();
+}
+
+// [KO] 주소의 해시(#a=기사ID&c=코너)를 읽습니다.
+// [EN] Parses the location hash (#a=articleId&c=corner).
+function parseRoute() {
+  const params = new URLSearchParams(window.location.hash.replace(/^#/, ""));
+  return {
+    articleId: params.get("a") || "",
+    corner: params.get("c") || ""
+  };
+}
+
+// [KO] 기사 ID(w348-b123-m4)에서 호수 ID를 꺼내고, 알려진 호수일 때만 반환합니다.
+// [EN] Extracts the issue id from an article id (w348-b123-m4) when it is a known issue.
+function issueIdFromArticleId(articleId) {
+  const match = /^w(\d+)-/.exec(articleId || "");
+  if (!match) return "";
+  return state.issues.some((issue) => String(issue.webzineId) === match[1]) ? match[1] : "";
+}
+
+// [KO] 현재 보고 있는 기사와 코너를 주소에 반영해 링크를 공유·즐겨찾기할 수 있게 합니다.
+// [EN] Mirrors the current article/corner into the URL so it can be shared or bookmarked.
+function syncLocation() {
+  const params = new URLSearchParams();
+  if (state.viewMode === "corner" && state.selectedCorner) params.set("c", state.selectedCorner);
+  if (state.selectedArticleId) params.set("a", state.selectedArticleId);
+  const hash = params.toString() ? `#${params.toString()}` : "";
+  if (hash === window.location.hash) return;
+  history.replaceState(null, "", `${window.location.pathname}${window.location.search}${hash}`);
+}
+
+// [KO] 주소를 직접 바꾸거나 붙여넣었을 때 해당 기사/코너로 이동합니다.
+// [EN] Navigates to the article/corner when the hash is edited or pasted.
+async function applyRoute(route) {
+  if (!state.payload) return;
+
+  if (route.corner) {
+    if (state.viewMode !== "corner") {
+      switchViewMode("corner", { corner: route.corner, articleId: route.articleId });
+      return;
+    }
+    state.selectedCorner = route.corner;
+    state.selectedArticleId = route.articleId || null;
+    renderCornerList();
+    await ensureSelectedCornerLoaded();
+    renderCornerList();
+    renderArticleDetail();
+    return;
+  }
+
+  const issueId = issueIdFromArticleId(route.articleId);
+  if (!issueId) return;
+  if (state.viewMode !== "issue") switchViewMode("issue");
+  state.selectedArticleId = route.articleId;
+  await switchIssue(issueId);
+}
+
+// [KO] 현재 기사 주소를 클립보드에 복사합니다.
+// [EN] Copies the current article URL to the clipboard.
+async function copyCurrentLink() {
+  syncLocation();
+  const url = window.location.href;
+  const button = el.articleCopyLinkBtn;
+  try {
+    await navigator.clipboard.writeText(url);
+    button.textContent = "복사됨";
+  } catch {
+    window.prompt("아래 주소를 복사하세요.", url);
+  }
+  setTimeout(() => {
+    button.textContent = "링크 복사";
+  }, 1500);
 }
 
 // [KO] 화면 상호작용 이벤트를 한 곳에서 연결합니다.
@@ -182,6 +270,12 @@ function bindEvents() {
       renderArticleDetail();
     });
   });
+
+  window.addEventListener("hashchange", () => {
+    applyRoute(parseRoute());
+  });
+
+  el.articleCopyLinkBtn?.addEventListener("click", copyCurrentLink);
 
   el.tabIssue.addEventListener("click", () => switchViewMode("issue"));
   el.tabCorner.addEventListener("click", () => switchViewMode("corner"));
@@ -294,8 +388,8 @@ async function loadIssueData(webzineId) {
 
 // [KO] 보기 모드를 호별/코너별로 전환합니다.
 // [EN] Switches view mode between issue and corner.
-function switchViewMode(mode) {
-  return dataController.switchViewMode(mode);
+function switchViewMode(mode, preset) {
+  return dataController.switchViewMode(mode, preset);
 }
 
 // [KO] 코너 모드 진입 시 초기 선택 상태를 준비합니다.
