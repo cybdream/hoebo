@@ -306,7 +306,12 @@ export function createViewController(deps) {
   // EN: Render article preview rows inside a corner section.
   function renderCornerInlineArticles(cat, container) {
     const PREVIEW_COUNT = 4;
-    const list = state.loadedCategoryArticles.get(cat);
+    const allArticles = state.loadedCategoryArticles.get(cat);
+    // KO: 코너 이름 자체가 검색어와 맞지 않으면 기사 단위로 검색어를 적용합니다.
+    // EN: Apply the query per article unless the corner name itself matches.
+    const list = allArticles && state.query && !cat.toLowerCase().includes(state.query)
+      ? allArticles.filter((article) => article.searchBlob.includes(state.query))
+      : allArticles;
 
     if (!list) {
       container.innerHTML = `<div class="empty-state small">목록을 불러오는 중입니다...</div>`;
@@ -520,11 +525,14 @@ export function createViewController(deps) {
       img.setAttribute("decoding", "async");
     });
 
-    if (isArticleChanged) {
+    // KO: 첫 렌더링에서는 스크롤하지 않습니다. 모바일에서 첫 진입 시 상단 메뉴와 검색창이 가려지는 문제를 막습니다.
+    // EN: Skip on the first render so mobile visitors still see the header and search on load.
+    if (isArticleChanged && state.hasRenderedArticle) {
       resetArticleScrollPositionInternal();
     }
 
     state.lastRenderedArticleId = article.id;
+    state.hasRenderedArticle = true;
     updateQuickNavVisibilityInternal();
   }
 

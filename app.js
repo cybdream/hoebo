@@ -22,7 +22,8 @@ const state = {
   selectedCorner: "",
   query: "",
   isMobileIssuePanelOpen: false,
-  lastRenderedArticleId: null
+  lastRenderedArticleId: null,
+  hasRenderedArticle: false
 };
 
 const el = {
@@ -152,6 +153,7 @@ function bindEvents() {
 
   el.searchInput.addEventListener("input", () => {
     state.query = el.searchInput.value.trim().toLowerCase();
+    if (state.viewMode === "corner") renderCornerList();
     renderArticleList();
   });
 
