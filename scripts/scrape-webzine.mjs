@@ -91,6 +91,15 @@ async function main() {
   }
   const mergedIssues = [...mergedMap.values()].sort((a, b) => b.issueNo - a.issueNo);
 
+  // KR: 이번에 수집한 호의 날짜가 직전 호와 같으면 경고한다. 원 사이트가 새 호 직후 직전 호의 달을 보여 준 적이 있다(305호, 311호).
+  // EN: Warn when a scraped issue has the same date label as the previous issue (seen for issues 305 and 311).
+  for (const issue of issues) {
+    const previous = mergedMap.get(issue.issueNo - 1);
+    if (previous && previous.dateLabel === issue.dateLabel) {
+      console.warn(`::warning::${issue.issueLabel} 날짜(${issue.dateLabel})가 직전 호와 같습니다. 원 사이트 표기를 확인하세요.`);
+    }
+  }
+
   await fs.mkdir(outputDir, { recursive: true });
   await fs.writeFile(
     indexPath,
