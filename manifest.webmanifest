@@ -1,0 +1,21 @@
+{
+  "id": "./",
+  "name": "대순회보 뷰어",
+  "short_name": "대순회보",
+  "description": "대순회보 전 호수의 기사를 호수별·코너별로 찾아 읽고, 제목·필자·코너로 검색할 수 있습니다.",
+  "lang": "ko",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4efe5",
+  "theme_color": "#5c2612",
+  "categories": ["books", "news", "education"],
+  "icons": [
+    { "src": "assets/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icon-maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "assets/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

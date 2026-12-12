@@ -13,6 +13,13 @@
   <meta property="og:description" content="대순회보 전 호수의 기사를 호수별·코너별로 찾아 읽고, 제목·필자·코너로 검색할 수 있습니다." />
   <meta name="twitter:card" content="summary" />
   <link rel="icon" href="assets/daesoon-logo-transparent.png" type="image/png" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-title" content="대순회보" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="application-name" content="대순회보" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800&family=Noto+Serif+KR:wght@500;700&display=swap" rel="stylesheet" />
@@ -32,10 +39,13 @@
         </div>
       </div>
       <div class="hero-actions">
+        <button id="installAppBtn" class="hero-link small" type="button" aria-controls="installHint" hidden>앱 설치</button>
         <a id="issuePdfLink" class="hero-link small" href="#" target="_blank" rel="noreferrer noopener" hidden>PDF 다운로드</a>
         <a class="hero-link" href="https://webzine.daesoon.org/" target="_blank" rel="noreferrer noopener">원 사이트 열기</a>
       </div>
     </header>
+
+    <p id="installHint" class="install-hint panel" role="status" hidden></p>
 
     <div class="view-tabs" role="tablist" aria-label="보기 방식">
       <button id="tabIssue" class="view-tab is-active" type="button" role="tab" aria-selected="true" aria-controls="issuePanel">호수별</button>
@@ -125,5 +135,6 @@
   </div>
 
   <script type="module" src="app.js?v=20261212c"></script>
+  <script type="module" src="js/pwa.js?v=20261212a"></script>
 </body>
 </html>

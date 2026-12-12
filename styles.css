@@ -1038,3 +1038,17 @@ button.hero-link {
     animation-duration: 0.01ms !important;
   }
 }
+
+/* KO: 앱 설치 안내(iPhone/iPad Safari 등) / EN: install hint */
+.install-hint {
+  margin: 0;
+  padding: 10px 16px;
+  border-radius: 12px;
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--accent-strong);
+}
+
+.install-hint[hidden] {
+  display: none;
+}
