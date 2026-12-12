@@ -1,0 +1,33 @@
+name: Smoke Test
+
+# [KO] 뷰어 코드나 데이터가 바뀌면 실제 브라우저로 첫 화면·검색·코너·공유 링크가 동작하는지 확인합니다.
+# [EN] Whenever the viewer or its data changes, check the first screen, search, corners and shared links in a real browser.
+on:
+  pull_request:
+  push:
+    branches: [master]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v5
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v5
+        with:
+          node-version: 20
+
+      - name: Install Playwright Chromium
+        run: |
+          npm install --no-save playwright@1
+          npx playwright install --with-deps chromium
+
+      - name: Run smoke test
+        run: npm run test:smoke

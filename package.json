@@ -15,6 +15,7 @@
     "clean:data:authors": "node scripts/clean-authors.mjs --output data && node scripts/build-categories.mjs --output data",
     "verify:data": "node scripts/scrape-webzine.mjs --latest 1 --output data --check-only",
     "chat:save": "node scripts/save-chat-log.mjs",
-    "chat:watch": "node scripts/save-chat-log.mjs --watch"
+    "chat:watch": "node scripts/save-chat-log.mjs --watch",
+    "test:smoke": "node scripts/smoke-test.mjs ."
   }
 }
