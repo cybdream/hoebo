@@ -1,6 +1,6 @@
 {
   "version": "20261201.0052",
-  "generatedAt": "2026-12-01T00:52:53.048Z",
+  "generatedAt": "2026-12-12T08:02:31.641Z",
   "source": "https://webzine.daesoon.org/",
   "category": "대순 화합 한마당",
   "categoryId": "cat-d04a59e9",
@@ -14,11 +14,12 @@
       "issueDateLabel": "대순146년(2016) 6월",
       "webzineId": 221,
       "order": 27,
-      "category": "대순 화합 한마당",
+      "originalCategory": "대순 화합 한마당",
       "title": "화합 해원상생·보은상생의 이념으로 어우러지는 화합의 물결",
       "author": "",
       "summary": "화합 해원상생·보은상생의 이념으로 어우러지는 화합의 물결 가정의 달, 행복이 가득한 5월에 10,000여 명의 도인이 모여 화합의 축제를 열었다. 남녀노소 모두 함박웃음을 지으며 어우러지는 모습에 도인들의 ‘순수함’이 엿보인다.",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=221&menu_no=3746&bno=6766&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=221&menu_no=3746&bno=6766&page=1",
+      "category": "대순 화합 한마당"
     },
     {
       "id": "w209-b6230-m3495",
@@ -27,11 +28,12 @@
       "issueDateLabel": "대순145년(2015) 6월",
       "webzineId": 209,
       "order": 33,
-      "category": "대순 화합 한마당",
+      "originalCategory": "대순 화합 한마당",
       "title": "종단대순진리회 대순화합한마당",
       "author": "",
       "summary": "종단대순진리회 대순화합한마당",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=209&menu_no=3495&bno=6230&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=209&menu_no=3495&bno=6230&page=1",
+      "category": "대순 화합 한마당"
     }
   ]
 }

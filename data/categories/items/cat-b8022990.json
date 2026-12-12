@@ -1,6 +1,6 @@
 {
   "version": "20261201.0052",
-  "generatedAt": "2026-12-01T00:52:53.038Z",
+  "generatedAt": "2026-12-12T08:02:31.639Z",
   "source": "https://webzine.daesoon.org/",
   "category": "종교문화답사 공고",
   "categoryId": "cat-b8022990",
@@ -14,11 +14,12 @@
       "issueDateLabel": "대순147년(2017) 2월",
       "webzineId": 229,
       "order": 25,
-      "category": "종교문화답사 공고",
+      "originalCategory": "종교문화답사 공고",
       "title": "2017년 종교문화답사 참가신청 안내",
       "author": "",
       "summary": "2017년 종교문화답사 참가신청 안내 종단의 교무부에서는 2017년 종교문화답사를 실시합니다. 이번 답사에서는 ‘도주님의 발자취를 찾아서’ 라는 주제로 도주님의 행적을 따라 경상도 일대를 중심으로 밟아 볼 것입니다. 답사지는 도주님의 생가와 회문마을,...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=229&menu_no=3916&bno=7087&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=229&menu_no=3916&bno=7087&page=1",
+      "category": "종교문화답사 공고"
     }
   ]
 }

@@ -1,0 +1,53 @@
+{
+  "version": "20261201.0052",
+  "generatedAt": "2026-12-12T08:02:31.666Z",
+  "source": "https://webzine.daesoon.org/",
+  "category": "제주도 답사",
+  "categoryId": "cat-8152bcf8",
+  "articleCount": 3,
+  "latestIssueNo": 98,
+  "articles": [
+    {
+      "id": "w129-b3680-m2052",
+      "issueNo": 98,
+      "issueLabel": "98호",
+      "issueDateLabel": "대순139년(2009) 8월",
+      "webzineId": 129,
+      "order": 16,
+      "originalCategory": "제주도 답사(3)",
+      "title": "신화의 땅 그리고 바다와 산이 있어 아름다운 그곳, 제주 3부",
+      "author": "연구위원 이승목",
+      "summary": "신화의 땅 그리고 바다와 산이 있어 아름다운 그곳, 제주 3부 - 한라산이 제주도요, 제주도가 곧 한라산이라! - 연구위원 이승목 제주 땅을 밟은 지 사흘째. 오늘은 답사의 마지막 행선지인 한라산(漢拏山) 등반을 남겨두고 있다. 그래서인지 평상시에는 ...",
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=129&menu_no=2052&bno=3680&page=1",
+      "category": "제주도 답사"
+    },
+    {
+      "id": "w128-b3641-m2036",
+      "issueNo": 97,
+      "issueLabel": "97호",
+      "issueDateLabel": "대순139년(2009) 7월",
+      "webzineId": 128,
+      "order": 28,
+      "originalCategory": "제주도 답사(2)",
+      "title": "신화의 땅 그리고 바다와 산이 있어 아름다운 그곳, 제주 2부",
+      "author": "연구위원 이승목",
+      "summary": "신화의 땅 그리고 바다와 산이 있어 아름다운 그곳, 제주 2부 - 제주 오름을 만나다 - 연구위원 이승목 <성산일출봉에서의 일출> 고요와 적막 속 짙은 해무(海霧)에 휩싸인 제주의 이른 새벽녘. 제주에서 가장 먼저 아침을 연다는 성산일출봉(城山日出峰)...",
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=128&menu_no=2036&bno=3641&page=1",
+      "category": "제주도 답사"
+    },
+    {
+      "id": "w127-b3550-m2012",
+      "issueNo": 96,
+      "issueLabel": "96호",
+      "issueDateLabel": "대순139년(2009) 6월",
+      "webzineId": 127,
+      "order": 28,
+      "originalCategory": "제주도 답사(1)",
+      "title": "신화의 땅 그리고 바다와 산이 있어 아름다운 그곳, 제주",
+      "author": "",
+      "summary": "신화의 땅 그리고 바다와 산이 있어 아름다운 그곳, 제주 - 그 첫발을 내딛다 - 연구위원 이승목 우리나라에서 봄이 가장 먼저 찾아온다는 제주. 한라산에 아직 하얀 눈이 쌓여 있는 3월이면 곳곳에서 노란 유채꽃이 피어나고, 4월에는 쪽빛 하늘과 바다 ...",
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=127&menu_no=2012&bno=3550&page=1",
+      "category": "제주도 답사"
+    }
+  ]
+}

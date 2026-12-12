@@ -1,15 +1,15 @@
 {
   "version": "20261201.0052",
-  "generatedAt": "2026-12-01T00:52:53.105Z",
+  "generatedAt": "2026-12-12T08:02:31.717Z",
   "source": "https://webzine.daesoon.org/",
-  "totalCategories": 610,
+  "totalCategories": 394,
   "categories": [
     {
-      "category": "기획 연재",
-      "categoryId": "cat-06d353c4",
-      "articleCount": 6,
+      "category": "기획연재",
+      "categoryId": "cat-270534e4",
+      "articleCount": 15,
       "latestIssueNo": 312,
-      "filePath": "categories/items/cat-06d353c4.json"
+      "filePath": "categories/items/cat-270534e4.json"
     },
     {
       "category": "나누고 싶은 이야기",
@@ -21,21 +21,21 @@
     {
       "category": "대순광장",
       "categoryId": "cat-1943d1cd",
-      "articleCount": 198,
+      "articleCount": 202,
       "latestIssueNo": 312,
       "filePath": "categories/items/cat-1943d1cd.json"
     },
     {
-      "category": "대순청소년 겨울캠프 일정 안내",
-      "categoryId": "cat-9c5fe4fd",
-      "articleCount": 1,
+      "category": "대순청소년 캠프",
+      "categoryId": "cat-5fa45998",
+      "articleCount": 89,
       "latestIssueNo": 312,
-      "filePath": "categories/items/cat-9c5fe4fd.json"
+      "filePath": "categories/items/cat-5fa45998.json"
     },
     {
       "category": "대순포커스",
       "categoryId": "cat-40401c55",
-      "articleCount": 34,
+      "articleCount": 41,
       "latestIssueNo": 312,
       "filePath": "categories/items/cat-40401c55.json"
     },
@@ -70,7 +70,7 @@
     {
       "category": "전경 성구",
       "categoryId": "cat-4d54fa61",
-      "articleCount": 79,
+      "articleCount": 81,
       "latestIssueNo": 312,
       "filePath": "categories/items/cat-4d54fa61.json"
     },
@@ -98,16 +98,9 @@
     {
       "category": "고전 에세이",
       "categoryId": "cat-58e956dd",
-      "articleCount": 23,
+      "articleCount": 31,
       "latestIssueNo": 311,
       "filePath": "categories/items/cat-58e956dd.json"
-    },
-    {
-      "category": "제37회 대순청소년 겨울캠프",
-      "categoryId": "cat-1b728c3c",
-      "articleCount": 1,
-      "latestIssueNo": 311,
-      "filePath": "categories/items/cat-1b728c3c.json"
     },
     {
       "category": "참관기",
@@ -119,37 +112,23 @@
     {
       "category": "대순문예",
       "categoryId": "cat-19452169",
-      "articleCount": 221,
+      "articleCount": 225,
       "latestIssueNo": 310,
       "filePath": "categories/items/cat-19452169.json"
     },
     {
-      "category": "대순캠프",
-      "categoryId": "cat-193630fd",
-      "articleCount": 28,
-      "latestIssueNo": 310,
-      "filePath": "categories/items/cat-193630fd.json"
-    },
-    {
       "category": "종단 역사",
       "categoryId": "cat-48132c09",
-      "articleCount": 8,
+      "articleCount": 9,
       "latestIssueNo": 309,
       "filePath": "categories/items/cat-48132c09.json"
     },
     {
       "category": "대순종학과 신입생 수시모집",
       "categoryId": "cat-2188653c",
-      "articleCount": 5,
+      "articleCount": 6,
       "latestIssueNo": 308,
       "filePath": "categories/items/cat-2188653c.json"
-    },
-    {
-      "category": "대순청소년 여름캠프 일정 안내",
-      "categoryId": "cat-161138c5",
-      "articleCount": 1,
-      "latestIssueNo": 308,
-      "filePath": "categories/items/cat-161138c5.json"
     },
     {
       "category": "정심원",
@@ -157,13 +136,6 @@
       "articleCount": 27,
       "latestIssueNo": 308,
       "filePath": "categories/items/cat-0ab1da0c.json"
-    },
-    {
-      "category": "대순청소년 여름캠프 일정표",
-      "categoryId": "cat-c7992f85",
-      "articleCount": 2,
-      "latestIssueNo": 307,
-      "filePath": "categories/items/cat-c7992f85.json"
     },
     {
       "category": "대원종",
@@ -175,7 +147,7 @@
     {
       "category": "이슈 터치",
       "categoryId": "cat-e636cd51",
-      "articleCount": 15,
+      "articleCount": 25,
       "latestIssueNo": 307,
       "filePath": "categories/items/cat-e636cd51.json"
     },
@@ -187,20 +159,6 @@
       "filePath": "categories/items/cat-abed72a9.json"
     },
     {
-      "category": "대순가족캠프",
-      "categoryId": "cat-72e9ee4c",
-      "articleCount": 1,
-      "latestIssueNo": 306,
-      "filePath": "categories/items/cat-72e9ee4c.json"
-    },
-    {
-      "category": "대순청소년 여름캠프 신청 안내",
-      "categoryId": "cat-5325eda1",
-      "articleCount": 1,
-      "latestIssueNo": 306,
-      "filePath": "categories/items/cat-5325eda1.json"
-    },
-    {
       "category": "돋보기",
       "categoryId": "cat-088f2a2a",
       "articleCount": 45,
@@ -210,7 +168,7 @@
     {
       "category": "전경 지명 답사기",
       "categoryId": "cat-afd51250",
-      "articleCount": 38,
+      "articleCount": 40,
       "latestIssueNo": 306,
       "filePath": "categories/items/cat-afd51250.json"
     },
@@ -229,11 +187,11 @@
       "filePath": "categories/items/cat-19367d59.json"
     },
     {
-      "category": "기자 수첩",
-      "categoryId": "cat-fe8f6014",
-      "articleCount": 18,
+      "category": "기자수첩",
+      "categoryId": "cat-26c68b54",
+      "articleCount": 47,
       "latestIssueNo": 303,
-      "filePath": "categories/items/cat-fe8f6014.json"
+      "filePath": "categories/items/cat-26c68b54.json"
     },
     {
       "category": "도장은 지금",
@@ -250,13 +208,6 @@
       "filePath": "categories/items/cat-f1e1ef6d.json"
     },
     {
-      "category": "제 35회 대순청소년 겨울캠프",
-      "categoryId": "cat-0530447e",
-      "articleCount": 2,
-      "latestIssueNo": 303,
-      "filePath": "categories/items/cat-0530447e.json"
-    },
-    {
       "category": "청계탑",
       "categoryId": "cat-0a78c09d",
       "articleCount": 126,
@@ -264,18 +215,11 @@
       "filePath": "categories/items/cat-0a78c09d.json"
     },
     {
-      "category": "기획연재",
-      "categoryId": "cat-270534e4",
-      "articleCount": 9,
+      "category": "대순문예공모전",
+      "categoryId": "cat-63f73dd0",
+      "articleCount": 98,
       "latestIssueNo": 302,
-      "filePath": "categories/items/cat-270534e4.json"
-    },
-    {
-      "category": "대순문예공모전 안내",
-      "categoryId": "cat-1663f70c",
-      "articleCount": 3,
-      "latestIssueNo": 302,
-      "filePath": "categories/items/cat-1663f70c.json"
+      "filePath": "categories/items/cat-63f73dd0.json"
     },
     {
       "category": "신선 이야기",
@@ -285,25 +229,11 @@
       "filePath": "categories/items/cat-fab5c75d.json"
     },
     {
-      "category": "대순청소년 겨울캠프 일정표",
-      "categoryId": "cat-2585b63d",
-      "articleCount": 1,
-      "latestIssueNo": 301,
-      "filePath": "categories/items/cat-2585b63d.json"
-    },
-    {
       "category": "특별기획",
       "categoryId": "cat-541c8ae5",
-      "articleCount": 29,
+      "articleCount": 46,
       "latestIssueNo": 301,
       "filePath": "categories/items/cat-541c8ae5.json"
-    },
-    {
-      "category": "2025 대순청소년 겨울캠프 일정",
-      "categoryId": "cat-6c501d04",
-      "articleCount": 2,
-      "latestIssueNo": 300,
-      "filePath": "categories/items/cat-6c501d04.json"
     },
     {
       "category": "내가 본 대순진리회",
@@ -320,16 +250,9 @@
       "filePath": "categories/items/cat-7b5b3c28.json"
     },
     {
-      "category": "대순청소년 겨울캠프 접수 안내",
-      "categoryId": "cat-a70fdd7d",
-      "articleCount": 1,
-      "latestIssueNo": 299,
-      "filePath": "categories/items/cat-a70fdd7d.json"
-    },
-    {
       "category": "도장 둘러보기",
       "categoryId": "cat-7cf65f74",
-      "articleCount": 52,
+      "articleCount": 53,
       "latestIssueNo": 299,
       "filePath": "categories/items/cat-7cf65f74.json"
     },
@@ -341,32 +264,11 @@
       "filePath": "categories/items/cat-0cdc0d41.json"
     },
     {
-      "category": "고전에세이",
-      "categoryId": "cat-1e8e929d",
-      "articleCount": 8,
-      "latestIssueNo": 297,
-      "filePath": "categories/items/cat-1e8e929d.json"
-    },
-    {
-      "category": "대순문예공모전",
-      "categoryId": "cat-63f73dd0",
-      "articleCount": 23,
-      "latestIssueNo": 297,
-      "filePath": "categories/items/cat-63f73dd0.json"
-    },
-    {
       "category": "분당제생병원 자원봉사자 모집",
       "categoryId": "cat-57a580b4",
       "articleCount": 1,
       "latestIssueNo": 297,
       "filePath": "categories/items/cat-57a580b4.json"
-    },
-    {
-      "category": "이슈터치",
-      "categoryId": "cat-54726f91",
-      "articleCount": 10,
-      "latestIssueNo": 297,
-      "filePath": "categories/items/cat-54726f91.json"
     },
     {
       "category": "2026학년도 대순종학과 수시모집",
@@ -376,23 +278,9 @@
       "filePath": "categories/items/cat-2fd6ec5b.json"
     },
     {
-      "category": "대순 포커스",
-      "categoryId": "cat-18dc5955",
-      "articleCount": 5,
-      "latestIssueNo": 296,
-      "filePath": "categories/items/cat-18dc5955.json"
-    },
-    {
-      "category": "대순청소년 여름캠프 일정안내",
-      "categoryId": "cat-bac1a005",
-      "articleCount": 2,
-      "latestIssueNo": 295,
-      "filePath": "categories/items/cat-bac1a005.json"
-    },
-    {
       "category": "대순학생회",
       "categoryId": "cat-4026e311",
-      "articleCount": 65,
+      "articleCount": 69,
       "latestIssueNo": 295,
       "filePath": "categories/items/cat-4026e311.json"
     },
@@ -406,42 +294,14 @@
     {
       "category": "학회소식",
       "categoryId": "cat-4d586621",
-      "articleCount": 10,
+      "articleCount": 11,
       "latestIssueNo": 295,
       "filePath": "categories/items/cat-4d586621.json"
     },
     {
-      "category": "대순 학생회",
-      "categoryId": "cat-18e4a811",
-      "articleCount": 4,
-      "latestIssueNo": 293,
-      "filePath": "categories/items/cat-18e4a811.json"
-    },
-    {
-      "category": "대순문예공모전 심사평",
-      "categoryId": "cat-e300f3f9",
-      "articleCount": 1,
-      "latestIssueNo": 293,
-      "filePath": "categories/items/cat-e300f3f9.json"
-    },
-    {
-      "category": "대순청소년 여름캠프 접수안내",
-      "categoryId": "cat-b9848e45",
-      "articleCount": 1,
-      "latestIssueNo": 293,
-      "filePath": "categories/items/cat-b9848e45.json"
-    },
-    {
-      "category": "대순문예공모전 입상자 발표",
-      "categoryId": "cat-59d9cfa4",
-      "articleCount": 1,
-      "latestIssueNo": 292,
-      "filePath": "categories/items/cat-59d9cfa4.json"
-    },
-    {
       "category": "영화 속으로",
       "categoryId": "cat-1117a43d",
-      "articleCount": 59,
+      "articleCount": 61,
       "latestIssueNo": 292,
       "filePath": "categories/items/cat-1117a43d.json"
     },
@@ -453,41 +313,6 @@
       "filePath": "categories/items/cat-22c44ea0.json"
     },
     {
-      "category": "특별 기획",
-      "categoryId": "cat-d8f2f1c5",
-      "articleCount": 17,
-      "latestIssueNo": 291,
-      "filePath": "categories/items/cat-d8f2f1c5.json"
-    },
-    {
-      "category": "2025대순문예공모전 안내",
-      "categoryId": "cat-fe15cc89",
-      "articleCount": 1,
-      "latestIssueNo": 290,
-      "filePath": "categories/items/cat-fe15cc89.json"
-    },
-    {
-      "category": "2025대순청소년 겨울캠프",
-      "categoryId": "cat-c65e254d",
-      "articleCount": 3,
-      "latestIssueNo": 290,
-      "filePath": "categories/items/cat-c65e254d.json"
-    },
-    {
-      "category": "대순문예 공모전",
-      "categoryId": "cat-923f8690",
-      "articleCount": 42,
-      "latestIssueNo": 290,
-      "filePath": "categories/items/cat-923f8690.json"
-    },
-    {
-      "category": "2025 대순문예공모전",
-      "categoryId": "cat-7382a5d5",
-      "articleCount": 5,
-      "latestIssueNo": 289,
-      "filePath": "categories/items/cat-7382a5d5.json"
-    },
-    {
       "category": "과학 그곳에서",
       "categoryId": "cat-d482d007",
       "articleCount": 14,
@@ -495,24 +320,10 @@
       "filePath": "categories/items/cat-d482d007.json"
     },
     {
-      "category": "교리 소개",
-      "categoryId": "cat-243bcba9",
-      "articleCount": 7,
-      "latestIssueNo": 289,
-      "filePath": "categories/items/cat-243bcba9.json"
-    },
-    {
-      "category": "2025 대순문예 공모전",
-      "categoryId": "cat-3455c1f5",
-      "articleCount": 1,
-      "latestIssueNo": 288,
-      "filePath": "categories/items/cat-3455c1f5.json"
-    },
-    {
       "category": "교리소개",
       "categoryId": "cat-27ea8369",
-      "articleCount": 28,
-      "latestIssueNo": 287,
+      "articleCount": 35,
+      "latestIssueNo": 289,
       "filePath": "categories/items/cat-27ea8369.json"
     },
     {
@@ -523,39 +334,11 @@
       "filePath": "categories/items/cat-0a5c1bc0.json"
     },
     {
-      "category": "2025 대순청소년 겨울캠프 모집",
-      "categoryId": "cat-6c422614",
-      "articleCount": 1,
-      "latestIssueNo": 286,
-      "filePath": "categories/items/cat-6c422614.json"
-    },
-    {
-      "category": "대순캠프 소감문",
-      "categoryId": "cat-3bc5f739",
-      "articleCount": 1,
-      "latestIssueNo": 286,
-      "filePath": "categories/items/cat-3bc5f739.json"
-    },
-    {
-      "category": "종단역사",
-      "categoryId": "cat-5f5e2d69",
-      "articleCount": 1,
-      "latestIssueNo": 286,
-      "filePath": "categories/items/cat-5f5e2d69.json"
-    },
-    {
       "category": "학술 답사기",
       "categoryId": "cat-2b0e9e95",
-      "articleCount": 3,
+      "articleCount": 4,
       "latestIssueNo": 286,
       "filePath": "categories/items/cat-2b0e9e95.json"
-    },
-    {
-      "category": "대순 캠프",
-      "categoryId": "cat-3ecde9fd",
-      "articleCount": 3,
-      "latestIssueNo": 285,
-      "filePath": "categories/items/cat-3ecde9fd.json"
     },
     {
       "category": "문화 탐방",
@@ -565,13 +348,6 @@
       "filePath": "categories/items/cat-da055510.json"
     },
     {
-      "category": "2024년 제16회 대순문예공모전",
-      "categoryId": "cat-e5cce867",
-      "articleCount": 2,
-      "latestIssueNo": 284,
-      "filePath": "categories/items/cat-e5cce867.json"
-    },
-    {
       "category": "지방 회관 소개",
       "categoryId": "cat-9c4c63b0",
       "articleCount": 47,
@@ -579,25 +355,11 @@
       "filePath": "categories/items/cat-9c4c63b0.json"
     },
     {
-      "category": "제16회 대순문예공모전",
-      "categoryId": "cat-a9ce7f47",
-      "articleCount": 1,
-      "latestIssueNo": 282,
-      "filePath": "categories/items/cat-a9ce7f47.json"
-    },
-    {
       "category": "Q&A 게시판",
       "categoryId": "cat-7780e673",
-      "articleCount": 39,
+      "articleCount": 44,
       "latestIssueNo": 282,
       "filePath": "categories/items/cat-7780e673.json"
-    },
-    {
-      "category": "대순청소년 여름캠프 안내",
-      "categoryId": "cat-89edd8ac",
-      "articleCount": 4,
-      "latestIssueNo": 281,
-      "filePath": "categories/items/cat-89edd8ac.json"
     },
     {
       "category": "바자회 개최 안내",
@@ -607,20 +369,6 @@
       "filePath": "categories/items/cat-f72e4ed1.json"
     },
     {
-      "category": "대순포커스Ⅰ",
-      "categoryId": "cat-48438795",
-      "articleCount": 1,
-      "latestIssueNo": 277,
-      "filePath": "categories/items/cat-48438795.json"
-    },
-    {
-      "category": "대순포커스Ⅱ",
-      "categoryId": "cat-48438794",
-      "articleCount": 1,
-      "latestIssueNo": 277,
-      "filePath": "categories/items/cat-48438794.json"
-    },
-    {
       "category": "세상을 구한 발자국",
       "categoryId": "cat-f94ee969",
       "articleCount": 10,
@@ -628,25 +376,11 @@
       "filePath": "categories/items/cat-f94ee969.json"
     },
     {
-      "category": "학회 소식",
-      "categoryId": "cat-f5203801",
-      "articleCount": 1,
-      "latestIssueNo": 274,
-      "filePath": "categories/items/cat-f5203801.json"
-    },
-    {
       "category": "대순종학과 신입생 모집",
       "categoryId": "cat-5cb55c38",
       "articleCount": 3,
       "latestIssueNo": 272,
       "filePath": "categories/items/cat-5cb55c38.json"
-    },
-    {
-      "category": "대순문예 공모전 안내",
-      "categoryId": "cat-27b19a4c",
-      "articleCount": 2,
-      "latestIssueNo": 271,
-      "filePath": "categories/items/cat-27b19a4c.json"
     },
     {
       "category": "역사 문화와 함께 읽는 『전경』",
@@ -658,7 +392,7 @@
     {
       "category": "전경 다시 읽기",
       "categoryId": "cat-c648a869",
-      "articleCount": 17,
+      "articleCount": 19,
       "latestIssueNo": 268,
       "filePath": "categories/items/cat-c648a869.json"
     },
@@ -670,23 +404,16 @@
       "filePath": "categories/items/cat-8125b0ec.json"
     },
     {
-      "category": "도장둘러보기",
-      "categoryId": "cat-7042d2d4",
-      "articleCount": 1,
-      "latestIssueNo": 265,
-      "filePath": "categories/items/cat-7042d2d4.json"
-    },
-    {
-      "category": "독자 코너",
-      "categoryId": "cat-3d0f620c",
-      "articleCount": 14,
+      "category": "독자코너",
+      "categoryId": "cat-1907002c",
+      "articleCount": 93,
       "latestIssueNo": 263,
-      "filePath": "categories/items/cat-3d0f620c.json"
+      "filePath": "categories/items/cat-1907002c.json"
     },
     {
       "category": "문화 산책",
       "categoryId": "cat-da08c9dc",
-      "articleCount": 3,
+      "articleCount": 4,
       "latestIssueNo": 263,
       "filePath": "categories/items/cat-da08c9dc.json"
     },
@@ -696,13 +423,6 @@
       "articleCount": 1,
       "latestIssueNo": 263,
       "filePath": "categories/items/cat-0385357d.json"
-    },
-    {
-      "category": "기자수첩",
-      "categoryId": "cat-26c68b54",
-      "articleCount": 29,
-      "latestIssueNo": 262,
-      "filePath": "categories/items/cat-26c68b54.json"
     },
     {
       "category": "지방 회관 소식",
@@ -719,27 +439,6 @@
       "filePath": "categories/items/cat-1ac56220.json"
     },
     {
-      "category": "대순 광장",
-      "categoryId": "cat-3ed968cd",
-      "articleCount": 4,
-      "latestIssueNo": 253,
-      "filePath": "categories/items/cat-3ed968cd.json"
-    },
-    {
-      "category": "대순 문예",
-      "categoryId": "cat-3edb3a69",
-      "articleCount": 4,
-      "latestIssueNo": 252,
-      "filePath": "categories/items/cat-3edb3a69.json"
-    },
-    {
-      "category": "영화속으로",
-      "categoryId": "cat-03bb269d",
-      "articleCount": 2,
-      "latestIssueNo": 252,
-      "filePath": "categories/items/cat-03bb269d.json"
-    },
-    {
       "category": "대순문예 수상작 발표",
       "categoryId": "cat-4de9bae1",
       "articleCount": 1,
@@ -752,20 +451,6 @@
       "articleCount": 2,
       "latestIssueNo": 249,
       "filePath": "categories/items/cat-93a9a140.json"
-    },
-    {
-      "category": "대순문예 공모전 광고",
-      "categoryId": "cat-27b49b21",
-      "articleCount": 3,
-      "latestIssueNo": 248,
-      "filePath": "categories/items/cat-27b49b21.json"
-    },
-    {
-      "category": "대순종학과신입생수시모집",
-      "categoryId": "cat-a2091cfc",
-      "articleCount": 1,
-      "latestIssueNo": 246,
-      "filePath": "categories/items/cat-a2091cfc.json"
     },
     {
       "category": "종단역사코너",
@@ -789,13 +474,6 @@
       "filePath": "categories/items/cat-0888df4c.json"
     },
     {
-      "category": "문화산책",
-      "categoryId": "cat-1dc9e41c",
-      "articleCount": 1,
-      "latestIssueNo": 242,
-      "filePath": "categories/items/cat-1dc9e41c.json"
-    },
-    {
       "category": "엽서톡톡",
       "categoryId": "cat-578391a4",
       "articleCount": 25,
@@ -810,11 +488,11 @@
       "filePath": "categories/items/cat-5c7ddd9c.json"
     },
     {
-      "category": "다시 보는 우리 문화",
-      "categoryId": "cat-01139a6d",
-      "articleCount": 1,
+      "category": "다시보는 우리문화",
+      "categoryId": "cat-31bff6ad",
+      "articleCount": 29,
       "latestIssueNo": 239,
-      "filePath": "categories/items/cat-01139a6d.json"
+      "filePath": "categories/items/cat-31bff6ad.json"
     },
     {
       "category": "대순종학과 정시모집",
@@ -838,13 +516,6 @@
       "filePath": "categories/items/cat-61902e25.json"
     },
     {
-      "category": "다시 보는 우리문화",
-      "categoryId": "cat-1762da6d",
-      "articleCount": 13,
-      "latestIssueNo": 235,
-      "filePath": "categories/items/cat-1762da6d.json"
-    },
-    {
       "category": "뇌화고",
       "categoryId": "cat-088bef9d",
       "articleCount": 15,
@@ -854,28 +525,14 @@
     {
       "category": "독자기고",
       "categoryId": "cat-19149920",
-      "articleCount": 27,
+      "articleCount": 28,
       "latestIssueNo": 234,
       "filePath": "categories/items/cat-19149920.json"
     },
     {
-      "category": "전경성구",
-      "categoryId": "cat-5f78ea01",
-      "articleCount": 2,
-      "latestIssueNo": 234,
-      "filePath": "categories/items/cat-5f78ea01.json"
-    },
-    {
-      "category": "독자코너",
-      "categoryId": "cat-1907002c",
-      "articleCount": 79,
-      "latestIssueNo": 233,
-      "filePath": "categories/items/cat-1907002c.json"
-    },
-    {
       "category": "전경 속 역사인물",
       "categoryId": "cat-7c50f474",
-      "articleCount": 28,
+      "articleCount": 49,
       "latestIssueNo": 228,
       "filePath": "categories/items/cat-7c50f474.json"
     },
@@ -894,39 +551,18 @@
       "filePath": "categories/items/cat-0aa65301.json"
     },
     {
-      "category": "겨울 캠프 일정",
-      "categoryId": "cat-1aba7298",
-      "articleCount": 1,
-      "latestIssueNo": 226,
-      "filePath": "categories/items/cat-1aba7298.json"
-    },
-    {
       "category": "포토에세이",
       "categoryId": "cat-da6463f5",
-      "articleCount": 66,
+      "articleCount": 70,
       "latestIssueNo": 226,
       "filePath": "categories/items/cat-da6463f5.json"
     },
     {
-      "category": "도인 탐방",
-      "categoryId": "cat-3d158180",
-      "articleCount": 3,
+      "category": "도인탐방",
+      "categoryId": "cat-190402c0",
+      "articleCount": 31,
       "latestIssueNo": 225,
-      "filePath": "categories/items/cat-3d158180.json"
-    },
-    {
-      "category": "대순문예 공모전 수상작",
-      "categoryId": "cat-1de16918",
-      "articleCount": 6,
-      "latestIssueNo": 224,
-      "filePath": "categories/items/cat-1de16918.json"
-    },
-    {
-      "category": "대순청소년캠프 알림",
-      "categoryId": "cat-a7e3bb68",
-      "articleCount": 3,
-      "latestIssueNo": 224,
-      "filePath": "categories/items/cat-a7e3bb68.json"
+      "filePath": "categories/items/cat-190402c0.json"
     },
     {
       "category": "특별기고",
@@ -936,27 +572,6 @@
       "filePath": "categories/items/cat-541cf088.json"
     },
     {
-      "category": "2019 대순문예공모전",
-      "categoryId": "cat-af2b533a",
-      "articleCount": 1,
-      "latestIssueNo": 221,
-      "filePath": "categories/items/cat-af2b533a.json"
-    },
-    {
-      "category": "2019대순문예 공모전 알림",
-      "categoryId": "cat-c303076a",
-      "articleCount": 1,
-      "latestIssueNo": 220,
-      "filePath": "categories/items/cat-c303076a.json"
-    },
-    {
-      "category": "2019대순문예공모전 알림",
-      "categoryId": "cat-1d82202a",
-      "articleCount": 1,
-      "latestIssueNo": 219,
-      "filePath": "categories/items/cat-1d82202a.json"
-    },
-    {
       "category": "화보",
       "categoryId": "cat-004e5ee5",
       "articleCount": 2,
@@ -964,25 +579,11 @@
       "filePath": "categories/items/cat-004e5ee5.json"
     },
     {
-      "category": "Q&A게시판",
-      "categoryId": "cat-bc5404b3",
-      "articleCount": 2,
-      "latestIssueNo": 219,
-      "filePath": "categories/items/cat-bc5404b3.json"
-    },
-    {
       "category": "퀴즈 및 퀴즈 정답",
       "categoryId": "cat-874358aa",
       "articleCount": 5,
       "latestIssueNo": 218,
       "filePath": "categories/items/cat-874358aa.json"
-    },
-    {
-      "category": "포토 에세이",
-      "categoryId": "cat-8f1ceef5",
-      "articleCount": 4,
-      "latestIssueNo": 218,
-      "filePath": "categories/items/cat-8f1ceef5.json"
     },
     {
       "category": "행복한 상생",
@@ -994,7 +595,7 @@
     {
       "category": "고사 한마디",
       "categoryId": "cat-bab84da9",
-      "articleCount": 74,
+      "articleCount": 82,
       "latestIssueNo": 217,
       "filePath": "categories/items/cat-bab84da9.json"
     },
@@ -1006,13 +607,6 @@
       "filePath": "categories/items/cat-00027779.json"
     },
     {
-      "category": "대순청소년 캠프",
-      "categoryId": "cat-5fa45998",
-      "articleCount": 5,
-      "latestIssueNo": 214,
-      "filePath": "categories/items/cat-5fa45998.json"
-    },
-    {
       "category": "외부기고",
       "categoryId": "cat-559d1ead",
       "articleCount": 4,
@@ -1022,7 +616,7 @@
     {
       "category": "퀴즈 및 퀴즈 정답자",
       "categoryId": "cat-6faeaa7a",
-      "articleCount": 83,
+      "articleCount": 84,
       "latestIssueNo": 214,
       "filePath": "categories/items/cat-6faeaa7a.json"
     },
@@ -1064,7 +658,7 @@
     {
       "category": "치성 이야기",
       "categoryId": "cat-e594af34",
-      "articleCount": 11,
+      "articleCount": 20,
       "latestIssueNo": 209,
       "filePath": "categories/items/cat-e594af34.json"
     },
@@ -1074,13 +668,6 @@
       "articleCount": 3,
       "latestIssueNo": 208,
       "filePath": "categories/items/cat-19455594.json"
-    },
-    {
-      "category": "청소년 여름캠프",
-      "categoryId": "cat-bab2762c",
-      "articleCount": 1,
-      "latestIssueNo": 208,
-      "filePath": "categories/items/cat-bab2762c.json"
     },
     {
       "category": "포정문 벽면 글",
@@ -1104,13 +691,6 @@
       "filePath": "categories/items/cat-886ddd18.json"
     },
     {
-      "category": "청소년 여름캠프 홍보",
-      "categoryId": "cat-56375f95",
-      "articleCount": 1,
-      "latestIssueNo": 207,
-      "filePath": "categories/items/cat-56375f95.json"
-    },
-    {
       "category": "대순문예전 홍보",
       "categoryId": "cat-af173714",
       "articleCount": 7,
@@ -1123,13 +703,6 @@
       "articleCount": 2,
       "latestIssueNo": 206,
       "filePath": "categories/items/cat-0052e794.json"
-    },
-    {
-      "category": "청소년여름캠프 홍보",
-      "categoryId": "cat-7c82d375",
-      "articleCount": 1,
-      "latestIssueNo": 206,
-      "filePath": "categories/items/cat-7c82d375.json"
     },
     {
       "category": "만화",
@@ -1146,13 +719,6 @@
       "filePath": "categories/items/cat-1944274d.json"
     },
     {
-      "category": "치성이야기",
-      "categoryId": "cat-89f4c594",
-      "articleCount": 9,
-      "latestIssueNo": 204,
-      "filePath": "categories/items/cat-89f4c594.json"
-    },
-    {
       "category": "해외소식",
       "categoryId": "cat-4ef8d218",
       "articleCount": 3,
@@ -1160,23 +726,9 @@
       "filePath": "categories/items/cat-4ef8d218.json"
     },
     {
-      "category": "겨울캠프 공지",
-      "categoryId": "cat-4cca04a4",
-      "articleCount": 2,
-      "latestIssueNo": 201,
-      "filePath": "categories/items/cat-4cca04a4.json"
-    },
-    {
-      "category": "도인탐방",
-      "categoryId": "cat-190402c0",
-      "articleCount": 28,
-      "latestIssueNo": 200,
-      "filePath": "categories/items/cat-190402c0.json"
-    },
-    {
       "category": "학술대회 소식",
       "categoryId": "cat-f876f621",
-      "articleCount": 1,
+      "articleCount": 2,
       "latestIssueNo": 200,
       "filePath": "categories/items/cat-f876f621.json"
     },
@@ -1216,20 +768,6 @@
       "filePath": "categories/items/cat-cc18f388.json"
     },
     {
-      "category": "대순청소년 여름캠프 홍보",
-      "categoryId": "cat-89ef2549",
-      "articleCount": 1,
-      "latestIssueNo": 196,
-      "filePath": "categories/items/cat-89ef2549.json"
-    },
-    {
-      "category": "대순청소년 여름캠프 공고",
-      "categoryId": "cat-89eaeda5",
-      "articleCount": 2,
-      "latestIssueNo": 195,
-      "filePath": "categories/items/cat-89eaeda5.json"
-    },
-    {
       "category": "대학생 종교문화답사 공고",
       "categoryId": "cat-db6e25d4",
       "articleCount": 2,
@@ -1237,31 +775,10 @@
       "filePath": "categories/items/cat-db6e25d4.json"
     },
     {
-      "category": "학술대회소식",
-      "categoryId": "cat-ffcd5001",
-      "articleCount": 1,
-      "latestIssueNo": 195,
-      "filePath": "categories/items/cat-ffcd5001.json"
-    },
-    {
-      "category": "전경속 역사인물",
-      "categoryId": "cat-6e9f1c54",
-      "articleCount": 13,
-      "latestIssueNo": 194,
-      "filePath": "categories/items/cat-6e9f1c54.json"
-    },
-    {
-      "category": "지명답사기",
-      "categoryId": "cat-5b3bb9e9",
-      "articleCount": 1,
-      "latestIssueNo": 194,
-      "filePath": "categories/items/cat-5b3bb9e9.json"
-    },
-    {
       "category": "지명 답사기",
       "categoryId": "cat-87925449",
-      "articleCount": 2,
-      "latestIssueNo": 193,
+      "articleCount": 3,
+      "latestIssueNo": 194,
       "filePath": "categories/items/cat-87925449.json"
     },
     {
@@ -1279,13 +796,6 @@
       "filePath": "categories/items/cat-6d10ea4e.json"
     },
     {
-      "category": "겨울캠프 공고",
-      "categoryId": "cat-4cca6184",
-      "articleCount": 2,
-      "latestIssueNo": 188,
-      "filePath": "categories/items/cat-4cca6184.json"
-    },
-    {
       "category": "28수(宿) 신명",
       "categoryId": "cat-af6fdbec",
       "articleCount": 35,
@@ -1298,13 +808,6 @@
       "articleCount": 7,
       "latestIssueNo": 186,
       "filePath": "categories/items/cat-3c5c578d.json"
-    },
-    {
-      "category": "독자 기고",
-      "categoryId": "cat-3d1cf300",
-      "articleCount": 1,
-      "latestIssueNo": 186,
-      "filePath": "categories/items/cat-3d1cf300.json"
     },
     {
       "category": "세계신종교학회 참관기②",
@@ -1323,7 +826,7 @@
     {
       "category": "벽화이야기",
       "categoryId": "cat-47d01974",
-      "articleCount": 11,
+      "articleCount": 14,
       "latestIssueNo": 185,
       "filePath": "categories/items/cat-47d01974.json"
     },
@@ -1349,32 +852,11 @@
       "filePath": "categories/items/cat-9c4fd719.json"
     },
     {
-      "category": "고사한마디",
-      "categoryId": "cat-1c61eaa9",
-      "articleCount": 8,
-      "latestIssueNo": 184,
-      "filePath": "categories/items/cat-1c61eaa9.json"
-    },
-    {
       "category": "DIVA 베트남 해외봉사 동행기",
       "categoryId": "cat-f3c2fb66",
       "articleCount": 1,
       "latestIssueNo": 184,
       "filePath": "categories/items/cat-f3c2fb66.json"
-    },
-    {
-      "category": "여름캠프 공고",
-      "categoryId": "cat-80f62d7c",
-      "articleCount": 3,
-      "latestIssueNo": 183,
-      "filePath": "categories/items/cat-80f62d7c.json"
-    },
-    {
-      "category": "전경지명답사기",
-      "categoryId": "cat-94cc7bb0",
-      "articleCount": 2,
-      "latestIssueNo": 183,
-      "filePath": "categories/items/cat-94cc7bb0.json"
     },
     {
       "category": "대순 화합 한마당",
@@ -1405,27 +887,6 @@
       "filePath": "categories/items/cat-f9a9c520.json"
     },
     {
-      "category": "전경 다시 읽기(13)",
-      "categoryId": "cat-91d6a00a",
-      "articleCount": 1,
-      "latestIssueNo": 180,
-      "filePath": "categories/items/cat-91d6a00a.json"
-    },
-    {
-      "category": "전경 다시 읽기(12)",
-      "categoryId": "cat-91d6a02b",
-      "articleCount": 1,
-      "latestIssueNo": 179,
-      "filePath": "categories/items/cat-91d6a02b.json"
-    },
-    {
-      "category": "전경속 역사 인물",
-      "categoryId": "cat-43b9b674",
-      "articleCount": 1,
-      "latestIssueNo": 179,
-      "filePath": "categories/items/cat-43b9b674.json"
-    },
-    {
       "category": "부녀회 홍보",
       "categoryId": "cat-f818b930",
       "articleCount": 1,
@@ -1440,46 +901,11 @@
       "filePath": "categories/items/cat-fb82585b.json"
     },
     {
-      "category": "2015년 겨울캠프 공고",
-      "categoryId": "cat-04066a86",
-      "articleCount": 2,
-      "latestIssueNo": 176,
-      "filePath": "categories/items/cat-04066a86.json"
-    },
-    {
-      "category": "전경 속 역사 인물",
-      "categoryId": "cat-053c8a54",
-      "articleCount": 7,
-      "latestIssueNo": 174,
-      "filePath": "categories/items/cat-053c8a54.json"
-    },
-    {
       "category": "치성음식 이야기",
       "categoryId": "cat-8b97b3a5",
       "articleCount": 3,
       "latestIssueNo": 174,
       "filePath": "categories/items/cat-8b97b3a5.json"
-    },
-    {
-      "category": "학술답사기",
-      "categoryId": "cat-e8bb2fb5",
-      "articleCount": 1,
-      "latestIssueNo": 174,
-      "filePath": "categories/items/cat-e8bb2fb5.json"
-    },
-    {
-      "category": "2015 대순문예공모전",
-      "categoryId": "cat-9bbc7936",
-      "articleCount": 3,
-      "latestIssueNo": 173,
-      "filePath": "categories/items/cat-9bbc7936.json"
-    },
-    {
-      "category": "벽화 이야기",
-      "categoryId": "cat-17ec36d4",
-      "articleCount": 3,
-      "latestIssueNo": 173,
-      "filePath": "categories/items/cat-17ec36d4.json"
     },
     {
       "category": "전경 지명 이야기",
@@ -1491,16 +917,9 @@
     {
       "category": "전경용어",
       "categoryId": "cat-5f771141",
-      "articleCount": 3,
+      "articleCount": 4,
       "latestIssueNo": 169,
       "filePath": "categories/items/cat-5f771141.json"
-    },
-    {
-      "category": "제20회 대순청소년여름캠프 공고",
-      "categoryId": "cat-4239d357",
-      "articleCount": 1,
-      "latestIssueNo": 169,
-      "filePath": "categories/items/cat-4239d357.json"
     },
     {
       "category": "2015년 대학생 종교문화답사",
@@ -1515,13 +934,6 @@
       "articleCount": 38,
       "latestIssueNo": 168,
       "filePath": "categories/items/cat-1906bb2c.json"
-    },
-    {
-      "category": "제20회 대순청소년여름캠프 안내",
-      "categoryId": "cat-422e8a1e",
-      "articleCount": 1,
-      "latestIssueNo": 168,
-      "filePath": "categories/items/cat-422e8a1e.json"
     },
     {
       "category": "대순문예 수기외 부분 금상",
@@ -1568,7 +980,7 @@
     {
       "category": "『典經』용어",
       "categoryId": "cat-7ebd37f2",
-      "articleCount": 35,
+      "articleCount": 36,
       "latestIssueNo": 162,
       "filePath": "categories/items/cat-7ebd37f2.json"
     },
@@ -1587,25 +999,11 @@
       "filePath": "categories/items/cat-e26f5071.json"
     },
     {
-      "category": "제19회 대순청소년 겨울캠프",
-      "categoryId": "cat-7d472e70",
-      "articleCount": 1,
-      "latestIssueNo": 162,
-      "filePath": "categories/items/cat-7d472e70.json"
-    },
-    {
-      "category": "청소년 캠프 소감문",
-      "categoryId": "cat-7b111540",
+      "category": "『典經』지명 답사기",
+      "categoryId": "cat-57e8bd83",
       "articleCount": 4,
-      "latestIssueNo": 162,
-      "filePath": "categories/items/cat-7b111540.json"
-    },
-    {
-      "category": "『典經』지명답사기",
-      "categoryId": "cat-84cb3263",
-      "articleCount": 1,
       "latestIssueNo": 161,
-      "filePath": "categories/items/cat-84cb3263.json"
+      "filePath": "categories/items/cat-57e8bd83.json"
     },
     {
       "category": "대순동화",
@@ -1617,14 +1015,14 @@
     {
       "category": "동양고전 읽기의 즐거움",
       "categoryId": "cat-b11340bc",
-      "articleCount": 23,
+      "articleCount": 25,
       "latestIssueNo": 161,
       "filePath": "categories/items/cat-b11340bc.json"
     },
     {
       "category": "『전경』속 역사인물",
       "categoryId": "cat-c22077f5",
-      "articleCount": 9,
+      "articleCount": 11,
       "latestIssueNo": 160,
       "filePath": "categories/items/cat-c22077f5.json"
     },
@@ -1643,13 +1041,6 @@
       "filePath": "categories/items/cat-d760f0b4.json"
     },
     {
-      "category": "대순문예공모 안내",
-      "categoryId": "cat-41c42808",
-      "articleCount": 1,
-      "latestIssueNo": 159,
-      "filePath": "categories/items/cat-41c42808.json"
-    },
-    {
       "category": "당신이어서 감사합니다!",
       "categoryId": "cat-409160b8",
       "articleCount": 1,
@@ -1666,7 +1057,7 @@
     {
       "category": "지명소개(상제님 편)",
       "categoryId": "cat-0159b6ac",
-      "articleCount": 5,
+      "articleCount": 8,
       "latestIssueNo": 157,
       "filePath": "categories/items/cat-0159b6ac.json"
     },
@@ -1699,13 +1090,6 @@
       "filePath": "categories/items/cat-f3e3d095.json"
     },
     {
-      "category": "지명 소개(상제님 편)",
-      "categoryId": "cat-aa74a2cc",
-      "articleCount": 1,
-      "latestIssueNo": 154,
-      "filePath": "categories/items/cat-aa74a2cc.json"
-    },
-    {
       "category": "연두 훈시",
       "categoryId": "cat-4fb862b1",
       "articleCount": 1,
@@ -1713,11 +1097,11 @@
       "filePath": "categories/items/cat-4fb862b1.json"
     },
     {
-      "category": "포덕교화기본원리Ⅱ",
-      "categoryId": "cat-bdae7a6d",
-      "articleCount": 1,
+      "category": "포덕교화기본원리",
+      "categoryId": "cat-2c89298c",
+      "articleCount": 2,
       "latestIssueNo": 153,
-      "filePath": "categories/items/cat-bdae7a6d.json"
+      "filePath": "categories/items/cat-2c89298c.json"
     },
     {
       "category": "대순종학과 문화답사 소감문",
@@ -1732,27 +1116,6 @@
       "articleCount": 7,
       "latestIssueNo": 152,
       "filePath": "categories/items/cat-1bc82580.json"
-    },
-    {
-      "category": "지명소개(상제님편)",
-      "categoryId": "cat-0010a5ec",
-      "articleCount": 2,
-      "latestIssueNo": 152,
-      "filePath": "categories/items/cat-0010a5ec.json"
-    },
-    {
-      "category": "퀴즈및퀴즈정답자",
-      "categoryId": "cat-5bf81cba",
-      "articleCount": 1,
-      "latestIssueNo": 152,
-      "filePath": "categories/items/cat-5bf81cba.json"
-    },
-    {
-      "category": "『典經』 용어",
-      "categoryId": "cat-534a32b2",
-      "articleCount": 1,
-      "latestIssueNo": 151,
-      "filePath": "categories/items/cat-534a32b2.json"
     },
     {
       "category": "종교산책",
@@ -1771,30 +1134,16 @@
     {
       "category": "금강산 이야기",
       "categoryId": "cat-7fd79270",
-      "articleCount": 90,
+      "articleCount": 113,
       "latestIssueNo": 150,
       "filePath": "categories/items/cat-7fd79270.json"
     },
     {
-      "category": "동양고전읽기의 즐거움",
-      "categoryId": "cat-c9a88dbc",
-      "articleCount": 2,
+      "category": "상제님의 발자취를 찾아서",
+      "categoryId": "cat-ec4f1306",
+      "articleCount": 85,
       "latestIssueNo": 149,
-      "filePath": "categories/items/cat-c9a88dbc.json"
-    },
-    {
-      "category": "상제님의 발자취를 찾아서(85)",
-      "categoryId": "cat-d422b0ea",
-      "articleCount": 1,
-      "latestIssueNo": 149,
-      "filePath": "categories/items/cat-d422b0ea.json"
-    },
-    {
-      "category": "상제님의 발자취를 찾아서(84)",
-      "categoryId": "cat-d422b08b",
-      "articleCount": 1,
-      "latestIssueNo": 148,
-      "filePath": "categories/items/cat-d422b08b.json"
+      "filePath": "categories/items/cat-ec4f1306.json"
     },
     {
       "category": "인문고전 산책",
@@ -1802,13 +1151,6 @@
       "articleCount": 3,
       "latestIssueNo": 148,
       "filePath": "categories/items/cat-405cec94.json"
-    },
-    {
-      "category": "상제님의 발자취를 찾아서(83)",
-      "categoryId": "cat-d422b12c",
-      "articleCount": 1,
-      "latestIssueNo": 147,
-      "filePath": "categories/items/cat-d422b12c.json"
     },
     {
       "category": "대순광장①",
@@ -1825,39 +1167,11 @@
       "filePath": "categories/items/cat-41be2f0c.json"
     },
     {
-      "category": "상제님의 발자취를 찾아서(82)",
-      "categoryId": "cat-d422b0cd",
-      "articleCount": 1,
-      "latestIssueNo": 146,
-      "filePath": "categories/items/cat-d422b0cd.json"
-    },
-    {
-      "category": "대순청소년 여름캠프",
-      "categoryId": "cat-d4a82870",
-      "articleCount": 1,
-      "latestIssueNo": 145,
-      "filePath": "categories/items/cat-d4a82870.json"
-    },
-    {
-      "category": "상제님의 발자취를 찾아서(81)",
-      "categoryId": "cat-d422b16e",
-      "articleCount": 1,
-      "latestIssueNo": 145,
-      "filePath": "categories/items/cat-d422b16e.json"
-    },
-    {
       "category": "춘계체육대회",
       "categoryId": "cat-19698780",
       "articleCount": 4,
       "latestIssueNo": 145,
       "filePath": "categories/items/cat-19698780.json"
-    },
-    {
-      "category": "상제님의 발자취를 찾아서(80)",
-      "categoryId": "cat-d422b10f",
-      "articleCount": 1,
-      "latestIssueNo": 144,
-      "filePath": "categories/items/cat-d422b10f.json"
     },
     {
       "category": "종교산책(한국종교편)",
@@ -1874,25 +1188,11 @@
       "filePath": "categories/items/cat-9239cf59.json"
     },
     {
-      "category": "상제님의 발자취를 찾아서(79)",
-      "categoryId": "cat-d422b4a9",
-      "articleCount": 1,
-      "latestIssueNo": 143,
-      "filePath": "categories/items/cat-d422b4a9.json"
-    },
-    {
       "category": "대순문예(동상)",
       "categoryId": "cat-92340fd0",
       "articleCount": 1,
       "latestIssueNo": 142,
       "filePath": "categories/items/cat-92340fd0.json"
-    },
-    {
-      "category": "상제님의 발자취를 찾아서(78)",
-      "categoryId": "cat-d422b488",
-      "articleCount": 1,
-      "latestIssueNo": 142,
-      "filePath": "categories/items/cat-d422b488.json"
     },
     {
       "category": "일각문(一覺文)",
@@ -1907,13 +1207,6 @@
       "articleCount": 1,
       "latestIssueNo": 141,
       "filePath": "categories/items/cat-939b0149.json"
-    },
-    {
-      "category": "상제님의 발자취를 찾아서(77)",
-      "categoryId": "cat-d422b667",
-      "articleCount": 1,
-      "latestIssueNo": 141,
-      "filePath": "categories/items/cat-d422b667.json"
     },
     {
       "category": "신년사",
@@ -1944,13 +1237,6 @@
       "filePath": "categories/items/cat-92428a01.json"
     },
     {
-      "category": "상제님의 발자취를 찾아서(76)",
-      "categoryId": "cat-d422b646",
-      "articleCount": 1,
-      "latestIssueNo": 140,
-      "filePath": "categories/items/cat-d422b646.json"
-    },
-    {
       "category": "대순문예(대상)",
       "categoryId": "cat-92262d09",
       "articleCount": 1,
@@ -1958,25 +1244,11 @@
       "filePath": "categories/items/cat-92262d09.json"
     },
     {
-      "category": "상제님의 발자취를 찾아서(75)",
-      "categoryId": "cat-d422b625",
-      "articleCount": 1,
-      "latestIssueNo": 139,
-      "filePath": "categories/items/cat-d422b625.json"
-    },
-    {
       "category": "인문학 고전산책",
       "categoryId": "cat-4b7f720d",
       "articleCount": 1,
       "latestIssueNo": 139,
       "filePath": "categories/items/cat-4b7f720d.json"
-    },
-    {
-      "category": "상제님의 발자취를 찾아서(74)",
-      "categoryId": "cat-d422b604",
-      "articleCount": 1,
-      "latestIssueNo": 138,
-      "filePath": "categories/items/cat-d422b604.json"
     },
     {
       "category": "외부기고(한글날 특집)",
@@ -1993,20 +1265,6 @@
       "filePath": "categories/items/cat-f2e8cd6d.json"
     },
     {
-      "category": "상제님의 발자취를 찾아서(73)",
-      "categoryId": "cat-d422b5e3",
-      "articleCount": 1,
-      "latestIssueNo": 137,
-      "filePath": "categories/items/cat-d422b5e3.json"
-    },
-    {
-      "category": "상제님의 발자취를 찾아서(72)",
-      "categoryId": "cat-d422b5c2",
-      "articleCount": 1,
-      "latestIssueNo": 136,
-      "filePath": "categories/items/cat-d422b5c2.json"
-    },
-    {
       "category": "온고지신",
       "categoryId": "cat-558262ad",
       "articleCount": 14,
@@ -2019,20 +1277,6 @@
       "articleCount": 1,
       "latestIssueNo": 136,
       "filePath": "categories/items/cat-850b1019.json"
-    },
-    {
-      "category": "『典經』지명 답사기",
-      "categoryId": "cat-57e8bd83",
-      "articleCount": 3,
-      "latestIssueNo": 135,
-      "filePath": "categories/items/cat-57e8bd83.json"
-    },
-    {
-      "category": "상제님의 발자취를 찾아서(71)",
-      "categoryId": "cat-d422b5a1",
-      "articleCount": 1,
-      "latestIssueNo": 135,
-      "filePath": "categories/items/cat-d422b5a1.json"
     },
     {
       "category": "영화 속으로(내가 본 영화)",
@@ -2049,13 +1293,6 @@
       "filePath": "categories/items/cat-3d11bbcc.json"
     },
     {
-      "category": "상제님의 발자취를 찾아서(70)",
-      "categoryId": "cat-d422b580",
-      "articleCount": 1,
-      "latestIssueNo": 134,
-      "filePath": "categories/items/cat-d422b580.json"
-    },
-    {
       "category": "영화 속의로(내가 본 영화)",
       "categoryId": "cat-098323a1",
       "articleCount": 1,
@@ -2068,13 +1305,6 @@
       "articleCount": 1,
       "latestIssueNo": 133,
       "filePath": "categories/items/cat-4283942d.json"
-    },
-    {
-      "category": "상제님의 발자취를 찾아서(68)",
-      "categoryId": "cat-d422b889",
-      "articleCount": 2,
-      "latestIssueNo": 133,
-      "filePath": "categories/items/cat-d422b889.json"
     },
     {
       "category": "영상화보",
@@ -2096,27 +1326,6 @@
       "articleCount": 28,
       "latestIssueNo": 131,
       "filePath": "categories/items/cat-d14fb6af.json"
-    },
-    {
-      "category": "상제님의 발자취를 찾아서(67)",
-      "categoryId": "cat-d422baa6",
-      "articleCount": 1,
-      "latestIssueNo": 131,
-      "filePath": "categories/items/cat-d422baa6.json"
-    },
-    {
-      "category": "상제님의 발자취를 찾아서(66)",
-      "categoryId": "cat-d422ba47",
-      "articleCount": 1,
-      "latestIssueNo": 130,
-      "filePath": "categories/items/cat-d422ba47.json"
-    },
-    {
-      "category": "상제님의 발자취를 찾아서(64)",
-      "categoryId": "cat-d422ba05",
-      "articleCount": 2,
-      "latestIssueNo": 129,
-      "filePath": "categories/items/cat-d422ba05.json"
     },
     {
       "category": "신(新)생활관",
@@ -2154,13 +1363,6 @@
       "filePath": "categories/items/cat-e0088a50.json"
     },
     {
-      "category": "상제님의 발자취를 찾아서(63)",
-      "categoryId": "cat-d422ba22",
-      "articleCount": 1,
-      "latestIssueNo": 127,
-      "filePath": "categories/items/cat-d422ba22.json"
-    },
-    {
       "category": "「전경」속 역사인물",
       "categoryId": "cat-0e02dd35",
       "articleCount": 4,
@@ -2168,25 +1370,11 @@
       "filePath": "categories/items/cat-0e02dd35.json"
     },
     {
-      "category": "금강산 이야기(77)",
-      "categoryId": "cat-ed2e8851",
-      "articleCount": 1,
-      "latestIssueNo": 126,
-      "filePath": "categories/items/cat-ed2e8851.json"
-    },
-    {
       "category": "대순문예 입상작",
       "categoryId": "cat-93a6893c",
       "articleCount": 3,
       "latestIssueNo": 126,
       "filePath": "categories/items/cat-93a6893c.json"
-    },
-    {
-      "category": "상제님의 발자취를 찾아서(62)",
-      "categoryId": "cat-d422b9c3",
-      "articleCount": 1,
-      "latestIssueNo": 126,
-      "filePath": "categories/items/cat-d422b9c3.json"
     },
     {
       "category": "취재기",
@@ -2203,25 +1391,11 @@
       "filePath": "categories/items/cat-853c0dd9.json"
     },
     {
-      "category": "금강산 이야기(76)",
-      "categoryId": "cat-ed2e88b0",
-      "articleCount": 1,
-      "latestIssueNo": 125,
-      "filePath": "categories/items/cat-ed2e88b0.json"
-    },
-    {
       "category": "독자 코너 / 독자 사연",
       "categoryId": "cat-3cd1b40a",
       "articleCount": 2,
       "latestIssueNo": 125,
       "filePath": "categories/items/cat-3cd1b40a.json"
-    },
-    {
-      "category": "상제님의 발자취를 찾아서(61)",
-      "categoryId": "cat-d422b9e0",
-      "articleCount": 1,
-      "latestIssueNo": 125,
-      "filePath": "categories/items/cat-d422b9e0.json"
     },
     {
       "category": "우리 놀이의 문화사",
@@ -2231,34 +1405,6 @@
       "filePath": "categories/items/cat-dc9345b5.json"
     },
     {
-      "category": "금강산 이야기 (75)",
-      "categoryId": "cat-9276c673",
-      "articleCount": 1,
-      "latestIssueNo": 124,
-      "filePath": "categories/items/cat-9276c673.json"
-    },
-    {
-      "category": "상제님의 발자취를 찾아서 (60)",
-      "categoryId": "cat-57e87a61",
-      "articleCount": 1,
-      "latestIssueNo": 124,
-      "filePath": "categories/items/cat-57e87a61.json"
-    },
-    {
-      "category": "청소년 캠프",
-      "categoryId": "cat-0d94c2c4",
-      "articleCount": 1,
-      "latestIssueNo": 124,
-      "filePath": "categories/items/cat-0d94c2c4.json"
-    },
-    {
-      "category": "금강산 이야기 (74)",
-      "categoryId": "cat-9276c652",
-      "articleCount": 1,
-      "latestIssueNo": 123,
-      "filePath": "categories/items/cat-9276c652.json"
-    },
-    {
       "category": "내가 본 영화",
       "categoryId": "cat-52b30a9c",
       "articleCount": 1,
@@ -2266,32 +1412,11 @@
       "filePath": "categories/items/cat-52b30a9c.json"
     },
     {
-      "category": "상제님의 발자취를 찾아서 (59)",
-      "categoryId": "cat-57e88e0b",
-      "articleCount": 1,
-      "latestIssueNo": 123,
-      "filePath": "categories/items/cat-57e88e0b.json"
-    },
-    {
-      "category": "금강산 이야기 (73)",
-      "categoryId": "cat-9276c6b5",
-      "articleCount": 1,
+      "category": "대학생코너",
+      "categoryId": "cat-35a40ddd",
+      "articleCount": 81,
       "latestIssueNo": 122,
-      "filePath": "categories/items/cat-9276c6b5.json"
-    },
-    {
-      "category": "대학생 코너",
-      "categoryId": "cat-e722c5dd",
-      "articleCount": 29,
-      "latestIssueNo": 122,
-      "filePath": "categories/items/cat-e722c5dd.json"
-    },
-    {
-      "category": "상제님의 발자취를 찾아서 (58)",
-      "categoryId": "cat-57e88e6a",
-      "articleCount": 1,
-      "latestIssueNo": 122,
-      "filePath": "categories/items/cat-57e88e6a.json"
+      "filePath": "categories/items/cat-35a40ddd.json"
     },
     {
       "category": "종교학 관점에서 본 민간신앙",
@@ -2306,20 +1431,6 @@
       "articleCount": 1,
       "latestIssueNo": 122,
       "filePath": "categories/items/cat-a750f2f9.json"
-    },
-    {
-      "category": "금강산 이야기 (72)",
-      "categoryId": "cat-9276c694",
-      "articleCount": 1,
-      "latestIssueNo": 121,
-      "filePath": "categories/items/cat-9276c694.json"
-    },
-    {
-      "category": "상제님의 발자취를 찾아서 (57)",
-      "categoryId": "cat-57e88f45",
-      "articleCount": 1,
-      "latestIssueNo": 121,
-      "filePath": "categories/items/cat-57e88f45.json"
     },
     {
       "category": "신성불보살 이야기",
@@ -2343,46 +1454,11 @@
       "filePath": "categories/items/cat-d226f6af.json"
     },
     {
-      "category": "금강산 이야기 (71)",
-      "categoryId": "cat-9276c6f7",
-      "articleCount": 1,
-      "latestIssueNo": 120,
-      "filePath": "categories/items/cat-9276c6f7.json"
-    },
-    {
-      "category": "상제님의 발자취를 찾아서 (56)",
-      "categoryId": "cat-57e88fa4",
-      "articleCount": 1,
-      "latestIssueNo": 120,
-      "filePath": "categories/items/cat-57e88fa4.json"
-    },
-    {
-      "category": "금강산 이야기(70)",
-      "categoryId": "cat-ed2e8976",
-      "articleCount": 1,
+      "category": "기획연재-우리 놀이의 문화사",
+      "categoryId": "cat-d642c579",
+      "articleCount": 3,
       "latestIssueNo": 119,
-      "filePath": "categories/items/cat-ed2e8976.json"
-    },
-    {
-      "category": "기획연재 - 우리 놀이의 문화사",
-      "categoryId": "cat-3a956399",
-      "articleCount": 1,
-      "latestIssueNo": 119,
-      "filePath": "categories/items/cat-3a956399.json"
-    },
-    {
-      "category": "상제님의 발자취를 찾아서(55)",
-      "categoryId": "cat-d422bea7",
-      "articleCount": 1,
-      "latestIssueNo": 119,
-      "filePath": "categories/items/cat-d422bea7.json"
-    },
-    {
-      "category": "금강산 이야기(69)",
-      "categoryId": "cat-ed2e7bde",
-      "articleCount": 1,
-      "latestIssueNo": 118,
-      "filePath": "categories/items/cat-ed2e7bde.json"
+      "filePath": "categories/items/cat-d642c579.json"
     },
     {
       "category": "기획연재-우리 놀의의 문화사",
@@ -2392,20 +1468,6 @@
       "filePath": "categories/items/cat-0abc5e95.json"
     },
     {
-      "category": "상제님의 발자취를 찾아서(54)",
-      "categoryId": "cat-d422be86",
-      "articleCount": 1,
-      "latestIssueNo": 118,
-      "filePath": "categories/items/cat-d422be86.json"
-    },
-    {
-      "category": "Q & A 게시판",
-      "categoryId": "cat-10de5533",
-      "articleCount": 3,
-      "latestIssueNo": 118,
-      "filePath": "categories/items/cat-10de5533.json"
-    },
-    {
       "category": "『典經』속 옛 이야기",
       "categoryId": "cat-f4a1dc81",
       "articleCount": 1,
@@ -2413,39 +1475,11 @@
       "filePath": "categories/items/cat-f4a1dc81.json"
     },
     {
-      "category": "기획연재-우리 놀이의 문화사",
-      "categoryId": "cat-d642c579",
-      "articleCount": 2,
-      "latestIssueNo": 117,
-      "filePath": "categories/items/cat-d642c579.json"
-    },
-    {
-      "category": "상제님의 발자취를 찾아서(53)",
-      "categoryId": "cat-d422bde1",
-      "articleCount": 1,
-      "latestIssueNo": 117,
-      "filePath": "categories/items/cat-d422bde1.json"
-    },
-    {
       "category": "수기",
       "categoryId": "cat-0051c16d",
       "articleCount": 236,
       "latestIssueNo": 117,
       "filePath": "categories/items/cat-0051c16d.json"
-    },
-    {
-      "category": "대학생코너",
-      "categoryId": "cat-35a40ddd",
-      "articleCount": 52,
-      "latestIssueNo": 116,
-      "filePath": "categories/items/cat-35a40ddd.json"
-    },
-    {
-      "category": "상제님의 발자취를 찾아서(52)",
-      "categoryId": "cat-d422bdc0",
-      "articleCount": 1,
-      "latestIssueNo": 116,
-      "filePath": "categories/items/cat-d422bdc0.json"
     },
     {
       "category": "설문조사",
@@ -2476,53 +1510,11 @@
       "filePath": "categories/items/cat-2bbb88cc.json"
     },
     {
-      "category": "상제님의 발자취를 찾아서(51)",
-      "categoryId": "cat-d422be23",
-      "articleCount": 1,
-      "latestIssueNo": 115,
-      "filePath": "categories/items/cat-d422be23.json"
-    },
-    {
-      "category": "다시보는 우리문화",
-      "categoryId": "cat-31bff6ad",
-      "articleCount": 15,
-      "latestIssueNo": 114,
-      "filePath": "categories/items/cat-31bff6ad.json"
-    },
-    {
-      "category": "상제님의 발자취를 찾아서(50)",
-      "categoryId": "cat-d422be02",
-      "articleCount": 1,
-      "latestIssueNo": 114,
-      "filePath": "categories/items/cat-d422be02.json"
-    },
-    {
-      "category": "상제님의 발자취를 찾아서(49)",
-      "categoryId": "cat-d422c16a",
-      "articleCount": 1,
-      "latestIssueNo": 113,
-      "filePath": "categories/items/cat-d422c16a.json"
-    },
-    {
       "category": "기획연재-숨겨진 이야기(결의편)",
       "categoryId": "cat-e2a56e04",
       "articleCount": 1,
       "latestIssueNo": 112,
       "filePath": "categories/items/cat-e2a56e04.json"
-    },
-    {
-      "category": "상제님의 발자취를 찾아서(48)",
-      "categoryId": "cat-d422c10b",
-      "articleCount": 1,
-      "latestIssueNo": 112,
-      "filePath": "categories/items/cat-d422c10b.json"
-    },
-    {
-      "category": "상제님의 발자취를 찾아서(47)",
-      "categoryId": "cat-d422c2a4",
-      "articleCount": 1,
-      "latestIssueNo": 111,
-      "filePath": "categories/items/cat-d422c2a4.json"
     },
     {
       "category": "함께하는 공간",
@@ -2532,25 +1524,11 @@
       "filePath": "categories/items/cat-906030e8.json"
     },
     {
-      "category": "상제님의 발자취를 찾아서(46)",
-      "categoryId": "cat-d422c245",
-      "articleCount": 1,
-      "latestIssueNo": 110,
-      "filePath": "categories/items/cat-d422c245.json"
-    },
-    {
       "category": "『典經』속 지명",
       "categoryId": "cat-28b82987",
       "articleCount": 2,
       "latestIssueNo": 109,
       "filePath": "categories/items/cat-28b82987.json"
-    },
-    {
-      "category": "상제님의 발자취를 찾아서(45)",
-      "categoryId": "cat-d422c2e6",
-      "articleCount": 1,
-      "latestIssueNo": 109,
-      "filePath": "categories/items/cat-d422c2e6.json"
     },
     {
       "category": "『典經』민속자료",
@@ -2567,46 +1545,11 @@
       "filePath": "categories/items/cat-36df7b98.json"
     },
     {
-      "category": "상제님의 발자취를 찾아서(44)",
-      "categoryId": "cat-d422c287",
-      "articleCount": 1,
-      "latestIssueNo": 108,
-      "filePath": "categories/items/cat-d422c287.json"
-    },
-    {
-      "category": "상제님의 발자취를 찾아서(43)",
-      "categoryId": "cat-d422c220",
-      "articleCount": 1,
-      "latestIssueNo": 107,
-      "filePath": "categories/items/cat-d422c220.json"
-    },
-    {
-      "category": "상제님의 발자취를 찾아서(42)",
-      "categoryId": "cat-d422c1c1",
-      "articleCount": 1,
-      "latestIssueNo": 106,
-      "filePath": "categories/items/cat-d422c1c1.json"
-    },
-    {
-      "category": "상제님의 발자취를 찾아서(41)",
-      "categoryId": "cat-d422c262",
-      "articleCount": 1,
-      "latestIssueNo": 105,
-      "filePath": "categories/items/cat-d422c262.json"
-    },
-    {
       "category": "온고지신(溫故知新)",
       "categoryId": "cat-3fb91d77",
       "articleCount": 14,
       "latestIssueNo": 105,
       "filePath": "categories/items/cat-3fb91d77.json"
-    },
-    {
-      "category": "상제님의 발자취를 찾아서(40)",
-      "categoryId": "cat-d422c203",
-      "articleCount": 1,
-      "latestIssueNo": 104,
-      "filePath": "categories/items/cat-d422c203.json"
     },
     {
       "category": "시론",
@@ -2623,13 +1566,6 @@
       "filePath": "categories/items/cat-26c43d1c.json"
     },
     {
-      "category": "상제님의 발자취를 찾아서(39)",
-      "categoryId": "cat-d422c5ad",
-      "articleCount": 1,
-      "latestIssueNo": 103,
-      "filePath": "categories/items/cat-d422c5ad.json"
-    },
-    {
       "category": "이달의 책",
       "categoryId": "cat-249d1400",
       "articleCount": 14,
@@ -2644,20 +1580,6 @@
       "filePath": "categories/items/cat-b8315d53.json"
     },
     {
-      "category": "상제님의 발자취를 찾아서(38)",
-      "categoryId": "cat-d422c58c",
-      "articleCount": 1,
-      "latestIssueNo": 102,
-      "filePath": "categories/items/cat-d422c58c.json"
-    },
-    {
-      "category": "상제님의 발자취를 찾아서(37)",
-      "categoryId": "cat-d422c663",
-      "articleCount": 1,
-      "latestIssueNo": 101,
-      "filePath": "categories/items/cat-d422c663.json"
-    },
-    {
       "category": "격려사",
       "categoryId": "cat-08f51704",
       "articleCount": 3,
@@ -2665,25 +1587,11 @@
       "filePath": "categories/items/cat-08f51704.json"
     },
     {
-      "category": "대순회보 100호 특집1",
-      "categoryId": "cat-07b85491",
-      "articleCount": 1,
+      "category": "대순회보 100호 특집",
+      "categoryId": "cat-d1b040a0",
+      "articleCount": 2,
       "latestIssueNo": 100,
-      "filePath": "categories/items/cat-07b85491.json"
-    },
-    {
-      "category": "대순회보 100호 특집2",
-      "categoryId": "cat-07b85492",
-      "articleCount": 1,
-      "latestIssueNo": 100,
-      "filePath": "categories/items/cat-07b85492.json"
-    },
-    {
-      "category": "상제님의 발자취를 찾아서(36)",
-      "categoryId": "cat-d422c642",
-      "articleCount": 1,
-      "latestIssueNo": 100,
-      "filePath": "categories/items/cat-d422c642.json"
+      "filePath": "categories/items/cat-d1b040a0.json"
     },
     {
       "category": "세계는 지금",
@@ -2693,46 +1601,11 @@
       "filePath": "categories/items/cat-cbdea005.json"
     },
     {
-      "category": "상제님의 발자취를 찾아서(35)",
-      "categoryId": "cat-d422c621",
-      "articleCount": 1,
-      "latestIssueNo": 99,
-      "filePath": "categories/items/cat-d422c621.json"
-    },
-    {
-      "category": "상제님의 발자취를 찾아서(34)",
-      "categoryId": "cat-d422c600",
-      "articleCount": 1,
+      "category": "제주도 답사",
+      "categoryId": "cat-8152bcf8",
+      "articleCount": 3,
       "latestIssueNo": 98,
-      "filePath": "categories/items/cat-d422c600.json"
-    },
-    {
-      "category": "제주도 답사(3)",
-      "categoryId": "cat-3fb0926a",
-      "articleCount": 1,
-      "latestIssueNo": 98,
-      "filePath": "categories/items/cat-3fb0926a.json"
-    },
-    {
-      "category": "상제님의 발자취를 찾아서(33)",
-      "categoryId": "cat-d422c6e7",
-      "articleCount": 1,
-      "latestIssueNo": 97,
-      "filePath": "categories/items/cat-d422c6e7.json"
-    },
-    {
-      "category": "제주도 답사(2)",
-      "categoryId": "cat-3fb0920b",
-      "articleCount": 1,
-      "latestIssueNo": 97,
-      "filePath": "categories/items/cat-3fb0920b.json"
-    },
-    {
-      "category": "상제님의 발자취를 찾아서(32)",
-      "categoryId": "cat-d422c6c6",
-      "articleCount": 1,
-      "latestIssueNo": 96,
-      "filePath": "categories/items/cat-d422c6c6.json"
+      "filePath": "categories/items/cat-8152bcf8.json"
     },
     {
       "category": "인물 돋보기",
@@ -2742,25 +1615,11 @@
       "filePath": "categories/items/cat-f0d074ee.json"
     },
     {
-      "category": "제주도 답사(1)",
-      "categoryId": "cat-3fb09228",
-      "articleCount": 1,
-      "latestIssueNo": 96,
-      "filePath": "categories/items/cat-3fb09228.json"
-    },
-    {
       "category": "춘계체육대회 사진전",
       "categoryId": "cat-3b18a64c",
       "articleCount": 1,
       "latestIssueNo": 96,
       "filePath": "categories/items/cat-3b18a64c.json"
-    },
-    {
-      "category": "상제님의 발자취를 찾아서(31)",
-      "categoryId": "cat-d422c6a5",
-      "articleCount": 1,
-      "latestIssueNo": 95,
-      "filePath": "categories/items/cat-d422c6a5.json"
     },
     {
       "category": "지남거(指南車)",
@@ -2770,46 +1629,11 @@
       "filePath": "categories/items/cat-2be04ce6.json"
     },
     {
-      "category": "상제님의 발자취를 찾아서(30)",
-      "categoryId": "cat-d422c684",
-      "articleCount": 1,
-      "latestIssueNo": 94,
-      "filePath": "categories/items/cat-d422c684.json"
-    },
-    {
-      "category": "상제님의 발자취를 찾아서(29)",
-      "categoryId": "cat-d422c9ec",
-      "articleCount": 1,
-      "latestIssueNo": 93,
-      "filePath": "categories/items/cat-d422c9ec.json"
-    },
-    {
-      "category": "상제님의 발자취를 찾아서(28)",
-      "categoryId": "cat-d422c98d",
-      "articleCount": 1,
-      "latestIssueNo": 92,
-      "filePath": "categories/items/cat-d422c98d.json"
-    },
-    {
       "category": "정보마당",
       "categoryId": "cat-5f3e3d75",
       "articleCount": 1,
       "latestIssueNo": 92,
       "filePath": "categories/items/cat-5f3e3d75.json"
-    },
-    {
-      "category": "금강산이야기",
-      "categoryId": "cat-88c3d150",
-      "articleCount": 14,
-      "latestIssueNo": 91,
-      "filePath": "categories/items/cat-88c3d150.json"
-    },
-    {
-      "category": "상제님의 발자취를 찾아서(27)",
-      "categoryId": "cat-d422caa2",
-      "articleCount": 1,
-      "latestIssueNo": 91,
-      "filePath": "categories/items/cat-d422caa2.json"
     },
     {
       "category": "전경 민속자료",
@@ -2819,32 +1643,11 @@
       "filePath": "categories/items/cat-079a2f31.json"
     },
     {
-      "category": "전경 용어",
-      "categoryId": "cat-4d55c821",
-      "articleCount": 1,
-      "latestIssueNo": 91,
-      "filePath": "categories/items/cat-4d55c821.json"
-    },
-    {
       "category": "법무소식",
       "categoryId": "cat-1f91b4d5",
       "articleCount": 1,
       "latestIssueNo": 90,
       "filePath": "categories/items/cat-1f91b4d5.json"
-    },
-    {
-      "category": "상제님의 발자취를 찾아서(26)",
-      "categoryId": "cat-d422ca43",
-      "articleCount": 1,
-      "latestIssueNo": 90,
-      "filePath": "categories/items/cat-d422ca43.json"
-    },
-    {
-      "category": "상제님의 발자취를 찾아서(25)",
-      "categoryId": "cat-d422ca60",
-      "articleCount": 1,
-      "latestIssueNo": 89,
-      "filePath": "categories/items/cat-d422ca60.json"
     },
     {
       "category": "수칙(守則)",
@@ -2854,25 +1657,11 @@
       "filePath": "categories/items/cat-21557fea.json"
     },
     {
-      "category": "상제님의 발자취를 찾아서(24)",
-      "categoryId": "cat-d422ca01",
-      "articleCount": 1,
-      "latestIssueNo": 88,
-      "filePath": "categories/items/cat-d422ca01.json"
-    },
-    {
       "category": "가을 테마기획",
       "categoryId": "cat-2749d678",
       "articleCount": 2,
       "latestIssueNo": 87,
       "filePath": "categories/items/cat-2749d678.json"
-    },
-    {
-      "category": "상제님의 발자취를 찾아서(23)",
-      "categoryId": "cat-d422cb26",
-      "articleCount": 1,
-      "latestIssueNo": 87,
-      "filePath": "categories/items/cat-d422cb26.json"
     },
     {
       "category": "기행문",
@@ -2882,25 +1671,11 @@
       "filePath": "categories/items/cat-08f06804.json"
     },
     {
-      "category": "상제님의 발자취를 찾아서(22)",
-      "categoryId": "cat-d422cac7",
-      "articleCount": 1,
-      "latestIssueNo": 86,
-      "filePath": "categories/items/cat-d422cac7.json"
-    },
-    {
       "category": "훈회",
       "categoryId": "cat-004e0781",
       "articleCount": 2,
       "latestIssueNo": 86,
       "filePath": "categories/items/cat-004e0781.json"
-    },
-    {
-      "category": "상제님의 발자취를 찾아서(21)",
-      "categoryId": "cat-d422cae4",
-      "articleCount": 1,
-      "latestIssueNo": 85,
-      "filePath": "categories/items/cat-d422cae4.json"
     },
     {
       "category": "외부기고 _ 내가 본 대순진리회",
@@ -2917,13 +1692,6 @@
       "filePath": "categories/items/cat-0c620db9.json"
     },
     {
-      "category": "상제님의 발자취를 찾아서(20)",
-      "categoryId": "cat-d422ca85",
-      "articleCount": 1,
-      "latestIssueNo": 84,
-      "filePath": "categories/items/cat-d422ca85.json"
-    },
-    {
       "category": "춘계대순한마당 사진전",
       "categoryId": "cat-9c207404",
       "articleCount": 2,
@@ -2936,13 +1704,6 @@
       "articleCount": 2,
       "latestIssueNo": 83,
       "filePath": "categories/items/cat-b5605fb8.json"
-    },
-    {
-      "category": "상제님의 발자취를 찾아서(19)",
-      "categoryId": "cat-d422ce2f",
-      "articleCount": 1,
-      "latestIssueNo": 83,
-      "filePath": "categories/items/cat-d422ce2f.json"
     },
     {
       "category": "수기-춘계백일장 당선작",
@@ -2959,13 +1720,6 @@
       "filePath": "categories/items/cat-fcf887ac.json"
     },
     {
-      "category": "상제님의 발자취를 찾아서(18)",
-      "categoryId": "cat-d422ce0e",
-      "articleCount": 1,
-      "latestIssueNo": 82,
-      "filePath": "categories/items/cat-d422ce0e.json"
-    },
-    {
       "category": "감사원장 담화",
       "categoryId": "cat-30d9e6cc",
       "articleCount": 1,
@@ -2973,53 +1727,11 @@
       "filePath": "categories/items/cat-30d9e6cc.json"
     },
     {
-      "category": "상제님의 발자취를 찾아서(17)",
-      "categoryId": "cat-d422ce61",
-      "articleCount": 1,
-      "latestIssueNo": 81,
-      "filePath": "categories/items/cat-d422ce61.json"
-    },
-    {
-      "category": "상제님의 발자취를 찾아서(16)",
-      "categoryId": "cat-d422ce40",
-      "articleCount": 1,
-      "latestIssueNo": 80,
-      "filePath": "categories/items/cat-d422ce40.json"
-    },
-    {
-      "category": "상제님의 발자취를 찾아서(15)",
-      "categoryId": "cat-d422cea3",
-      "articleCount": 1,
-      "latestIssueNo": 79,
-      "filePath": "categories/items/cat-d422cea3.json"
-    },
-    {
-      "category": "『전경』 속 역사인물",
-      "categoryId": "cat-4af23a75",
-      "articleCount": 2,
-      "latestIssueNo": 78,
-      "filePath": "categories/items/cat-4af23a75.json"
-    },
-    {
-      "category": "상제님의 발자취를 찾아서(14)",
-      "categoryId": "cat-d422ce82",
-      "articleCount": 1,
-      "latestIssueNo": 78,
-      "filePath": "categories/items/cat-d422ce82.json"
-    },
-    {
       "category": "이달의 책 & 십자말 맞추기",
       "categoryId": "cat-5f218551",
       "articleCount": 27,
       "latestIssueNo": 78,
       "filePath": "categories/items/cat-5f218551.json"
-    },
-    {
-      "category": "상제님의 발자취를 찾아서(13)",
-      "categoryId": "cat-d422cee5",
-      "articleCount": 1,
-      "latestIssueNo": 77,
-      "filePath": "categories/items/cat-d422cee5.json"
     },
     {
       "category": "아름다운 세시풍속",
@@ -3036,13 +1748,6 @@
       "filePath": "categories/items/cat-51e62cf4.json"
     },
     {
-      "category": "상제님의 발자취를 찾아서(12)",
-      "categoryId": "cat-d422cec4",
-      "articleCount": 1,
-      "latestIssueNo": 76,
-      "filePath": "categories/items/cat-d422cec4.json"
-    },
-    {
       "category": "답사기 _ 중국",
       "categoryId": "cat-7f61672f",
       "articleCount": 1,
@@ -3057,25 +1762,11 @@
       "filePath": "categories/items/cat-9016fda8.json"
     },
     {
-      "category": "상제님의 발자취를 찾아서(11)",
-      "categoryId": "cat-d422cf27",
-      "articleCount": 1,
-      "latestIssueNo": 75,
-      "filePath": "categories/items/cat-d422cf27.json"
-    },
-    {
       "category": "『典經』속의 옛 땅을 찾아",
       "categoryId": "cat-61be1d3a",
       "articleCount": 3,
       "latestIssueNo": 74,
       "filePath": "categories/items/cat-61be1d3a.json"
-    },
-    {
-      "category": "상제님의 발자취를 찾아서(10)",
-      "categoryId": "cat-d422cf06",
-      "articleCount": 1,
-      "latestIssueNo": 74,
-      "filePath": "categories/items/cat-d422cf06.json"
     },
     {
       "category": "중국학술방문답사기",
@@ -3092,13 +1783,6 @@
       "filePath": "categories/items/cat-27e679fc.json"
     },
     {
-      "category": "상제님의 발자취를 찾아서(9)",
-      "categoryId": "cat-c85e245e",
-      "articleCount": 1,
-      "latestIssueNo": 73,
-      "filePath": "categories/items/cat-c85e245e.json"
-    },
-    {
       "category": "답사기_금강산",
       "categoryId": "cat-d38302be",
       "articleCount": 1,
@@ -3111,13 +1795,6 @@
       "articleCount": 2,
       "latestIssueNo": 72,
       "filePath": "categories/items/cat-506677cd.json"
-    },
-    {
-      "category": "상제님의 발자취를 찾아서(8)",
-      "categoryId": "cat-c85e247f",
-      "articleCount": 1,
-      "latestIssueNo": 72,
-      "filePath": "categories/items/cat-c85e247f.json"
     },
     {
       "category": "춘계체육대회 백일장 수상작",
@@ -3141,13 +1818,6 @@
       "filePath": "categories/items/cat-026af0d0.json"
     },
     {
-      "category": "상제님의 발자취를 찾아서(7)",
-      "categoryId": "cat-c85e2490",
-      "articleCount": 1,
-      "latestIssueNo": 71,
-      "filePath": "categories/items/cat-c85e2490.json"
-    },
-    {
       "category": "춘계체육대회 사진전 당선작",
       "categoryId": "cat-ca39b224",
       "articleCount": 1,
@@ -3155,46 +1825,11 @@
       "filePath": "categories/items/cat-ca39b224.json"
     },
     {
-      "category": "상제님의 발자취를 찾아서(6)",
-      "categoryId": "cat-c85e24b1",
-      "articleCount": 1,
-      "latestIssueNo": 70,
-      "filePath": "categories/items/cat-c85e24b1.json"
-    },
-    {
-      "category": "상제님의 발자취를 찾아서(5)",
-      "categoryId": "cat-c85e24d2",
-      "articleCount": 1,
-      "latestIssueNo": 69,
-      "filePath": "categories/items/cat-c85e24d2.json"
-    },
-    {
-      "category": "포덕교화기본원리 2",
-      "categoryId": "cat-7379c09e",
-      "articleCount": 1,
-      "latestIssueNo": 69,
-      "filePath": "categories/items/cat-7379c09e.json"
-    },
-    {
-      "category": "『대학』에 대하여(4)",
-      "categoryId": "cat-fc77ee0c",
-      "articleCount": 1,
+      "category": "『대학』에 대하여",
+      "categoryId": "cat-c79fb899",
+      "articleCount": 2,
       "latestIssueNo": 68,
-      "filePath": "categories/items/cat-fc77ee0c.json"
-    },
-    {
-      "category": "상제님의 발자취를 찾아서(4)",
-      "categoryId": "cat-c85e24f3",
-      "articleCount": 1,
-      "latestIssueNo": 68,
-      "filePath": "categories/items/cat-c85e24f3.json"
-    },
-    {
-      "category": "『대학』에 대하여(3)",
-      "categoryId": "cat-fc77edeb",
-      "articleCount": 1,
-      "latestIssueNo": 67,
-      "filePath": "categories/items/cat-fc77edeb.json"
+      "filePath": "categories/items/cat-c79fb899.json"
     },
     {
       "category": "대순학생회 코너",
@@ -3202,13 +1837,6 @@
       "articleCount": 1,
       "latestIssueNo": 67,
       "filePath": "categories/items/cat-92d0840d.json"
-    },
-    {
-      "category": "상제님의 발자취를 찾아서(3)",
-      "categoryId": "cat-c85e2514",
-      "articleCount": 1,
-      "latestIssueNo": 67,
-      "filePath": "categories/items/cat-c85e2514.json"
     },
     {
       "category": "새해 단상(斷想)",
@@ -3225,13 +1853,6 @@
       "filePath": "categories/items/cat-4b3529d8.json"
     },
     {
-      "category": "상제님의 발자취를 찾아서",
-      "categoryId": "cat-ec4f1306",
-      "articleCount": 2,
-      "latestIssueNo": 66,
-      "filePath": "categories/items/cat-ec4f1306.json"
-    },
-    {
       "category": "28수 신명의 생애",
       "categoryId": "cat-c73f87f7",
       "articleCount": 29,
@@ -3246,11 +1867,11 @@
       "filePath": "categories/items/cat-00422d11.json"
     },
     {
-      "category": "대순사상과 21세기(II)",
-      "categoryId": "cat-04b6a502",
-      "articleCount": 1,
+      "category": "대순사상과 21세기",
+      "categoryId": "cat-8559e923",
+      "articleCount": 2,
       "latestIssueNo": 64,
-      "filePath": "categories/items/cat-04b6a502.json"
+      "filePath": "categories/items/cat-8559e923.json"
     },
     {
       "category": "대순지침",
@@ -3286,13 +1907,6 @@
       "articleCount": 64,
       "latestIssueNo": 64,
       "filePath": "categories/items/cat-05929bd8.json"
-    },
-    {
-      "category": "대순사상과 21세기(I)",
-      "categoryId": "cat-b2912bab",
-      "articleCount": 1,
-      "latestIssueNo": 63,
-      "filePath": "categories/items/cat-b2912bab.json"
     },
     {
       "category": "분당 제생병원",
@@ -3470,11 +2084,11 @@
       "filePath": "categories/items/cat-5bf86c08.json"
     },
     {
-      "category": "24절후 신명 이야기",
-      "categoryId": "cat-5f86f6f2",
-      "articleCount": 2,
+      "category": "24절후 신명이야기",
+      "categoryId": "cat-e70cec92",
+      "articleCount": 9,
       "latestIssueNo": 38,
-      "filePath": "categories/items/cat-5f86f6f2.json"
+      "filePath": "categories/items/cat-e70cec92.json"
     },
     {
       "category": "기고",
@@ -3538,13 +2152,6 @@
       "articleCount": 2,
       "latestIssueNo": 36,
       "filePath": "categories/items/cat-3d194ec8.json"
-    },
-    {
-      "category": "24절후 신명이야기",
-      "categoryId": "cat-e70cec92",
-      "articleCount": 7,
-      "latestIssueNo": 35,
-      "filePath": "categories/items/cat-e70cec92.json"
     },
     {
       "category": "93년은 닭띠해",
@@ -3822,7 +2429,7 @@
     {
       "category": "상제님의 생애와 사상",
       "categoryId": "cat-2ef16608",
-      "articleCount": 4,
+      "articleCount": 11,
       "latestIssueNo": 19,
       "filePath": "categories/items/cat-2ef16608.json"
     },
@@ -3834,11 +2441,11 @@
       "filePath": "categories/items/cat-0045a5dc.json"
     },
     {
-      "category": "생애와 사상(16)",
-      "categoryId": "cat-bb66a653",
-      "articleCount": 1,
+      "category": "생애와 사상",
+      "categoryId": "cat-1258d795",
+      "articleCount": 8,
       "latestIssueNo": 16,
-      "filePath": "categories/items/cat-bb66a653.json"
+      "filePath": "categories/items/cat-1258d795.json"
     },
     {
       "category": "신년詩",
@@ -3853,20 +2460,6 @@
       "articleCount": 1,
       "latestIssueNo": 16,
       "filePath": "categories/items/cat-5c70e119.json"
-    },
-    {
-      "category": "생애와 사상(15)",
-      "categoryId": "cat-bb66a670",
-      "articleCount": 1,
-      "latestIssueNo": 15,
-      "filePath": "categories/items/cat-bb66a670.json"
-    },
-    {
-      "category": "생애와 사상(14)",
-      "categoryId": "cat-bb66a611",
-      "articleCount": 1,
-      "latestIssueNo": 14,
-      "filePath": "categories/items/cat-bb66a611.json"
     },
     {
       "category": "설문지 분석",
@@ -3897,13 +2490,6 @@
       "filePath": "categories/items/cat-3c411194.json"
     },
     {
-      "category": "생애와 사상(13)",
-      "categoryId": "cat-bb66a736",
-      "articleCount": 1,
-      "latestIssueNo": 13,
-      "filePath": "categories/items/cat-bb66a736.json"
-    },
-    {
       "category": "대학생 동계수강",
       "categoryId": "cat-4f377f71",
       "articleCount": 3,
@@ -3911,18 +2497,11 @@
       "filePath": "categories/items/cat-4f377f71.json"
     },
     {
-      "category": "생애와 사상(12)",
-      "categoryId": "cat-bb66a6d7",
-      "articleCount": 1,
+      "category": "해원 상생 운동 전개",
+      "categoryId": "cat-dff61448",
+      "articleCount": 11,
       "latestIssueNo": 12,
-      "filePath": "categories/items/cat-bb66a6d7.json"
-    },
-    {
-      "category": "해원상생운동 전개",
-      "categoryId": "cat-8c242408",
-      "articleCount": 1,
-      "latestIssueNo": 12,
-      "filePath": "categories/items/cat-8c242408.json"
+      "filePath": "categories/items/cat-dff61448.json"
     },
     {
       "category": "교리해설",
@@ -3930,13 +2509,6 @@
       "articleCount": 1,
       "latestIssueNo": 11,
       "filePath": "categories/items/cat-27e744e9.json"
-    },
-    {
-      "category": "생애와 사상(11)",
-      "categoryId": "cat-bb66a6f4",
-      "articleCount": 1,
-      "latestIssueNo": 11,
-      "filePath": "categories/items/cat-bb66a6f4.json"
     },
     {
       "category": "송년사",
@@ -3974,13 +2546,6 @@
       "filePath": "categories/items/cat-3e5fc1d0.json"
     },
     {
-      "category": "생애와 사상(10)",
-      "categoryId": "cat-bb66a695",
-      "articleCount": 1,
-      "latestIssueNo": 10,
-      "filePath": "categories/items/cat-bb66a695.json"
-    },
-    {
       "category": "종단특집",
       "categoryId": "cat-5f616540",
       "articleCount": 6,
@@ -4002,13 +2567,6 @@
       "filePath": "categories/items/cat-240dc165.json"
     },
     {
-      "category": "생애와 사상(9)",
-      "categoryId": "cat-898ebe2d",
-      "articleCount": 1,
-      "latestIssueNo": 9,
-      "filePath": "categories/items/cat-898ebe2d.json"
-    },
-    {
       "category": "학교소식",
       "categoryId": "cat-4c75b5fd",
       "articleCount": 5,
@@ -4021,13 +2579,6 @@
       "articleCount": 2,
       "latestIssueNo": 8,
       "filePath": "categories/items/cat-d988a159.json"
-    },
-    {
-      "category": "상제님의 생애와 사상(8)",
-      "categoryId": "cat-cd446e31",
-      "articleCount": 1,
-      "latestIssueNo": 8,
-      "filePath": "categories/items/cat-cd446e31.json"
     },
     {
       "category": "신앙수기",
@@ -4044,13 +2595,6 @@
       "filePath": "categories/items/cat-e36f6aae.json"
     },
     {
-      "category": "상제님의 생애와 사상(7)",
-      "categoryId": "cat-cd446dde",
-      "articleCount": 1,
-      "latestIssueNo": 7,
-      "filePath": "categories/items/cat-cd446dde.json"
-    },
-    {
       "category": "생활과 신앙",
       "categoryId": "cat-152becc1",
       "articleCount": 9,
@@ -4060,7 +2604,7 @@
     {
       "category": "여주수도장",
       "categoryId": "cat-3c759e8c",
-      "articleCount": 3,
+      "articleCount": 4,
       "latestIssueNo": 7,
       "filePath": "categories/items/cat-3c759e8c.json"
     },
@@ -4072,39 +2616,11 @@
       "filePath": "categories/items/cat-004e425c.json"
     },
     {
-      "category": "해원 상생 운동 전개",
-      "categoryId": "cat-dff61448",
-      "articleCount": 5,
-      "latestIssueNo": 7,
-      "filePath": "categories/items/cat-dff61448.json"
-    },
-    {
-      "category": "상제님의 생애와 사상(6)",
-      "categoryId": "cat-cd446dff",
-      "articleCount": 1,
-      "latestIssueNo": 6,
-      "filePath": "categories/items/cat-cd446dff.json"
-    },
-    {
-      "category": "여주 수도장",
-      "categoryId": "cat-36c97d0c",
-      "articleCount": 1,
-      "latestIssueNo": 6,
-      "filePath": "categories/items/cat-36c97d0c.json"
-    },
-    {
       "category": "인사말씀",
       "categoryId": "cat-547bb041",
       "articleCount": 9,
       "latestIssueNo": 6,
       "filePath": "categories/items/cat-547bb041.json"
-    },
-    {
-      "category": "해원상생 운동전개",
-      "categoryId": "cat-22a811a8",
-      "articleCount": 5,
-      "latestIssueNo": 6,
-      "filePath": "categories/items/cat-22a811a8.json"
     },
     {
       "category": "미리 가 본 여주도장",
@@ -4121,13 +2637,6 @@
       "filePath": "categories/items/cat-6866c54d.json"
     },
     {
-      "category": "상제님의 생애와 사상(4)",
-      "categoryId": "cat-cd446dbd",
-      "articleCount": 1,
-      "latestIssueNo": 4,
-      "filePath": "categories/items/cat-cd446dbd.json"
-    },
-    {
       "category": "기자 탐방기",
       "categoryId": "cat-d0e75bec",
       "articleCount": 1,
@@ -4140,13 +2649,6 @@
       "articleCount": 1,
       "latestIssueNo": 3,
       "filePath": "categories/items/cat-d93677b9.json"
-    },
-    {
-      "category": "상제님의 생애와 사상(3)",
-      "categoryId": "cat-cd446d5a",
-      "articleCount": 1,
-      "latestIssueNo": 3,
-      "filePath": "categories/items/cat-cd446d5a.json"
     },
     {
       "category": "종운해설",
@@ -4182,13 +2684,6 @@
       "articleCount": 4,
       "latestIssueNo": 2,
       "filePath": "categories/items/cat-0045f204.json"
-    },
-    {
-      "category": "상제님의 생애와 사상(2)",
-      "categoryId": "cat-cd446d7b",
-      "articleCount": 1,
-      "latestIssueNo": 2,
-      "filePath": "categories/items/cat-cd446d7b.json"
     },
     {
       "category": "인존철학",
@@ -4231,13 +2726,6 @@
       "articleCount": 1,
       "latestIssueNo": 1,
       "filePath": "categories/items/cat-486e2db4.json"
-    },
-    {
-      "category": "상제님의 생애와 사상(1)",
-      "categoryId": "cat-cd446d18",
-      "articleCount": 1,
-      "latestIssueNo": 1,
-      "filePath": "categories/items/cat-cd446d18.json"
     },
     {
       "category": "성지를 찾아서",

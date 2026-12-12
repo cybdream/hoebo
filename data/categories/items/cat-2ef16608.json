@@ -1,10 +1,10 @@
 {
   "version": "20261201.0052",
-  "generatedAt": "2026-12-01T00:52:53.091Z",
+  "generatedAt": "2026-12-12T08:02:31.702Z",
   "source": "https://webzine.daesoon.org/",
   "category": "상제님의 생애와 사상",
   "categoryId": "cat-2ef16608",
-  "articleCount": 4,
+  "articleCount": 11,
   "latestIssueNo": 19,
   "articles": [
     {
@@ -14,11 +14,12 @@
       "issueDateLabel": "대순120년(1990) 9월",
       "webzineId": 105,
       "order": 3,
-      "category": "상제님의 생애와 사상",
+      "originalCategory": "상제님의 생애와 사상",
       "title": "광구천하",
       "author": "<교무부>",
       "summary": "광구천하 상제님의 대순진리를 실천할때 현실의 모순극복을 이룰수 있어 <교무부> 본란을 통해 연18회에 걸쳐 구천상제님의 생애와 사상에 대하여 살펴 보았다. 상제님께서는 1871(辛未)년 전라북도 고부군 우덕면 객망리(현 정읍군 덕천면 신월리)에서 강세...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=105&menu_no=1667&bno=2467&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=105&menu_no=1667&bno=2467&page=1",
+      "category": "상제님의 생애와 사상"
     },
     {
       "id": "w106-b2439-m1679",
@@ -27,11 +28,12 @@
       "issueDateLabel": "대순120년(1990) 7월",
       "webzineId": 106,
       "order": 3,
-      "category": "상제님의 생애와 사상",
+      "originalCategory": "상제님의 생애와 사상",
       "title": "후천",
       "author": "<교무부>",
       "summary": "후천 후천은 상서가 무르녹는 지상선경으로 화하리라 <교무부> 선천에서는 만물의 존재방식을 쉽게 둘로 나누어 버리는 경향이 있다. 그러나 후천은 그렇지 않다. 예를 들자면, 후천에서는 미(美)와 추(醜)의 가치 대립이 분별되지 않는다. 즉 나에게 있어서...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=106&menu_no=1679&bno=2439&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=106&menu_no=1679&bno=2439&page=1",
+      "category": "상제님의 생애와 사상"
     },
     {
       "id": "w107-b2407-m1692",
@@ -40,11 +42,54 @@
       "issueDateLabel": "대순120년(1990) 5월",
       "webzineId": 107,
       "order": 3,
-      "category": "상제님의 생애와 사상",
+      "originalCategory": "상제님의 생애와 사상",
       "title": "운회(運回)",
       "author": "",
       "summary": "운회(運回) 상제께서 짜놓으신 천지공사는 전우주와 우주의 개혁과 인간 사회의 개벽을 위한 전무후무한 천지개조작업이라 할 수 있다. 이러한 공사를 기반으로 상제께서는 사람들이 탈없이 살아갈 수 있도록 하늘과 땅과 인간을 조화(調和)하셨던 것이다. 다시말...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=107&menu_no=1692&bno=2407&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=107&menu_no=1692&bno=2407&page=1",
+      "category": "상제님의 생애와 사상"
+    },
+    {
+      "id": "w116-b1880-m1782",
+      "issueNo": 8,
+      "issueLabel": "8호",
+      "issueDateLabel": "대순118년(1988) 3월",
+      "webzineId": 116,
+      "order": 3,
+      "originalCategory": "상제님의 생애와 사상(8)",
+      "title": "상제님의 생애와 사상(8)",
+      "author": "",
+      "summary": "상제님의 생애와 사상(8) 갑진년(甲辰, 1904년)은 우리 민족에 있어서 크나큰 수난기였다. 19세기말 부터 일기 시작한 열강들의 식민지화 하려는 횡포에 우리나라도 휘말리게 된다. 즉, 이해에 접어들게 되자 우리나라를 둘러싸고 노&#8729;일전쟁이...",
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=116&menu_no=1782&bno=1880&page=1",
+      "category": "상제님의 생애와 사상"
+    },
+    {
+      "id": "w117-b1865-m1795",
+      "issueNo": 7,
+      "issueLabel": "7호",
+      "issueDateLabel": "대순117년(1987) 10월",
+      "webzineId": 117,
+      "order": 28,
+      "originalCategory": "상제님의 생애와 사상(7)",
+      "title": "천지공정(天地公庭)을 펴다",
+      "author": "",
+      "summary": "천지공정(天地公庭)을 펴다 상제(上帝)님께서는 신축(辛丑,1901)년에 천지대도(天地大道)를 열어시고, 임인(壬寅)년에 들어서는 탐음진치의 네가지 마(魔)의 극복을 동량(棟樑)으로 삼고 천지공정(天地公庭)을 펴셨다. 그것은 無極大運을 열어 말세(末世)...",
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=117&menu_no=1795&bno=1865&page=1",
+      "category": "상제님의 생애와 사상"
+    },
+    {
+      "id": "w118-b1842-m1805",
+      "issueNo": 6,
+      "issueLabel": "6호",
+      "issueDateLabel": "대순117년(1987) 4월",
+      "webzineId": 118,
+      "order": 25,
+      "originalCategory": "상제님의 생애와 사상(6)",
+      "title": "천하광구(天下匡救)의 대도(大道)",
+      "author": "",
+      "summary": "천하광구(天下匡救)의 대도(大道) 상제님께서 본댁에 돌아오자 부친으로부터 선령들의 공명첩(功名帖)을 받으셔서 모두 불사르셨다. 이것은 낡은 것을 불사르고 새 것을 맞이하는 개벽이다. 묵은 것은 이제 새 것으로 바뀌는 것이다. 집안의 식구들이 신위를 모...",
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=118&menu_no=1805&bno=1842&page=1",
+      "category": "상제님의 생애와 사상"
     },
     {
       "id": "w119-b1815-m1817",
@@ -53,11 +98,68 @@
       "issueDateLabel": "대순116년(1986) 10월",
       "webzineId": 119,
       "order": 4,
-      "category": "상제님의 생애와 사상",
+      "originalCategory": "상제님의 생애와 사상",
       "title": "오룡허풍에 천지대도를 여시다.",
       "author": "교무부(敎務部)제공",
       "summary": "오룡허풍에 천지대도를 여시다. 교무부(敎務部)제공 을미년 봄, 유생들의 두승산 시회에 참석하신 상제님께서는 한 노인으로부터 조용한 곳으로 안내되어 책 한 권을 받으셨다. 2년 후인 정유년에 상제님께서는 처남 정남기 집에 글방을 차리시고 유불선음양참위를...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=119&menu_no=1817&bno=1815&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=119&menu_no=1817&bno=1815&page=1",
+      "category": "상제님의 생애와 사상"
+    },
+    {
+      "id": "w120-b1486-m1840",
+      "issueNo": 4,
+      "issueLabel": "4호",
+      "issueDateLabel": "대순116년(1986) 3월",
+      "webzineId": 120,
+      "order": 23,
+      "originalCategory": "상제님의 생애와 사상(4)",
+      "title": "싸움터에서 보여주신 예지",
+      "author": "",
+      "summary": "싸움터에서 보여주신 예지 상제님께서는 필성을 뒤따르게 하시어 임실의 마구단에 이르셔서 『날이 차니 주막에서 쉬었다가 가자. 남원에서 만나기로 한 사람을 여기서 만나게 되리라.』고 말씀을 건네셨다. 이 말씀에 필성은 깜짝 놀랐다. 왜냐하면 자기의 가는 ...",
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=120&menu_no=1840&bno=1486&page=1",
+      "category": "상제님의 생애와 사상"
+    },
+    {
+      "id": "w121-b1467-m1857",
+      "issueNo": 3,
+      "issueLabel": "3호",
+      "issueDateLabel": "대순115년(1985) 7월",
+      "webzineId": 121,
+      "order": 25,
+      "originalCategory": "상제님의 생애와 사상(3)",
+      "title": "강증산 상제(3)",
+      "author": "",
+      "summary": "강증산 상제(3) 상제께서 스물네살의 청년기에 접어드신 갑오(1894)년은 나라 안팎의 정세가 극도로 어지러웠으며, 조선조가 근세로 전환하는 격동기였다. 이때 상제께서는 금구군 초처면 내주리에 사는 처남 정 남기의 집에 서당을 열고, 이웃 아이들과 동...",
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=121&menu_no=1857&bno=1467&page=1",
+      "category": "상제님의 생애와 사상"
+    },
+    {
+      "id": "w122-b1175-m1880",
+      "issueNo": 2,
+      "issueLabel": "2호",
+      "issueDateLabel": "대순114년(1984) 6월",
+      "webzineId": 122,
+      "order": 31,
+      "originalCategory": "상제님의 생애와 사상(2)",
+      "title": "강증산 상제(2)",
+      "author": "",
+      "summary": "강증산상제(2) 성신을 현신하심에 양미간에 둥근 백호주가 있었고 왼 손바닥에 임(壬)자 무늬와 오른 손바닥에 무(戊)자 무늬가 있으신 증산께서는 순조롭게 자라시더니 드디어 소년이 되셨다. 누구든지 한번 보기만 하여도 존경심이 우러 나올만큼 얼굴이 복스...",
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=122&menu_no=1880&bno=1175&page=1",
+      "category": "상제님의 생애와 사상"
+    },
+    {
+      "id": "w123-b1230-m1899",
+      "issueNo": 1,
+      "issueLabel": "1호",
+      "issueDateLabel": "대순113년(1983) 7월",
+      "webzineId": 123,
+      "order": 36,
+      "originalCategory": "상제님의 생애와 사상(1)",
+      "title": "강증산(姜甑山) 상제(1)",
+      "author": "",
+      "summary": "姜甑山상제(1) 하늘을 찌를듯이 솟은 산세로 정기가 감도는 소백산맥중의 덕유산을 분수령으로 동북방에 경상도와 충청도를 경계하고 거기서 다시 서쪽으로 나온 한 줄기가 전주의 동쪽에 이르러 운장산을 이루고, 이 산의 한 맥이 전주와 임실 사이에서 남쪽을 ...",
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=123&menu_no=1899&bno=1230&page=1",
+      "category": "상제님의 생애와 사상"
     }
   ]
 }

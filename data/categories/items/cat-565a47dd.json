@@ -1,6 +1,6 @@
 {
   "version": "20261201.0052",
-  "generatedAt": "2026-12-01T00:52:53.091Z",
+  "generatedAt": "2026-12-12T08:02:31.702Z",
   "source": "https://webzine.daesoon.org/",
   "category": "인물연구",
   "categoryId": "cat-565a47dd",
@@ -14,11 +14,12 @@
       "issueDateLabel": "대순121년(1991) 1월",
       "webzineId": 103,
       "order": 34,
-      "category": "인물연구",
+      "originalCategory": "인물연구",
       "title": "동학의 창시자 최수운",
       "author": "",
       "summary": "동학의 창시자 최수운 천 &#8729; 인(天 &#8729; 人)을 대도의 근원으로, 성 &#8729; 경 &#8729; 신을 도의 본체로, 수심정기(守心正氣)를 수도의 요결로 삼고 포교를 시작. 강 상 년 <연구위원> 근대적 민족종교인 동학을 창시한...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=103&menu_no=1651&bno=2651&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=103&menu_no=1651&bno=2651&page=1",
+      "category": "인물연구"
     }
   ]
 }

@@ -1,10 +1,10 @@
 {
   "version": "20261201.0052",
-  "generatedAt": "2026-12-01T00:52:53.004Z",
+  "generatedAt": "2026-12-12T08:02:31.603Z",
   "source": "https://webzine.daesoon.org/",
   "category": "이슈 터치",
   "categoryId": "cat-e636cd51",
-  "articleCount": 15,
+  "articleCount": 25,
   "latestIssueNo": 307,
   "articles": [
     {
@@ -14,11 +14,40 @@
       "issueDateLabel": "대순156년(2026) 7월",
       "webzineId": 351,
       "order": 16,
-      "category": "이슈 터치",
+      "originalCategory": "이슈 터치",
       "title": "젠슨 황 “나는 당신이 성공하기를 바랍니다”",
       "author": "출판팀 최정훈",
       "summary": "젠슨 황 “나는 당신이 성공하기를 바랍니다” 출판팀 최정훈 ▲ 젠슨 황 (사진: 위키미디어) 2025년 10월 30일, 엔비디아(Nvidia) CEO 젠슨 황이 방한하여 삼성의 이재용 회장과 현대차의 정의선 회장과 치킨집에서 만남을 가졌다. 사람들은 ...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=351&menu_no=5739&bno=10731&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=351&menu_no=5739&bno=10731&page=1",
+      "category": "이슈 터치"
+    },
+    {
+      "id": "w341-b10449-m5610",
+      "issueNo": 297,
+      "issueLabel": "297호",
+      "issueDateLabel": "대순155년(2025) 9월",
+      "webzineId": 341,
+      "order": 13,
+      "originalCategory": "이슈터치",
+      "title": "K-팝이 우리에게 건넨 말",
+      "author": "교무부 최임철",
+      "summary": "K-팝이 우리에게 건넨 말 교무부 최임철 ▲ 넷플릭스 애니메이션 <케이팝 데몬 헌터스> 포스터 사람의 영혼을 탐하는 악귀에 맞서 싸우고, 악귀를 막는 ‘황금 혼문’을 만드는 이들, 바로 ‘헌터’다. 태초의 헌터는 무당이었으며, 굿에 동원되는 춤과 노래...",
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=341&menu_no=5610&bno=10449&page=1",
+      "category": "이슈 터치"
+    },
+    {
+      "id": "w333-b10234-m5515",
+      "issueNo": 289,
+      "issueLabel": "289호",
+      "issueDateLabel": "대순155년(2025) 2월",
+      "webzineId": 333,
+      "order": 24,
+      "originalCategory": "이슈터치",
+      "title": "K-팝? K-드라마? 이번엔 K-집회다!",
+      "author": "출판팀 김인수",
+      "summary": "K-팝? K-드라마? 이번엔 K-집회 다! 출판팀 김인수 ·전국 디스크 통증 호소 연합 ·전국 멀미인 연합 - 멀미약 두개 먹고 껌 씹으면서 올라 왔다 ·똥강아지산책연합 ·우리나라 정상영업 합니다 ·전국 뒤로 미루기 연합 - 그러나 더는 미룰 수 없다...",
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=333&menu_no=5515&bno=10234&page=1",
+      "category": "이슈 터치"
     },
     {
       "id": "w329-b10098-m5457",
@@ -27,11 +56,12 @@
       "issueDateLabel": "대순154년(2024) 10월",
       "webzineId": 329,
       "order": 14,
-      "category": "이슈 터치",
+      "originalCategory": "이슈 터치",
       "title": "지금은 ‘열탕 시대’",
       "author": "출판팀 염장선",
       "summary": "지금은 ‘열탕 시대’ 출판팀 염장선 유럽연합(EU) 기후감시기구인 코페르니쿠스 기후변화서비스(C3S)는 2024년 8월 8일 발간한 보고서에서 올해가 가장 더운 해가 될 것으로 전망했다. 2024년 7월은 2023년 7월에 이어 지구 역사상 두 번째로...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=329&menu_no=5457&bno=10098&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=329&menu_no=5457&bno=10098&page=1",
+      "category": "이슈 터치"
     },
     {
       "id": "w327-b10039-m5426",
@@ -40,11 +70,12 @@
       "issueDateLabel": "대순154년(2024) 8월",
       "webzineId": 327,
       "order": 14,
-      "category": "이슈 터치",
+      "originalCategory": "이슈 터치",
       "title": "Jtbc 특집 다큐 <지역의료에게 길을 묻다> -분당제생병원",
       "author": "출판팀 이공균",
       "summary": "Jtbc 특집 다큐 <지역의료에게 길을 묻다> -분당제생병원 출판팀 이공균 ◆ 사진 출처 : JTBC 특집프로그램, 특집 다시보기 <특집 다큐 지역의료에게 길을 묻다>, 유튜브 영상 캡쳐 (2024년 6월 29일 TV 방영) 6월 29일에 방영된 JT...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=327&menu_no=5426&bno=10039&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=327&menu_no=5426&bno=10039&page=1",
+      "category": "이슈 터치"
     },
     {
       "id": "w322-b9908-m5355",
@@ -53,11 +84,26 @@
       "issueDateLabel": "대순154년(2024) 3월",
       "webzineId": 322,
       "order": 18,
-      "category": "이슈 터치",
+      "originalCategory": "이슈 터치",
       "title": "배우지 않아도 통어(通語)하는 세상",
       "author": "출판팀 임정화",
       "summary": "배우지 않아도 통어(通語)하는 세상 출판팀 임정화 태국의 한 공항 출구, 관광객들과 현지인들 간 소통이 원활하지 않아 답답한 상황, 이때 공항에서 걸어 나와 전화를 거는 한 남성, 스마트폰 화면이 클로즈업되고 통화 소리가 확대된다. 영어로 “I am ...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=322&menu_no=5355&bno=9908&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=322&menu_no=5355&bno=9908&page=1",
+      "category": "이슈 터치"
+    },
+    {
+      "id": "w312-b9645-m5214",
+      "issueNo": 268,
+      "issueLabel": "268호",
+      "issueDateLabel": "대순153년(2023) 5월",
+      "webzineId": 312,
+      "order": 8,
+      "originalCategory": "이슈터치",
+      "title": "AI와의 인터뷰",
+      "author": "출판팀 이공균",
+      "summary": "AI와의 인터뷰 출판팀 이공균 「의사 면허 시험 정확도 50% 이상으로 합격」 「로스쿨 졸업 시험 c+ 이상으로 통과」 「23년도 대학수학능력시험, 학습 없이 정답률 70%」 대화형 인공지능 서비스 ChatGPT(Generative Pre-traine...",
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=312&menu_no=5214&bno=9645&page=1",
+      "category": "이슈 터치"
     },
     {
       "id": "w305-b9493-m5133",
@@ -66,11 +112,12 @@
       "issueDateLabel": "대순152년(2022) 10월",
       "webzineId": 305,
       "order": 15,
-      "category": "이슈 터치",
+      "originalCategory": "이슈 터치",
       "title": "높아진 한글의 위상",
       "author": "출판팀 한상덕",
       "summary": "높아진 한글의 위상 출판팀 한상덕 한글날은 훈민정음을 창제하여 세상에 반포한 것을 기념하고 한글의 우수성을 기리기 위한 국경일이다. 최근 경제성장과 한류 문화의 열풍으로 우리나라의 국제적 위상이 높아지면서 한글에 대한 세계인의 관심이 뜨겁다. 올해로 ...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=305&menu_no=5133&bno=9493&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=305&menu_no=5133&bno=9493&page=1",
+      "category": "이슈 터치"
     },
     {
       "id": "w302-b9431-m5096",
@@ -79,11 +126,12 @@
       "issueDateLabel": "대순152년(2022) 8월",
       "webzineId": 302,
       "order": 13,
-      "category": "이슈 터치",
+      "originalCategory": "이슈 터치",
       "title": "나의 축구는 온전히 아버지의 작품이다",
       "author": "출판팀 김인수",
       "summary": "나의 축구는 온전히 아버지의 작품이다 출판팀 김인수 ▲ 손흥민 선수 모델 한국관광 해외광고, 문체부 보도자료, 2021.10.17. “내 평생의 꿈을 이뤘다.” 잉글랜드 프리미어리그(EPL) 2021~2022시즌에서 총 23골을 넣고 득점왕이 된 손흥...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=302&menu_no=5096&bno=9431&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=302&menu_no=5096&bno=9431&page=1",
+      "category": "이슈 터치"
     },
     {
       "id": "w301-b9412-m5084",
@@ -92,11 +140,12 @@
       "issueDateLabel": "대순152년(2022) 7월",
       "webzineId": 301,
       "order": 16,
-      "category": "이슈 터치",
+      "originalCategory": "이슈 터치",
       "title": "엔데믹으로 …",
       "author": "출판팀 김인수",
       "summary": "엔데믹으로 … 출판팀 김인수 ▲ 여주본부도장 참배 (촬영: 2022.5.8) 2020년 3월 11일 세계보건기구(WHO)는 코로나19의 팬데믹(pandemic)을 선언했다. 팬데믹이란 전염병이 전 세계적으로 유행하는 상태를 이르는 말이다. 이 때문에 ...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=301&menu_no=5084&bno=9412&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=301&menu_no=5084&bno=9412&page=1",
+      "category": "이슈 터치"
     },
     {
       "id": "w300-b9391-m5070",
@@ -105,11 +154,12 @@
       "issueDateLabel": "대순152년(2022) 6월",
       "webzineId": 300,
       "order": 20,
-      "category": "이슈 터치",
+      "originalCategory": "이슈 터치",
       "title": "한류는 계속된다",
       "author": "교무부 주소연",
       "summary": "한류는 계속된다 교무부 주소연 올해도 한류가 뜨겁다. 지난 4월 한국의 보이밴드 BTS(방탄소년단)가 글로벌 팝 문화를 주도하는 미국의 라스베이거스를 열광의 도가니로 만들었고, 또 한편에서는 일제강점기 재일한국인의 이야기를 다룬 드라마 ‘파친코’가 세...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=300&menu_no=5070&bno=9391&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=300&menu_no=5070&bno=9391&page=1",
+      "category": "이슈 터치"
     },
     {
       "id": "w295-b9275-m5005",
@@ -118,11 +168,12 @@
       "issueDateLabel": "대순152년(2022) 1월",
       "webzineId": 295,
       "order": 18,
-      "category": "이슈 터치",
+      "originalCategory": "이슈 터치",
       "title": "깍두기를 아시나요?",
       "author": "출판팀 한상덕",
       "summary": "깍두기를 아시나요? 출판팀 한상덕 ▲ 오징어게임 영상 캡쳐 “가면 쓴 놈들이 나보고 깍두기래. 짝이 안 맞아서 혼자 남은 사람을 깍두기라고 하잖아? 야, 너희도 들어봤지? 깍두기. 그러더니 곱게 숙소로 데려다주더라? 뭐, 소외된 약자를 버리지 않는 게...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=295&menu_no=5005&bno=9275&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=295&menu_no=5005&bno=9275&page=1",
+      "category": "이슈 터치"
     },
     {
       "id": "w288-b9115-m4911",
@@ -131,11 +182,12 @@
       "issueDateLabel": "대순151년(2021) 6월",
       "webzineId": 288,
       "order": 17,
-      "category": "이슈 터치",
+      "originalCategory": "이슈 터치",
       "title": "돈쭐내러 갈까요",
       "author": "출판팀 한상덕",
       "summary": "돈쭐내러 갈까요 출판팀 한상덕 최근 홍대에서 치킨집을 운영하는 박재휘 씨는 자신의 인스타그램에 한 학생이 보낸 감사의 편지를 공개해 큰 이슈가 됐다. 편지는 어려운 환경에서 생계를 책임지던 한 고등학생의 감사 인사로 시작한다. 학생은 치킨이 먹고 싶다...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=288&menu_no=4911&bno=9115&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=288&menu_no=4911&bno=9115&page=1",
+      "category": "이슈 터치"
     },
     {
       "id": "w280-b8928-m4816",
@@ -144,11 +196,12 @@
       "issueDateLabel": "대순150년(2020) 10월",
       "webzineId": 280,
       "order": 13,
-      "category": "이슈 터치",
+      "originalCategory": "이슈 터치",
       "title": "온택트(Ontact) 시대의 소통",
       "author": "연구원 신상미",
       "summary": "온택트(Ontact) 시대의 소통 연구원 신상미 2019년 12월 중국 우한(武漢)에서 처음 발생한 코로나19로 인해 우리의 평범했던 삶이 순식간에 바뀌어버렸다. 국내에서는 2월, 8월에 특정 종교 집단을 중심으로 코로나19가 크게 확산하여 사회적으로...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=280&menu_no=4816&bno=8928&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=280&menu_no=4816&bno=8928&page=1",
+      "category": "이슈 터치"
     },
     {
       "id": "w276-b8838-m4761",
@@ -157,11 +210,12 @@
       "issueDateLabel": "대순150년(2020) 6월",
       "webzineId": 276,
       "order": 15,
-      "category": "이슈 터치",
+      "originalCategory": "이슈 터치",
       "title": "K-방역에서 K-스포츠까지",
       "author": "출판팀 강창서",
       "summary": "K-방역에서 K-스포츠까지 출판팀 강창서 ‘코로나19’가 전 세계를 휩쓸면서 각국의 일상생활과 경제활동은 잠시 멈춰 섰다. 우리나라도 코로나19의 장기화로 어려움을 겪고 있지만, ‘K-방역’이란 신조어를 만들어내며 전 세계로부터 코로나19 방역에 성공...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=276&menu_no=4761&bno=8838&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=276&menu_no=4761&bno=8838&page=1",
+      "category": "이슈 터치"
     },
     {
       "id": "w274-b8787-m4729",
@@ -170,11 +224,12 @@
       "issueDateLabel": "대순150년(2020) 5월",
       "webzineId": 274,
       "order": 14,
-      "category": "이슈 터치",
+      "originalCategory": "이슈 터치",
       "title": "한류의 시대",
       "author": "출판팀 이공균",
       "summary": "한류의 시대 출판팀 이공균 “주모! 여기 국뽕 한 사발 주시오!” 요즘 인터넷 커뮤니티에서 흔히 볼 수 있는 댓글이다. 조선 시대 주막에서나 들을 수 있을 법한 이 말이 왜 젊은 세대의 유행어로 자리 잡았을까? 국뽕이라는 말은 약에 취한 듯 분별력 없...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=274&menu_no=4729&bno=8787&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=274&menu_no=4729&bno=8787&page=1",
+      "category": "이슈 터치"
     },
     {
       "id": "w270-b8673-m4662",
@@ -183,11 +238,12 @@
       "issueDateLabel": "대순149년(2019) 12월",
       "webzineId": 270,
       "order": 21,
-      "category": "이슈 터치",
+      "originalCategory": "이슈 터치",
       "title": "이승과 저승의온기를 담은 장소 호텔 델루나",
       "author": "출판팀 이공균",
       "summary": "이승과 저승의온기를 담은 장소 호텔 델루나 출판팀 이공균 이별은 언제나 슬프다. 애정의 시간이 길수록 헤어짐의 온도는 높아질 터이다. 우리는 삶에서 가장 뜨거운 이별을 흔히, 죽음이라 부른다. 하지만 이곳에 죽음을 맞이한 이들을 반기는 객잔이 있다. ...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=270&menu_no=4662&bno=8673&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=270&menu_no=4662&bno=8673&page=1",
+      "category": "이슈 터치"
     },
     {
       "id": "w257-b8310-m4485",
@@ -196,11 +252,110 @@
       "issueDateLabel": "대순149년(2019) 4월",
       "webzineId": 257,
       "order": 25,
-      "category": "이슈 터치",
+      "originalCategory": "이슈 터치",
       "title": "인성교육, 감수하시겠습니까?",
       "author": "",
       "summary": "인성교육, 감수하시겠습니까? 출판팀 이공균 인성교육진흥법의 핵심가치인 예, 효, 정직, 책임, 존중, 배려, 소통, 협동의 덕목은 성(誠)·경(敬)·신(信)을 바탕으로 학생들의 전인적인 인격형성을 목표로 하는 학교법인 대진대학교와 산하 6개 고등학교의...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=257&menu_no=4485&bno=8310&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=257&menu_no=4485&bno=8310&page=1",
+      "category": "이슈 터치"
+    },
+    {
+      "id": "w247-b7829-m4272",
+      "issueNo": 208,
+      "issueLabel": "208호",
+      "issueDateLabel": "대순148년(2018) 7월",
+      "webzineId": 247,
+      "order": 27,
+      "originalCategory": "이슈터치",
+      "title": "대순문예 공모전 개최 - 기교보다 중요한 ‘진실’의 글쓰기",
+      "author": "",
+      "summary": "대순문예 공모전 개최 - 기교보다 중요한 ‘진실’의 글쓰기 - 연구원 이공균 애정이 있다면 정도(正道)는 없다 예전에 듣던 글쓰기 강좌에서 강사가 “말은 감성이고, 글은 이성이다”라는 말을 한 적이 있다. 인간의 본질적 특성을 나타내는 게 ‘이성’이라...",
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=247&menu_no=4272&bno=7829&page=1",
+      "category": "이슈 터치"
+    },
+    {
+      "id": "w245-b7755-m4235",
+      "issueNo": 206,
+      "issueLabel": "206호",
+      "issueDateLabel": "대순148년(2018) 5월",
+      "webzineId": 245,
+      "order": 32,
+      "originalCategory": "이슈터치",
+      "title": "신비하고 인간적인 神, 저승사자",
+      "author": "",
+      "summary": "신비하고 인간적인 神, 저승사자 연구원 이공균 긴 팔에 늘씬한 다리, 창백하리만큼 하얀 피부에 짙은 눈썹, 몸에 딱 맞는 정장은 도시적인 세련미를 더욱 부각시키고, 망각의 차를 따르는 유려한 손놀림은 놀란 망자를 다독여 무사히 하늘로 오를 수 있게 한...",
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=245&menu_no=4235&bno=7755&page=1",
+      "category": "이슈 터치"
+    },
+    {
+      "id": "w243-b7675-m4198",
+      "issueNo": 204,
+      "issueLabel": "204호",
+      "issueDateLabel": "대순148년(2018) 3월",
+      "webzineId": 243,
+      "order": 39,
+      "originalCategory": "이슈터치",
+      "title": "화합과 평화의 올림픽 개회식",
+      "author": "",
+      "summary": "화합과 평화의 올림픽 개회식 연구원 이공균 사진: 평창2018 개회식 TV 방송 영상캡쳐 “함께 가요. 평창!” 토마스 바흐 국제올림픽위원회(IOC) 위원장이 평창 동계올림픽 개회식 연설을 마무리하며 한국어로 외친 말이다. 그는 “전 세계는 올림픽의 ...",
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=243&menu_no=4198&bno=7675&page=1",
+      "category": "이슈 터치"
+    },
+    {
+      "id": "w239-b7475-m4120",
+      "issueNo": 200,
+      "issueLabel": "200호",
+      "issueDateLabel": "대순147년(2017) 11월",
+      "webzineId": 239,
+      "order": 35,
+      "originalCategory": "이슈터치",
+      "title": "교실에서 불어오는 상생의 바람",
+      "author": "",
+      "summary": "교실에서 불어오는 상생의 바람 연구원 이호열 2013년 8월 부산 D중학교에서 진행되었던 ‘거꾸로 교실’이라는 프로젝트가 TV 방송을 통해 방영되면서 학교 교육에 관심 있는 이들에게 믿기 힘든 신선한 충격을 주었다. 01 한 학기 동안 진행된 이 프로...",
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=239&menu_no=4120&bno=7475&page=1",
+      "category": "이슈 터치"
+    },
+    {
+      "id": "w236-b7360-m4055",
+      "issueNo": 197,
+      "issueLabel": "197호",
+      "issueDateLabel": "대순147년(2017) 8월",
+      "webzineId": 236,
+      "order": 21,
+      "originalCategory": "이슈터치",
+      "title": "힐링(Healing)시대의 안심(安心)",
+      "author": "",
+      "summary": "힐링(Healing)시대의 안심(安心) 연구원 이공균 최근 힐링에 관한 TV 프로그램들이 부쩍 많이 생겼다. 요즘 인기리에 방영되고 있는 ‘○○네 민박’부터 높은 시청률을 보이며 방송 종료된 ‘○식당’ 등 바쁜 일상을 탈피해 아름다운 장소에서 좋은 사...",
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=236&menu_no=4055&bno=7360&page=1",
+      "category": "이슈 터치"
+    },
+    {
+      "id": "w232-b7203-m3969",
+      "issueNo": 193,
+      "issueLabel": "193호",
+      "issueDateLabel": "대순147년(2017) 5월",
+      "webzineId": 232,
+      "order": 20,
+      "originalCategory": "이슈터치",
+      "title": "4차 산업혁명에서 살펴본 인간의 확장성과 상생윤리",
+      "author": "",
+      "summary": "4차 산업혁명에서 살펴본 인간의 확장성과 상생윤리 연구원 조광희 최근 경제, 정치, 문화 등 거의 모든 영역에서 ‘4차 산업혁명’이 이슈이다. 대선후보 중 상당수가 4차 산업혁명에 관한 준비를 공약으로 내걸고 있는 상황을 보면 대단한 화두임에 틀림없다...",
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=232&menu_no=3969&bno=7203&page=1",
+      "category": "이슈 터치"
+    },
+    {
+      "id": "w231-b7162-m3949",
+      "issueNo": 192,
+      "issueLabel": "192호",
+      "issueDateLabel": "대순147년(2017) 4월",
+      "webzineId": 231,
+      "order": 16,
+      "originalCategory": "이슈터치",
+      "title": "도깨비",
+      "author": "",
+      "summary": "코너 ‘대순포커스’가 ‘이슈터치’로 새롭게 태어났습니다 종단 내부의 이슈를 다뤘던 ‘대순포커스’가 사회·문화(social·culture) 콘텐츠를 소재로 하는 ‘이슈터치’로 새롭게 태어났습니다. ‘이슈터치’에서는 도서, 음반, 드라마, 스포츠 등 여러...",
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=231&menu_no=3949&bno=7162&page=1",
+      "category": "이슈 터치"
     }
   ]
 }

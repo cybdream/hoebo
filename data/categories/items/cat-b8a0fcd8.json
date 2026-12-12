@@ -1,6 +1,6 @@
 {
   "version": "20261201.0052",
-  "generatedAt": "2026-12-01T00:52:53.103Z",
+  "generatedAt": "2026-12-12T08:02:31.711Z",
   "source": "https://webzine.daesoon.org/",
   "category": "미리 가 본 여주도장",
   "categoryId": "cat-b8a0fcd8",
@@ -14,11 +14,12 @@
       "issueDateLabel": "대순116년(1986) 10월",
       "webzineId": 119,
       "order": 32,
-      "category": "미리 가 본 여주도장",
+      "originalCategory": "미리 가 본 여주도장",
       "title": "미리 가 본 여주도장",
       "author": "",
       "summary": "미리 가 본 여주도장 ▲ 대순진리회 여주 수강원 신축 조감도 경기도 여주군 강천면 경기도 여주군 강천면 가야리 산6 번지 일대, 부드러운 산세가 빙 둘러져 좌청룡, 우백호를 이루고, 앞으로는 유유히 흐르는 남한강의 물줄기가 멀리 내려다 보이는 이곳, ...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=119&menu_no=1827&bno=8477&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=119&menu_no=1827&bno=8477&page=1",
+      "category": "미리 가 본 여주도장"
     }
   ]
 }

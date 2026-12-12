@@ -1,6 +1,6 @@
 {
   "version": "20261201.0052",
-  "generatedAt": "2026-12-01T00:52:53.078Z",
+  "generatedAt": "2026-12-12T08:02:31.672Z",
   "source": "https://webzine.daesoon.org/",
   "category": "대순학생회 코너",
   "categoryId": "cat-92d0840d",
@@ -14,11 +14,12 @@
       "issueDateLabel": "대순137년(2007) 2월",
       "webzineId": 57,
       "order": 11,
-      "category": "대순학생회 코너",
+      "originalCategory": "대순학생회 코너",
       "title": "‘대순학생회 2007동계캠프’열려",
       "author": "",
       "summary": "‘대순학생회 2007동계캠프’열려 초등학생 4·5·6학년과 중·고등학생을 대상으로 하는 대순학생회 동계캠프가 2007년 1월 4일부터 1월 27일까지 2박 3일씩 7차에 걸쳐 종단 대순진리회 본부도장에서 진행됐다. 대순학생회 캠프는 대순진리회의 미래인...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=57&menu_no=936&bno=2009&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=57&menu_no=936&bno=2009&page=1",
+      "category": "대순학생회 코너"
     }
   ]
 }

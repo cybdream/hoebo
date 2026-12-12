@@ -1,6 +1,6 @@
 {
   "version": "20261201.0052",
-  "generatedAt": "2026-12-01T00:52:53.083Z",
+  "generatedAt": "2026-12-12T08:02:31.680Z",
   "source": "https://webzine.daesoon.org/",
   "category": "대원종의 글",
   "categoryId": "cat-070a51c8",
@@ -14,11 +14,12 @@
       "issueDateLabel": "대순123년(1993) 11월",
       "webzineId": 84,
       "order": 22,
-      "category": "대원종의 글",
+      "originalCategory": "대원종의 글",
       "title": "中谷道場 大願鐘의 글",
       "author": "",
       "summary": "",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=84&menu_no=4419&bno=8166&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=84&menu_no=4419&bno=8166&page=1",
+      "category": "대원종의 글"
     }
   ]
 }

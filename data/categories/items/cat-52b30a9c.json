@@ -1,6 +1,6 @@
 {
   "version": "20261201.0052",
-  "generatedAt": "2026-12-01T00:52:53.062Z",
+  "generatedAt": "2026-12-12T08:02:31.658Z",
   "source": "https://webzine.daesoon.org/",
   "category": "내가 본 영화",
   "categoryId": "cat-52b30a9c",
@@ -14,11 +14,12 @@
       "issueDateLabel": "대순141년(2011) 8월",
       "webzineId": 159,
       "order": 26,
-      "category": "내가 본 영화",
+      "originalCategory": "내가 본 영화",
       "title": "화피(畵皮)",
       "author": "금릉1-6 방면 교감 노창심",
       "summary": "화피(畵皮) 금릉1-6 방면 교감 노창심 무더위에 지친 여름, 등골을 오싹하게 만들어줄 영화가 생각난다. 납량특집으로 여러 영화가 있지만 등골만 시원한 것이 아니라 주인공들이 서로의 희생 속에 진정한 사랑을 얻어 속조차 시원한 이 영화, 같이 보면 좋...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=159&menu_no=2561&bno=4587&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=159&menu_no=2561&bno=4587&page=1",
+      "category": "내가 본 영화"
     }
   ]
 }

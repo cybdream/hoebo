@@ -1,6 +1,6 @@
 {
   "version": "20261201.0052",
-  "generatedAt": "2026-12-01T00:52:53.061Z",
+  "generatedAt": "2026-12-12T08:02:31.656Z",
   "source": "https://webzine.daesoon.org/",
   "category": "『典經』지명 답사",
   "categoryId": "cat-868ae953",
@@ -14,11 +14,12 @@
       "issueDateLabel": "대순142년(2012) 1월",
       "webzineId": 164,
       "order": 15,
-      "category": "『典經』지명 답사",
+      "originalCategory": "『典經』지명 답사",
       "title": "태인 관왕묘",
       "author": "연구위원 신상미",
       "summary": "태인 관왕묘 연구위원 신상미 얼굴의 솜털을 간질이는 시원한 바람을 따라 전라도 태인에 이르렀다. 상제님께서는 전국 많은 곳을 다니셨지만 태인은 유독 상제님과 종도들의 숨결이 많이 남아 있는 곳이다. 『전경』을 보면 도주님께서 감오득도하신 후 “왜 조선...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=164&menu_no=2646&bno=4743&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=164&menu_no=2646&bno=4743&page=1",
+      "category": "『典經』지명 답사"
     }
   ]
 }

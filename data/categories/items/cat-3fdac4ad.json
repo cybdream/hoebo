@@ -1,6 +1,6 @@
 {
   "version": "20261201.0052",
-  "generatedAt": "2026-12-01T00:52:53.086Z",
+  "generatedAt": "2026-12-12T08:02:31.692Z",
   "source": "https://webzine.daesoon.org/",
   "category": "대순장학금",
   "categoryId": "cat-3fdac4ad",
@@ -14,11 +14,12 @@
       "issueDateLabel": "대순122년(1992) 4월",
       "webzineId": 93,
       "order": 16,
-      "category": "대순장학금",
+      "originalCategory": "대순장학금",
       "title": "종단 「사회봉사 」의 새 章을 열다",
       "author": "",
       "summary": "종단 「사회봉사 」의 새 章을 열다 17년간 (76-92년)30억여원의 장학금 지급 84년 대진학원(大眞學園) 설립 사회교육기금조성 「대순장학금」지급 ▲ 대순장학금의 취지에 귀를 기울이고 있는 학생·학부모들 대순진리회는 1984년 학교법인 대진학원을 ...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=93&menu_no=1501&bno=2535&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=93&menu_no=1501&bno=2535&page=1",
+      "category": "대순장학금"
     },
     {
       "id": "w93-b2537-m1501",
@@ -27,11 +28,12 @@
       "issueDateLabel": "대순122년(1992) 4월",
       "webzineId": 93,
       "order": 17,
-      "category": "대순장학금",
+      "originalCategory": "대순장학금",
       "title": "4년간 대순장학금을 받고서",
       "author": "",
       "summary": "4년간 대순장학금을 받고서 오미선<88년 대진고 졸업> 안녕하세요. 저는 대진고등학교를 제1회로 졸업하고「고려대학교 사범대 가정교육과」를 졸업하게 된 오미선입니다. 제가 이 글을 올리게 된 이유는 대학 4년 동안 장학금을 주신 대순진리회 재단과 고등학...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=93&menu_no=1501&bno=2537&page=2"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=93&menu_no=1501&bno=2537&page=2",
+      "category": "대순장학금"
     }
   ]
 }

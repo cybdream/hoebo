@@ -1,12 +1,26 @@
 {
   "version": "20261201.0052",
-  "generatedAt": "2026-12-01T00:52:53.065Z",
+  "generatedAt": "2026-12-12T08:02:31.660Z",
   "source": "https://webzine.daesoon.org/",
   "category": "기획연재-우리 놀이의 문화사",
   "categoryId": "cat-d642c579",
-  "articleCount": 2,
-  "latestIssueNo": 117,
+  "articleCount": 3,
+  "latestIssueNo": 119,
   "articles": [
+    {
+      "id": "w155-b4444-m2479",
+      "issueNo": 119,
+      "issueLabel": "119호",
+      "issueDateLabel": "대순141년(2011) 4월",
+      "webzineId": 155,
+      "order": 35,
+      "originalCategory": "기획연재 - 우리 놀이의 문화사",
+      "title": "날카롭게 비상하는 세계문화유산, 매사냥",
+      "author": "글 유승훈",
+      "summary": "날카롭게 비상하는 세계문화유산, 매사냥 글 유승훈 ⊙ 매사냥, 세계문화유산에 등재 지난 2010년 11월 16일은 인류 역사에서 주춤했던 매사냥이 다시 전기(轉機)를 맞이한 날이다. 한국의 매사냥이 유네스코 인류무형유산으로 등재된 것이다. 이번 매사냥...",
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=155&menu_no=2479&bno=4444&page=1",
+      "category": "기획연재-우리 놀이의 문화사"
+    },
     {
       "id": "w153-b4352-m2436",
       "issueNo": 117,
@@ -14,11 +28,12 @@
       "issueDateLabel": "대순141년(2011) 2월",
       "webzineId": 153,
       "order": 23,
-      "category": "기획연재-우리 놀이의 문화사",
+      "originalCategory": "기획연재-우리 놀이의 문화사",
       "title": "풍년을 향한 열망과 몸짓, 정월 대보름의 기풍(祈豊)놀이",
       "author": "글 유승훈*",
       "summary": "풍년을 향한 열망과 몸짓, 정월 대보름의 기풍(祈豊)놀이 글 유승훈* 그 아름다운 달은 어디로 갔을까 얼마 전부터 양력 1월 1일의 해맞이 행사가 밀려드는 인파로 북새통을 이루고 있다. 붉게 뜨는 해를 보기 위해서 수백만의 사람들이 동해안으로 몰리는 ...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=153&menu_no=2436&bno=4352&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=153&menu_no=2436&bno=4352&page=1",
+      "category": "기획연재-우리 놀이의 문화사"
     },
     {
       "id": "w152-b4316-m2418",
@@ -27,11 +42,12 @@
       "issueDateLabel": "대순141년(2011) 1월",
       "webzineId": 152,
       "order": 28,
-      "category": "기획연재-우리 놀이의 문화사",
+      "originalCategory": "기획연재-우리 놀이의 문화사",
       "title": "금강산을 편답(遍踏)함이 일생의 소계(素計)로다",
       "author": "글 유승훈(부산박물관 학예연구사, 문학박사)*",
       "summary": "금강산을 편답(遍踏)함이 일생의 소계(素計)로다 글 유승훈(부산박물관 학예연구사, 문학박사)* 1998년 11월 18일, 금강산 관광호인 금강호가 장전항으로 첫 출항을 떠났을 때 눈물을 흘리는 이산가족들이 많았다. 북에 고향을 두고 남으로 내려온 이산...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=152&menu_no=2418&bno=4316&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=152&menu_no=2418&bno=4316&page=1",
+      "category": "기획연재-우리 놀이의 문화사"
     }
   ]
 }

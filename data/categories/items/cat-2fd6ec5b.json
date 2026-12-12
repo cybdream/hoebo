@@ -1,6 +1,6 @@
 {
   "version": "20261201.0052",
-  "generatedAt": "2026-12-01T00:52:53.009Z",
+  "generatedAt": "2026-12-12T08:02:31.611Z",
   "source": "https://webzine.daesoon.org/",
   "category": "2026학년도 대순종학과 수시모집",
   "categoryId": "cat-2fd6ec5b",
@@ -14,11 +14,12 @@
       "issueDateLabel": "대순155년(2025) 8월",
       "webzineId": 340,
       "order": 16,
-      "category": "2026학년도 대순종학과 수시모집",
+      "originalCategory": "2026학년도 대순종학과 수시모집",
       "title": "2026학년도 대진대학교 대순종학과 신입생 수시모집",
       "author": "",
       "summary": "",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=340&menu_no=5599&bno=10425&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=340&menu_no=5599&bno=10425&page=1",
+      "category": "2026학년도 대순종학과 수시모집"
     },
     {
       "id": "w339-b10409-m5590",
@@ -27,11 +28,12 @@
       "issueDateLabel": "대순155년(2025) 7월",
       "webzineId": 339,
       "order": 17,
-      "category": "2026학년도 대순종학과 수시모집",
+      "originalCategory": "2026학년도 대순종학과 수시모집",
       "title": "2026학년도 대진대학교 대순종학과 신입생 수시모집",
       "author": "",
       "summary": "",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=339&menu_no=5590&bno=10409&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=339&menu_no=5590&bno=10409&page=1",
+      "category": "2026학년도 대순종학과 수시모집"
     }
   ]
 }

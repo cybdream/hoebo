@@ -1,0 +1,39 @@
+{
+  "version": "20261201.0052",
+  "generatedAt": "2026-12-12T08:02:31.666Z",
+  "source": "https://webzine.daesoon.org/",
+  "category": "대순회보 100호 특집",
+  "categoryId": "cat-d1b040a0",
+  "articleCount": 2,
+  "latestIssueNo": 100,
+  "articles": [
+    {
+      "id": "w131-b3757-m2093",
+      "issueNo": 100,
+      "issueLabel": "100호",
+      "issueDateLabel": "대순139년(2009) 10월",
+      "webzineId": 131,
+      "order": 23,
+      "originalCategory": "대순회보 100호 특집1",
+      "title": "100번째 만남이 있기까지",
+      "author": "글 교무부",
+      "summary": "100번째 만남이 있기까지 글 교무부 2009년 9월 30일 『대순회보』가 100호를 맞이하게 되었다. 『대순회보』는 1983년 7월 25일 창간되어 종단의 발전사와 같이 숨쉬며 그 시대를 같이 해왔다. 수도인 상호 간 교류의 장이 되어 대순의 문화를...",
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=131&menu_no=2093&bno=3757&page=1",
+      "category": "대순회보 100호 특집"
+    },
+    {
+      "id": "w131-b3758-m2094",
+      "issueNo": 100,
+      "issueLabel": "100호",
+      "issueDateLabel": "대순139년(2009) 10월",
+      "webzineId": 131,
+      "order": 24,
+      "originalCategory": "대순회보 100호 특집2",
+      "title": "『대순회보』가 나오기까지",
+      "author": "",
+      "summary": "『대순회보』가 나오기까지 - 회보가 어떻게 만들어지는 지 알아볼까요 - 1단계: 원고기획 및 작성 『대순회보』 제작은 우선 각 호에 올라갈 원고에 대한 기획부터 시작된다. 원고기획을 위한 회의를 통해 코너성격, 원고 분량, 해당원고에 대한 주제를 선정...",
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=131&menu_no=2094&bno=3758&page=1",
+      "category": "대순회보 100호 특집"
+    }
+  ]
+}

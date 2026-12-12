@@ -1,12 +1,96 @@
 {
   "version": "20261201.0052",
-  "generatedAt": "2026-12-01T00:52:53.006Z",
+  "generatedAt": "2026-12-12T08:02:31.561Z",
   "source": "https://webzine.daesoon.org/",
   "category": "기획연재",
   "categoryId": "cat-270534e4",
-  "articleCount": 9,
-  "latestIssueNo": 302,
+  "articleCount": 15,
+  "latestIssueNo": 312,
   "articles": [
+    {
+      "id": "w356-b10873-m5799",
+      "issueNo": 312,
+      "issueLabel": "312호",
+      "issueDateLabel": "대순156년(2026) 12월",
+      "webzineId": 356,
+      "order": 24,
+      "originalCategory": "기획 연재",
+      "title": "다시 보는 대순회보 부록 편 《대순회보》의 이모저모",
+      "author": "출판팀 최정훈",
+      "summary": "다시 보는 대순회보 부록 편 《대순회보》의 이모저모 출판팀 최정훈 부록 편은 1983년 7월 창간호부터 지금까지 43년간의 《대순회보》 역사 속에서 무심히 지나쳐 온 것들에 관해 이야기하려 한다. 《대순회보》를 잠시 대신해 준 《대순소식》 《대순회보》...",
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=356&menu_no=5799&bno=10873&page=1",
+      "category": "기획연재"
+    },
+    {
+      "id": "w354-b10810-m5773",
+      "issueNo": 310,
+      "issueLabel": "310호",
+      "issueDateLabel": "대순156년(2026) 10월",
+      "webzineId": 354,
+      "order": 18,
+      "originalCategory": "기획 연재",
+      "title": "다시 보는 대순회보Ⅷ 우리를 묶어주는 이야기",
+      "author": "",
+      "summary": "다시 보는 대순회보Ⅷ 우리를 묶어주는 이야기 출판팀 최정훈 여기 오래 살게 하고 늙지도 않게 만들어 준다는 명약이 있다. 하지만 이게 먹는 약인지, 바르는 약인지 올바른 복용법을 모른다면 아무리 명약이라 한들 효과가 있겠는가. 우리의 도(道) 역시 상...",
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=354&menu_no=5773&bno=10810&page=1",
+      "category": "기획연재"
+    },
+    {
+      "id": "w353-b10784-m5761",
+      "issueNo": 309,
+      "issueLabel": "309호",
+      "issueDateLabel": "대순156년(2026) 9월",
+      "webzineId": 353,
+      "order": 19,
+      "originalCategory": "기획 연재",
+      "title": "다시 보는 대순회보Ⅶ 우리를 묶어주는 이야기",
+      "author": "출판팀 최정훈",
+      "summary": "다시 보는 대순회보Ⅶ 우리를 묶어주는 이야기 출판팀 최정훈 우리 도는 ‘인산수도(人山修道)’라고 한다. 이는 사람과 사람 사이에서 부대끼며 도를 닦는 것을 뜻한다. 그러나 각자의 소속 방면을 넘어 종단 전체를 보면 다른 방면 도인들이 먼 친척처럼 어색...",
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=353&menu_no=5761&bno=10784&page=1",
+      "category": "기획연재"
+    },
+    {
+      "id": "w352-b10756-m5751",
+      "issueNo": 308,
+      "issueLabel": "308호",
+      "issueDateLabel": "대순156년(2026) 8월",
+      "webzineId": 352,
+      "order": 18,
+      "originalCategory": "기획 연재",
+      "title": "우리 문화를 보여주는 대순회보",
+      "author": "출판팀 최정훈",
+      "summary": "다시 보는 대순회보Ⅵ 우리 문화를 보여주는 대순회보 출판팀 최정훈 우리 대순진리회는 민족 종단이다. 종단의 출간물인 《대순회보》 속에서도 우리의 소중한 문화를 잘 담아 놓았고, 미처 몰랐던 우리 문화를 배울 계기를 얻었다. 이를 같이 살펴보고자 한다....",
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=352&menu_no=5751&bno=10756&page=1",
+      "category": "기획연재"
+    },
+    {
+      "id": "w349-b10675-m5715",
+      "issueNo": 305,
+      "issueLabel": "305호",
+      "issueDateLabel": "대순156년(2026) 4월",
+      "webzineId": 349,
+      "order": 17,
+      "originalCategory": "기획 연재",
+      "title": "다시 보는 대순회보Ⅴ-종단사를 알려주는 대순회보",
+      "author": "교무부 정연오",
+      "summary": "다시 보는 대순회보Ⅴ 종단사를 알려주는 대순회보 교무부 정연오 우리 종단사는 도주님께서 봉천명하신 1909년부터 올해로 118년이다 01 그동안 우리나라에서는 일제 강점기를 비롯하여 여러 크고 작은 사건과 사고가 끊이지 않았다. 이러한 정세 속에서 우...",
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=349&menu_no=5715&bno=10675&page=1",
+      "category": "기획연재"
+    },
+    {
+      "id": "w348-b10650-m5703",
+      "issueNo": 304,
+      "issueLabel": "304호",
+      "issueDateLabel": "대순156년(2026) 4월",
+      "webzineId": 348,
+      "order": 17,
+      "originalCategory": "기획 연재",
+      "title": "다시 보는 대순회보Ⅳ-진리의 이해를 돕는 대순회보",
+      "author": "출판팀 최정훈",
+      "summary": "다시 보는 대순회보Ⅳ 진리의 이해를 돕는 대순회보 출판팀 최정훈 《대순회보》는 많은 코너가 연재됐다. 과거부터 지금까지 연재하는 코너들도 있지만 일정 기간만 연재했던 코너들도 있다. 대순진리를 이해하는 데 도움을 줄 수 있는 코너들을 소개해 보고자 한...",
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=348&menu_no=5703&bno=10650&page=1",
+      "category": "기획연재"
+    },
     {
       "id": "w346-b10591-m5677",
       "issueNo": 302,
@@ -14,11 +98,12 @@
       "issueDateLabel": "대순156년(2026) 2월",
       "webzineId": 346,
       "order": 19,
-      "category": "기획연재",
+      "originalCategory": "기획연재",
       "title": "다시 보는 대순회보Ⅲ 오늘날까지 마주하는 것들의 시작",
       "author": "출판팀 최정훈",
       "summary": "다시 보는 대순회보Ⅲ 오늘날까지 마주하는 것들의 시작 출판팀 최정훈 1999년생 입장에서는 대순진리회의 역사가 길게 느껴진다. 수도하며 마주하는 자료, 장소, 활동 등 모두 늘 그렇게 있었기에 당연하게 생각했다. 하지만 이번 코너를 기획하며 과거 《대...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=346&menu_no=5677&bno=10591&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=346&menu_no=5677&bno=10591&page=1",
+      "category": "기획연재"
     },
     {
       "id": "w345-b10560-m5662",
@@ -27,11 +112,12 @@
       "issueDateLabel": "대순156년(2026) 1월",
       "webzineId": 345,
       "order": 17,
-      "category": "기획연재",
+      "originalCategory": "기획연재",
       "title": "그 시절을 전했던 대순회보",
       "author": "출판팀 최정훈",
       "summary": "다시 보는 대순회보Ⅱ 그 시절을 전했던 대순회보 출판팀 최정훈 현재 《대순회보》는 종단과 방면의 소식, 교리, 도인들의 이야기 등 다양한 장르의 글을 싣고 있다. 이는 창간부터 갖춘 구성이며 이를 현재까지 보존한 것이다. 다만 당시에만 실렸던 기록들이...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=345&menu_no=5662&bno=10560&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=345&menu_no=5662&bno=10560&page=1",
+      "category": "기획연재"
     },
     {
       "id": "w344-b10531-m5650",
@@ -40,11 +126,12 @@
       "issueDateLabel": "대순155년(2025) 12월",
       "webzineId": 344,
       "order": 21,
-      "category": "기획연재",
+      "originalCategory": "기획연재",
       "title": "다시 보는 대순회보Ⅰ-그 시절 대순회보",
       "author": "출판팀 최정훈",
       "summary": "다시 보는 대순회보Ⅰ 그 시절 대순회보 출판팀 최정훈 다시 보는 대순회보를 쓰며 《대순회보》는 1983년 7월 25일에 창간호가 발간됐다. 창간호의 첫 표지에는 “大巡思想으로 새時代를 연다”라고 쓰였다. 이는 앞으로 다가올 인존시대를 열고자 한 목적이...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=344&menu_no=5650&bno=10531&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=344&menu_no=5650&bno=10531&page=1",
+      "category": "기획연재"
     },
     {
       "id": "w145-b4247-m2367",
@@ -53,11 +140,12 @@
       "issueDateLabel": "대순140년(2010) 11월",
       "webzineId": 145,
       "order": 22,
-      "category": "기획연재",
+      "originalCategory": "기획연재",
       "title": "기획연재- 숨겨진 이야기(사랑편)",
       "author": "글 교무부",
       "summary": "불변의 아름다움 하나 글 교무부 이 세상에는 천상에서 내려온 불변의 아름다움 하나가 있습니다. 그것은 신의 온기이며 신이 전하는 궁극적인 진리 가운데 하나입니다. 누군가에게 그것을 베푼다면 결국 신의 온기와 진리를 전하는 것이 되지요. 여러분은 그것이...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=145&menu_no=2367&bno=4247&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=145&menu_no=2367&bno=4247&page=1",
+      "category": "기획연재"
     },
     {
       "id": "w144-b4211-m2347",
@@ -66,11 +154,12 @@
       "issueDateLabel": "대순140년(2010) 10월",
       "webzineId": 144,
       "order": 22,
-      "category": "기획연재",
+      "originalCategory": "기획연재",
       "title": "한계라는 이름의 마음의 장벽",
       "author": "글 교무부",
       "summary": "한계라는 이름의 마음의 장벽 글 교무부 인간은 누구나 삶 한 가운데서 한계의 벽과 마주하기 마련입니다. 높게만 느껴지는 그 벽은 어떤 이에게는 좌절의 장벽이 되지만 어떤 이에게는 새로운 역사를 향한 뜻깊은 관문이 되기도 합니다. 그렇게 인류의 진보는 ...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=144&menu_no=2347&bno=4211&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=144&menu_no=2347&bno=4211&page=1",
+      "category": "기획연재"
     },
     {
       "id": "w132-b3785-m2110",
@@ -79,11 +168,12 @@
       "issueDateLabel": "대순139년(2009) 11월",
       "webzineId": 132,
       "order": 19,
-      "category": "기획연재",
+      "originalCategory": "기획연재",
       "title": "기부(寄附)에 관하여 4편 : 나눔을 배우다",
       "author": "글 교무부",
       "summary": "기부(寄附)에 관하여 4편 : 나눔을 배우다 글 교무부 기부에 관한 글 1, 2, 3편을 간략하게 요약하면, 기부는 내가 가지고 있는 것 중에서 무엇이든 타인과 나누는 것이다. 이러한 기부에 대한 의식 전환으로 우리는 내가 번 돈은 나만의 것이라는 의...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=132&menu_no=2110&bno=3785&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=132&menu_no=2110&bno=3785&page=1",
+      "category": "기획연재"
     },
     {
       "id": "w131-b3754-m2090",
@@ -92,11 +182,12 @@
       "issueDateLabel": "대순139년(2009) 10월",
       "webzineId": 131,
       "order": 20,
-      "category": "기획연재",
+      "originalCategory": "기획연재",
       "title": "기부(寄附)에 관하여 3편 : 기부와 행복의 상관관계",
       "author": "글 교무부",
       "summary": "기부(寄附)에 관하여 3편 기부와 행복의 상관관계 글 교무부 대부분의 사람들은 ‘행복’하기 위해 성공하기를 바라지만, 성공하기를 바라는 사람들에게 성공이 무엇인지를 되묻는다면 그 대답은 각양각색일 것이다. 요컨대, 보통 사람들이 생각하는 성공이란 그 ...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=131&menu_no=2090&bno=3754&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=131&menu_no=2090&bno=3754&page=1",
+      "category": "기획연재"
     },
     {
       "id": "w130-b3718-m2071",
@@ -105,11 +196,12 @@
       "issueDateLabel": "대순139년(2009) 9월",
       "webzineId": 130,
       "order": 19,
-      "category": "기획연재",
+      "originalCategory": "기획연재",
       "title": "기부(寄附)에 관하여 2편 : 다양한 기부의 유형",
       "author": "글 교무부",
       "summary": "기부(寄附)에 관하여 2편 다양한 기부의 유형 글 교무부 ‘성실’‘노력’‘겸손’등의 덕목은 누구나 다 알고 있는 것들이지만 실천하려고 노력하지 않는 데에 문제가 있다. 제2편 다양한 기부의 유형에서는 기부문화 정착과 확산을 위해 구체적인 사례를 들어 ...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=130&menu_no=2071&bno=3718&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=130&menu_no=2071&bno=3718&page=1",
+      "category": "기획연재"
     },
     {
       "id": "w129-b3679-m2051",
@@ -118,11 +210,12 @@
       "issueDateLabel": "대순139년(2009) 8월",
       "webzineId": 129,
       "order": 15,
-      "category": "기획연재",
+      "originalCategory": "기획연재",
       "title": "기부(寄附)에 관하여 : 1편 ‘기부’의 의식 전환",
       "author": "글 교무부",
       "summary": "기부(寄附)에 관하여 1편 ‘기부’의 의식 전환 글 교무부 이 세상에 이웃과 나눌 수 있는 그 무엇을 가지지 않은 사람은 없다. 사람들 모두에게 나눔은 ‘뺄셈’이 아니라 ‘덧셈’이다. 얼마 전 반기문 UN사무총장은 한국인의 사회에 대한 기여도가 일본의...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=129&menu_no=2051&bno=3679&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=129&menu_no=2051&bno=3679&page=1",
+      "category": "기획연재"
     }
   ]
 }

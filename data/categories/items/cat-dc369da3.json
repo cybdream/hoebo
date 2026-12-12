@@ -1,6 +1,6 @@
 {
   "version": "20261201.0052",
-  "generatedAt": "2026-12-01T00:52:53.050Z",
+  "generatedAt": "2026-12-12T08:02:31.643Z",
   "source": "https://webzine.daesoon.org/",
   "category": "2015년 대학생 종교문화답사",
   "categoryId": "cat-dc369da3",
@@ -14,11 +14,12 @@
       "issueDateLabel": "대순145년(2015) 4월",
       "webzineId": 207,
       "order": 34,
-      "category": "2015년 대학생 종교문화답사",
+      "originalCategory": "2015년 대학생 종교문화답사",
       "title": "2015년 대학생 종교문화답사",
       "author": "",
       "summary": "2015년 대학생 종교문화답사 참가신청 안내 교무부에서는 2015년 대학생 종교문화답사를 실시합니다. 이번 답사에서는 ‘도주님의 발자취를 찾아서Ⅱ’ 라는 주제로 도주님께서 안면도 지역에 간사지를 개척하신 장소와 부안군 일대를 밟아 볼 것입니다. 세부 ...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=207&menu_no=3458&bno=6144&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=207&menu_no=3458&bno=6144&page=1",
+      "category": "2015년 대학생 종교문화답사"
     }
   ]
 }

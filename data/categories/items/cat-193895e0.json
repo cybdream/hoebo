@@ -1,6 +1,6 @@
 {
   "version": "20261201.0052",
-  "generatedAt": "2026-12-01T00:52:53.085Z",
+  "generatedAt": "2026-12-12T08:02:31.692Z",
   "source": "https://webzine.daesoon.org/",
   "category": "대순탐방",
   "categoryId": "cat-193895e0",
@@ -14,11 +14,12 @@
       "issueDateLabel": "대순122년(1992) 5월",
       "webzineId": 92,
       "order": 10,
-      "category": "대순탐방",
+      "originalCategory": "대순탐방",
       "title": "대순탐방-보은방면 민병록 선감",
       "author": "",
       "summary": "대순탐방-보은방면 민병록 선감 報恩相生 새겨 德化 펼쳐야... 『갑오(甲午)세 갑오(甲午)세 을미(乙未)적 을미(乙未)적 을미(乙未)적 가보세. 병신(丙申)되면 못 가리.』, 1894년 갑오(甲午) 동학(東學)혁명이 일어난 후 오랜 세월이 흐른 뒤에도...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=92&menu_no=1481&bno=2664&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=92&menu_no=1481&bno=2664&page=1",
+      "category": "대순탐방"
     },
     {
       "id": "w93-b2531-m1495",
@@ -27,11 +28,12 @@
       "issueDateLabel": "대순122년(1992) 4월",
       "webzineId": 93,
       "order": 11,
-      "category": "대순탐방",
+      "originalCategory": "대순탐방",
       "title": "청주방면 권종진 선감",
       "author": "",
       "summary": "청주방면 권종진 선감 大巡眞理로 하나되어야 『옛날에는 (태극도 시절)시계가 귀했었기 때문에 기도모실 때 별을 보고 시간을 판단했어요.』 여주도장(驪州道場) 수련공부반의 지도감독을 담당하는 임무인 사수를 보아온 청주방면 권종진(權鍾珍) 선감(74세)은 ...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=93&menu_no=1495&bno=2531&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=93&menu_no=1495&bno=2531&page=1",
+      "category": "대순탐방"
     },
     {
       "id": "w93-b8222-m1495",
@@ -40,11 +42,12 @@
       "issueDateLabel": "대순122년(1992) 4월",
       "webzineId": 93,
       "order": 12,
-      "category": "대순탐방",
+      "originalCategory": "대순탐방",
       "title": "도장벽화 - 무병장수",
       "author": "",
       "summary": "道場벽화 무병장수(無病長壽)",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=93&menu_no=1495&bno=8222&page=2"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=93&menu_no=1495&bno=8222&page=2",
+      "category": "대순탐방"
     }
   ]
 }

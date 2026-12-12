@@ -1,6 +1,6 @@
 {
   "version": "20261201.0052",
-  "generatedAt": "2026-12-01T00:52:53.078Z",
+  "generatedAt": "2026-12-12T08:02:31.672Z",
   "source": "https://webzine.daesoon.org/",
   "category": "새해 단상(斷想)",
   "categoryId": "cat-261cdcb5",
@@ -14,11 +14,12 @@
       "issueDateLabel": "대순137년(2007) 2월",
       "webzineId": 57,
       "order": 15,
-      "category": "새해 단상(斷想)",
+      "originalCategory": "새해 단상(斷想)",
       "title": "변화와 희망의 새해",
       "author": "글 정치학 박사·대진대 통일대학원장 양무목",
       "summary": "변화와 희망의 새해 글 정치학 박사·대진대 통일대학원장 양무목 한 해를 시작하면서 새로운 희망을 품고 변화를 꿈꾸는 것은 누구나 마찬가지일 것이다. 특히 지금처럼 나라 경제가 어려울수록 변화에 대한 희구는 더욱 간절할 수밖에 없다. 지난 2006년은 ...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=57&menu_no=940&bno=2014&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=57&menu_no=940&bno=2014&page=1",
+      "category": "새해 단상(斷想)"
     }
   ]
 }

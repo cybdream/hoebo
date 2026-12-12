@@ -1,10 +1,10 @@
 {
   "version": "20261201.0052",
-  "generatedAt": "2026-12-01T00:52:53.053Z",
+  "generatedAt": "2026-12-12T08:02:31.647Z",
   "source": "https://webzine.daesoon.org/",
   "category": "지명소개(상제님 편)",
   "categoryId": "cat-0159b6ac",
-  "articleCount": 5,
+  "articleCount": 8,
   "latestIssueNo": 157,
   "articles": [
     {
@@ -14,11 +14,12 @@
       "issueDateLabel": "대순144년(2014) 6월",
       "webzineId": 196,
       "order": 19,
-      "category": "지명소개(상제님 편)",
+      "originalCategory": "지명소개(상제님 편)",
       "title": "팥거리, 청련암(靑蓮庵), 용안대",
       "author": "",
       "summary": "상제님·도주님·도전님과 관련한 지명소개 팥거리, 청련암(靑蓮庵), 용안대 글 종단역사연구팀 ▲ 팥거리 팽나무 주막 터 (김제시 금산면 금산리 377-1) 팥거리 ◎ 해당 『전경』 구절: 안필성이 상제를 모시기를 기뻐하여 종종 음식을 대접하였도다. 어느...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=196&menu_no=3230&bno=5719&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=196&menu_no=3230&bno=5719&page=1",
+      "category": "지명소개(상제님 편)"
     },
     {
       "id": "w195-b5688-m3210",
@@ -27,11 +28,12 @@
       "issueDateLabel": "대순144년(2014) 5월",
       "webzineId": 195,
       "order": 17,
-      "category": "지명소개(상제님 편)",
+      "originalCategory": "지명소개(상제님 편)",
       "title": "수류면(水流面), 용화동(龍化洞, 龍華洞), 환평리",
       "author": "",
       "summary": "상제님·도주님·도전님과 관련한 지명소개 수류면(水流面), 용화동(龍化洞, 龍華洞), 환평리 글 종단역사연구팀 ▲ 환평리로 가는 길목에 조성된 벚꽃길 수류면(水流面) ◎ 해당 『전경』 구절 금구 수류면 평목점(金溝水流面坪木店)에서 정 괴산(丁槐山)이라는...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=195&menu_no=3210&bno=5688&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=195&menu_no=3210&bno=5688&page=1",
+      "category": "지명소개(상제님 편)"
     },
     {
       "id": "w192-b5655-m3184",
@@ -40,11 +42,26 @@
       "issueDateLabel": "대순144년(2014) 4월",
       "webzineId": 192,
       "order": 15,
-      "category": "지명소개(상제님 편)",
+      "originalCategory": "지명소개(상제님 편)",
       "title": "금구(金溝)",
       "author": "",
       "summary": "상제님·도주님·도전님과 관련한 지명소개 금구(金溝) 글 종단역사연구팀 금구(金溝) ◎ 해당 『전경』 구절 상제께서 갑오(甲午)년에 정 남기(鄭南基)의 집에 글방을 차리고 아우 영학(永學)과 이웃의 서동들을 모아서 글을 가르치시니 그 가르치심이 비범하여...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=192&menu_no=3184&bno=5655&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=192&menu_no=3184&bno=5655&page=1",
+      "category": "지명소개(상제님 편)"
+    },
+    {
+      "id": "w191-b5621-m3166",
+      "issueNo": 154,
+      "issueLabel": "154호",
+      "issueDateLabel": "대순144년(2014) 3월",
+      "webzineId": 191,
+      "order": 21,
+      "originalCategory": "지명 소개(상제님 편)",
+      "title": "상제님·도주님·도전님과 관련한 지명소개_김제(金堤)",
+      "author": "",
+      "summary": "상제님·도주님·도전님과 관련한 지명소개 김제(金堤) 글 종단역사연구팀 ◎ 해당 『전경』 구절 기유년 二월 九일에 김 자현을 데리고 김제(金堤) 내주평(內住坪) 정 남기의 집에 이르시니라. 그 곳에서 상제 가라사대 “이 길은 나의 마지막 길이니 처족을 ...",
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=191&menu_no=3166&bno=5621&page=1",
+      "category": "지명소개(상제님 편)"
     },
     {
       "id": "w190-b5586-m3144",
@@ -53,11 +70,40 @@
       "issueDateLabel": "대순144년(2014) 2월",
       "webzineId": 190,
       "order": 19,
-      "category": "지명소개(상제님 편)",
+      "originalCategory": "지명소개(상제님 편)",
       "title": "상제님·도주님·도전님과 관련한 지명소개_임피, 군둔리 편",
       "author": "",
       "summary": "상제님·도주님·도전님과 관련한 지명소개 임피, 군둔리 편 글 종단역사연구팀 7. 임피(臨陂) ◎ 해당 『전경』 구절 김 광찬은 상제를 모시고 김 성화가 있는 고을 임피 군둔리(臨陂軍屯里)에 이르러 며칠 동안 머물렀도다. 상제께서 죽게 된 성화의 이웃 ...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=190&menu_no=3144&bno=5586&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=190&menu_no=3144&bno=5586&page=1",
+      "category": "지명소개(상제님 편)"
+    },
+    {
+      "id": "w189-b5556-m3120",
+      "issueNo": 152,
+      "issueLabel": "152호",
+      "issueDateLabel": "대순144년(2014) 1월",
+      "webzineId": 189,
+      "order": 16,
+      "originalCategory": "지명소개(상제님편)",
+      "title": "상제님·도주님·도전님과 관련한 지명소개 말도[末島, 말점도(末店島)] 편",
+      "author": "",
+      "summary": "상제님·도주님·도전님과 관련한 지명소개 말도[末島, 말점도(末店島)] 편 글 종단역사연구팀 ◎ 해당 『전경』 구절 상제께서 정미년 三월 초에 광찬을 대동하고 말점도(末店島)에 들어가시려고 (광찬의 재종이 말점도에서 어업을 경영하고 있었음) 갑칠과 형렬...",
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=189&menu_no=3120&bno=5556&page=1",
+      "category": "지명소개(상제님 편)"
+    },
+    {
+      "id": "w188-b5517-m3103",
+      "issueNo": 151,
+      "issueLabel": "151호",
+      "issueDateLabel": "대순143년(2013) 12월",
+      "webzineId": 188,
+      "order": 17,
+      "originalCategory": "지명소개(상제님편)",
+      "title": "상제님·도주님·도전님과 관련한 지명소개",
+      "author": "",
+      "summary": "상제님·도주님·도전님과 관련한 지명소개 군산, 군항 편 글 종단역사연구팀 4. 군산(群山) ◎ 해당 『전경』 구절 상제께서 군산에 가셔서 공사를 보실 때 “지유군창지 사불천하허 왜만리 청만리 양구만리 피천지허 차천지영(地有群倉地使不天下虛 倭萬里淸萬里洋...",
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=188&menu_no=3103&bno=5517&page=1",
+      "category": "지명소개(상제님 편)"
     },
     {
       "id": "w187-b5465-m3085",
@@ -66,11 +112,12 @@
       "issueDateLabel": "대순143년(2013) 11월",
       "webzineId": 187,
       "order": 16,
-      "category": "지명소개(상제님 편)",
+      "originalCategory": "지명소개(상제님 편)",
       "title": "상제님·도주님·도전님과 관련한 지명소개(호남, 전라북도, 고창 편)",
       "author": "",
       "summary": "상제님·도주님·도전님과 관련한 지명소개 호남, 전라북도, 고창 편 글 종단역사연구팀 연재를 시작하며 사람에게 이름이 있는 것과 같이 땅에도 이름이 있다. 지형에 따라 자연스럽게 붙여진 것도 있고, 특별한 의미를 부여하여 붙인 것도 있지만 모두 사람의 ...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=187&menu_no=3085&bno=5465&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=187&menu_no=3085&bno=5465&page=1",
+      "category": "지명소개(상제님 편)"
     }
   ]
 }

@@ -1,12 +1,40 @@
 {
   "version": "20261201.0052",
-  "generatedAt": "2026-12-01T00:52:53.085Z",
+  "generatedAt": "2026-12-12T08:02:31.684Z",
   "source": "https://webzine.daesoon.org/",
   "category": "24절후 신명이야기",
   "categoryId": "cat-e70cec92",
-  "articleCount": 7,
-  "latestIssueNo": 35,
+  "articleCount": 9,
+  "latestIssueNo": 38,
   "articles": [
+    {
+      "id": "w86-b3215-m1408",
+      "issueNo": 38,
+      "issueLabel": "38호",
+      "issueDateLabel": "대순123년(1993) 7월",
+      "webzineId": 86,
+      "order": 6,
+      "originalCategory": "24절후 신명 이야기",
+      "title": "입춘절후 관장하는 위징(魏徵)",
+      "author": "",
+      "summary": "入春절후 관장하는 위징(魏徵) 상소문으로 당태종에 조언(助言) 상소문을 병풍으로 만들어 「군신지의(君臣之義)」의 귀감 삼아 「禍와 福은 사람이 자초하는 것」 『정관 초에는 선비를 구하심이 마치 목마른 이가 물을 찾듯 하셨고, 어진 이가 등용한 자는 곧...",
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=86&menu_no=1408&bno=3215&page=1",
+      "category": "24절후 신명이야기"
+    },
+    {
+      "id": "w88-b2976-m1434",
+      "issueNo": 36,
+      "issueLabel": "36호",
+      "issueDateLabel": "대순123년(1993) 3월",
+      "webzineId": 88,
+      "order": 9,
+      "originalCategory": "24절후 신명 이야기",
+      "title": "입춘절후 관장하는 위징(魏徵)",
+      "author": "",
+      "summary": "입춘절후 관장하는 위징(魏徵) 無爲之治는「德ㆍ信ㆍ義ㆍ禮」를 세울 때 이룩돼 옛날에 제환공(濟桓公)이 관중(管仲)에게 묻기를「나는 술잔에서 술이 썩게 하고 그릇에서 고기가 썩게 하고자 하니, 패자(覇者)가 되기에 방해되지 않겠는가?」 관중이 답하기를「이...",
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=88&menu_no=1434&bno=2976&page=1",
+      "category": "24절후 신명이야기"
+    },
     {
       "id": "w89-b2918-m1446",
       "issueNo": 35,
@@ -14,11 +42,12 @@
       "issueDateLabel": "대순123년(1993) 1월",
       "webzineId": 89,
       "order": 8,
-      "category": "24절후 신명이야기",
+      "originalCategory": "24절후 신명이야기",
       "title": "입춘절후 관장하는 위징(魏徵)",
       "author": "",
       "summary": "立春절후 관장하는 위징(魏徵) 임금이 놀라서 물었다.『그대는 무엇으로 그 증거를 댈 텐가?』 위징이 대답하길『폐하께서 처음 즉위하셨을 때에 원율사(元律師)에게 사형을 내리셨는데 손복가(孫伏伽)가 법대로 하면 사형에 해당되지는 않는다고 간언하자, 폐하께...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=89&menu_no=1446&bno=2918&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=89&menu_no=1446&bno=2918&page=1",
+      "category": "24절후 신명이야기"
     },
     {
       "id": "w90-b2882-m1460",
@@ -27,11 +56,12 @@
       "issueDateLabel": "대순122년(1992) 10월",
       "webzineId": 90,
       "order": 8,
-      "category": "24절후 신명이야기",
+      "originalCategory": "24절후 신명이야기",
       "title": "입춘절후 관장하는 위징(魏徵)",
       "author": "",
       "summary": "입춘절후 관장하는 위징(魏徵) 문덕왕후(文德王后)를 장사지낸 후에 황제는 동산 가운데에 층으로 된 누대를 지어서 소릉을 바라볼 수 있게 만들었다. 위징을 데리고 함께 올랐는데 위징이 눈을 가늘게 뜨고 바라다보면서『저는 눈이 어두워 보이지를 않습니다.』...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=90&menu_no=1460&bno=2882&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=90&menu_no=1460&bno=2882&page=1",
+      "category": "24절후 신명이야기"
     },
     {
       "id": "w91-b2716-m1475",
@@ -40,11 +70,12 @@
       "issueDateLabel": "대순122년(1992) 7월",
       "webzineId": 91,
       "order": 9,
-      "category": "24절후 신명이야기",
+      "originalCategory": "24절후 신명이야기",
       "title": "입춘(立春)절후 관장하는 위징(魏徵)",
       "author": "",
       "summary": "입춘(立春)절후 관장하는 위징(魏徵) 황제가 문태의 수행인 염달흘간에게 명하여 그들을 맞이하도록 하였는데, 위징이 말하길 『지난번에 문태가 입조(入朝)할 때에 가지고 온 공물은 제대로 다 갖추어진 것이 아니었습니다. 지금 또 서역의 여러 나라의 재물을...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=91&menu_no=1475&bno=2716&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=91&menu_no=1475&bno=2716&page=1",
+      "category": "24절후 신명이야기"
     },
     {
       "id": "w92-b2669-m1488",
@@ -53,11 +84,12 @@
       "issueDateLabel": "대순122년(1992) 5월",
       "webzineId": 92,
       "order": 15,
-      "category": "24절후 신명이야기",
+      "originalCategory": "24절후 신명이야기",
       "title": "입춘(立春) 절후 관장하는 위징(魏徵)",
       "author": "",
       "summary": "입춘(立春) 절후 관장하는 위징(魏徵) 위징(魏徵)의 자는 현성(玄成)이고 위주(魏州) 곡성(曲城) 사람이다. 어려서 부모를 여의고 실의하여 가산(家産)을 돌보지 않았으나 큰 뜻이 있어서 책과 술법(術法)에 달통했다. 그 후 수(隨)나라가 어지러워지자...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=92&menu_no=1488&bno=2669&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=92&menu_no=1488&bno=2669&page=1",
+      "category": "24절후 신명이야기"
     },
     {
       "id": "w93-b2534-m1500",
@@ -66,11 +98,12 @@
       "issueDateLabel": "대순122년(1992) 4월",
       "webzineId": 93,
       "order": 15,
-      "category": "24절후 신명이야기",
+      "originalCategory": "24절후 신명이야기",
       "title": "대한(大寒)절후를 맡은 두여회(杜如晦)",
       "author": "<出典 舊唐書 卷 66>",
       "summary": "대한(大寒)절후를 맡은 두여회(杜如晦) <出典 舊唐書 卷 66> 두여회(杜如晦)의 자는 극명(克明)이고 경조(京兆) 두릉(杜陵)사람이다. 할아버지인 과(果)는 북주(北周)와 수(隋)대에 이름을 날렸다. 여회(如晦)는 어려서부터 영민하고 책읽기를 좋아하...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=93&menu_no=1500&bno=2534&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=93&menu_no=1500&bno=2534&page=1",
+      "category": "24절후 신명이야기"
     },
     {
       "id": "w96-b3114-m1545",
@@ -79,11 +112,12 @@
       "issueDateLabel": "대순121년(1991) 10월",
       "webzineId": 96,
       "order": 23,
-      "category": "24절후 신명이야기",
+      "originalCategory": "24절후 신명이야기",
       "title": "장손무기",
       "author": "",
       "summary": "장손무기(4) 태종은 무기의 功德을 치하하며 승하하고… 『잠문본(岑文本)은 심덕(心德)이 두텁고 문장과 의론(議論)이 뛰어나며, 상도(常道)의 원대함에 유념(留念)하여 책임이 없는 일까지도 자신이 나서서 떠맡고 있도다. 유계는 강직하고도 정의로와, 그...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=96&menu_no=1545&bno=3114&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=96&menu_no=1545&bno=3114&page=1",
+      "category": "24절후 신명이야기"
     },
     {
       "id": "w96-b3157-m1545",
@@ -92,11 +126,12 @@
       "issueDateLabel": "대순121년(1991) 10월",
       "webzineId": 96,
       "order": 24,
-      "category": "24절후 신명이야기",
+      "originalCategory": "24절후 신명이야기",
       "title": "장손무기",
       "author": "",
       "summary": "장손무기(5) 간신들의 음모로 마침내 「무기(無忌)」는 죽게되었다. 그리하여 고종이 울며 탄식하기를, 『짐의 가문은 불행하구나. 고양공주(高陽公主)는 짐과 동기간인데 이미 모반을 하였고 이제 외숙까지도 그러하니, 짐은 세상에 심히 부끄럽도다. 어찌 해...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=96&menu_no=1545&bno=3157&page=2"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=96&menu_no=1545&bno=3157&page=2",
+      "category": "24절후 신명이야기"
     }
   ]
 }

@@ -1,10 +1,10 @@
 {
   "version": "20261201.0052",
-  "generatedAt": "2026-12-01T00:52:53.101Z",
+  "generatedAt": "2026-12-12T08:02:31.710Z",
   "source": "https://webzine.daesoon.org/",
   "category": "여주수도장",
   "categoryId": "cat-3c759e8c",
-  "articleCount": 3,
+  "articleCount": 4,
   "latestIssueNo": 7,
   "articles": [
     {
@@ -14,11 +14,12 @@
       "issueDateLabel": "대순117년(1987) 10월",
       "webzineId": 117,
       "order": 2,
-      "category": "여주수도장",
+      "originalCategory": "여주수도장",
       "title": "성대한 준공행사",
       "author": "",
       "summary": "성대한 준공행사 5월 25일(음 4월 28일) 奉天命 치성을 모신 뒤 수도장 준공기념으로 일반인에게 공개하는 대행사를 거행하였다. 사회 저명인사를 비롯한 각계각층의 참관인이 靈臺와 聖殿을 참배하였으며, 그 인원이 9천여 명에 이르러 대성황이었다. 이른...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=117&menu_no=1790&bno=1857&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=117&menu_no=1790&bno=1857&page=1",
+      "category": "여주수도장"
     },
     {
       "id": "w117-b4521-m1790",
@@ -27,11 +28,12 @@
       "issueDateLabel": "대순117년(1987) 10월",
       "webzineId": 117,
       "order": 3,
-      "category": "여주수도장",
+      "originalCategory": "여주수도장",
       "title": "여주수도장 제5기 수강현황",
       "author": "",
       "summary": "여주수도장 제5기 수강현황 지난 86년 11월 26일 여주의 수도장에 완공된 이후 지금까지 도인들의 자질향상을 위한 수강이 계속되고 있다. 대상자는 포덕사업에 종사하고 있는 교무급 이상 차선감까지이며, 1개 반을 50명으로 편성하여 2박 3일 동안 두...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=117&menu_no=1790&bno=4521&page=2"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=117&menu_no=1790&bno=4521&page=2",
+      "category": "여주수도장"
     },
     {
       "id": "w117-b4522-m1790",
@@ -40,11 +42,26 @@
       "issueDateLabel": "대순117년(1987) 10월",
       "webzineId": 117,
       "order": 4,
-      "category": "여주수도장",
+      "originalCategory": "여주수도장",
       "title": "새로운 수도장이 여주에 완공되다",
       "author": "",
       "summary": "새로운 수도장이 여주에 완공되다 ▲ 앞뜰을 가득 메운 참배객들 굽이쳐 흐르는 남한강을 한 눈에 내려다 볼 수 있는 가야리 새터에 대순진리회의 새로운 역사를 여는 수도장의 일대공사가 시작되었다. 기공식은 1986년 2월 18일 未시에 거행하였다. 드디어...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=117&menu_no=1790&bno=4522&page=3"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=117&menu_no=1790&bno=4522&page=3",
+      "category": "여주수도장"
+    },
+    {
+      "id": "w118-b1835-m1800",
+      "issueNo": 6,
+      "issueLabel": "6호",
+      "issueDateLabel": "대순117년(1987) 4월",
+      "webzineId": 118,
+      "order": 3,
+      "originalCategory": "여주 수도장",
+      "title": "상생의 뿌리가 여기에",
+      "author": "",
+      "summary": "상생(相生)의 뿌리가 여기에 경기도 여주군 강천면 가야리 산6-1번지 2만여 평의 대지 위에 건설된 여주 수도장은 남한강이 내려다보이는 야산에 자리 잡고 있어 누구나 수도장에 들어서면 아늑하고 포근한 느낌을 갖게 한다. 예로부터 여주, 이천 하면 임금...",
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=118&menu_no=1800&bno=1835&page=1",
+      "category": "여주수도장"
     }
   ]
 }

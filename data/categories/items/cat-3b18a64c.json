@@ -1,6 +1,6 @@
 {
   "version": "20261201.0052",
-  "generatedAt": "2026-12-01T00:52:53.071Z",
+  "generatedAt": "2026-12-12T08:02:31.667Z",
   "source": "https://webzine.daesoon.org/",
   "category": "춘계체육대회 사진전",
   "categoryId": "cat-3b18a64c",
@@ -14,11 +14,12 @@
       "issueDateLabel": "대순139년(2009) 6월",
       "webzineId": 127,
       "order": 15,
-      "category": "춘계체육대회 사진전",
+      "originalCategory": "춘계체육대회 사진전",
       "title": "춘계체육대회 사진전",
       "author": "",
       "summary": "춘계체육대회 사진전",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=127&menu_no=2002&bno=3537&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=127&menu_no=2002&bno=3537&page=1",
+      "category": "춘계체육대회 사진전"
     }
   ]
 }

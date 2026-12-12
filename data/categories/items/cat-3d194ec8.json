@@ -1,6 +1,6 @@
 {
   "version": "20261201.0052",
-  "generatedAt": "2026-12-01T00:52:53.085Z",
+  "generatedAt": "2026-12-12T08:02:31.691Z",
   "source": "https://webzine.daesoon.org/",
   "category": "대진대학교",
   "categoryId": "cat-3d194ec8",
@@ -14,11 +14,12 @@
       "issueDateLabel": "대순123년(1993) 3월",
       "webzineId": 88,
       "order": 2,
-      "category": "대진대학교",
+      "originalCategory": "대진대학교",
       "title": "大眞大學校 입학식 이사장 격려사",
       "author": "<학교법인 대진대학교 이사장>",
       "summary": "大眞大學校 입학식 이사장 격려사 『성실ㆍ경건ㆍ신념』의 정신으로 人間完成 이루길 <학교법인 대진대학교 이사장> 오늘 대진대학교(大眞大學校)의 두 번째 입학식을 갖게 된 것을 더없이 뜻 깊은 일이라 생각하며, 이 영광의 입학식에 함께한 신입생 여러분과 학...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=88&menu_no=1428&bno=2949&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=88&menu_no=1428&bno=2949&page=1",
+      "category": "대진대학교"
     },
     {
       "id": "w96-b3150-m1541",
@@ -27,11 +28,12 @@
       "issueDateLabel": "대순121년(1991) 10월",
       "webzineId": 96,
       "order": 13,
-      "category": "대진대학교",
+      "originalCategory": "대진대학교",
       "title": "大眞대학은 참교육의 빛과 얼",
       "author": "최 순 <평도인ㆍ평해1방면>",
       "summary": "大眞대학은 참교육의 빛과 얼 최 순 <평도인ㆍ평해1방면> 경기도 포천군 포천읍 선단리(京畿道 抱川郡 抱川邑 仙壇里)산 11-1번지 일원에서는 민족중흥(民族中興)을 위한 용솟음치는 대 역사가 한창이다. 민족 교육도장인 「대진대학(大眞大學)」의 건설인 것...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=96&menu_no=1541&bno=3150&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=96&menu_no=1541&bno=3150&page=1",
+      "category": "대진대학교"
     }
   ]
 }

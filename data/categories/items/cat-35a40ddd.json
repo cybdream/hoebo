@@ -1,12 +1,26 @@
 {
   "version": "20261201.0052",
-  "generatedAt": "2026-12-01T00:52:53.066Z",
+  "generatedAt": "2026-12-12T08:02:31.658Z",
   "source": "https://webzine.daesoon.org/",
   "category": "대학생코너",
   "categoryId": "cat-35a40ddd",
-  "articleCount": 52,
-  "latestIssueNo": 116,
+  "articleCount": 81,
+  "latestIssueNo": 122,
   "articles": [
+    {
+      "id": "w158-b4554-m2539",
+      "issueNo": 122,
+      "issueLabel": "122호",
+      "issueDateLabel": "대순141년(2011) 7월",
+      "webzineId": 158,
+      "order": 30,
+      "originalCategory": "대학생 코너",
+      "title": "2011 대학생 하계 성지순례 소감문",
+      "author": "",
+      "summary": "2011 대학생 하계 성지순례 소감문 1조 박진영 대학생 성지순례답게 젊음의 에너지를 느낄 수 있었습니다. 다양한 위치와 방식으로 도를 알아가고 닦아나가는 사람들이 있는 것을 보고 신기하기도 했고, 새로운 경험을 하게 된 것 같습니다. 이번 성지순례에...",
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=158&menu_no=2539&bno=4554&page=1",
+      "category": "대학생코너"
+    },
     {
       "id": "w152-b4315-m2417",
       "issueNo": 116,
@@ -14,11 +28,12 @@
       "issueDateLabel": "대순141년(2011) 1월",
       "webzineId": 152,
       "order": 27,
-      "category": "대학생코너",
+      "originalCategory": "대학생코너",
       "title": "2010 대학생 동계 수련회",
       "author": "",
       "summary": "어색함을 하나됨으로 만든 화합의 시간 대순진리는 보다 넓고 보다 깊었다는 교화와 토론의 시간 서로를 이해하고 함께하는 기쁨을 느낀 연극제 개개인의 끼를 함께 즐긴 장기자랑 많은 이야기거리를 만든 수련회 나날들 그 후기를 소개합니다. 1조 박가영 대학생...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=152&menu_no=2417&bno=4315&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=152&menu_no=2417&bno=4315&page=1",
+      "category": "대학생코너"
     },
     {
       "id": "w145-b4251-m2370",
@@ -27,11 +42,12 @@
       "issueDateLabel": "대순140년(2010) 11월",
       "webzineId": 145,
       "order": 25,
-      "category": "대학생코너",
+      "originalCategory": "대학생코너",
       "title": "2010 대학생 동계 수련회 당신의 열정에 엔진을 켜라!",
       "author": "글 교무부",
       "summary": "2010 대학생 동계 수련회 당신의 열정에 엔진을 켜라! 글 교무부 주체적이고 자율적인 대학생 토론의 장 ‘동계 수련회’에 초대합니다. 지금 이 순간에도 창조적 열정으로 꿈꾸기를 멈추지 않는 전국의 많은 대학생이 있습니다. 젊은 대학생들이 꿈꾸는 세상...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=145&menu_no=2370&bno=4251&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=145&menu_no=2370&bno=4251&page=1",
+      "category": "대학생코너"
     },
     {
       "id": "w144-b4216-m2351",
@@ -40,11 +56,12 @@
       "issueDateLabel": "대순140년(2010) 10월",
       "webzineId": 144,
       "order": 27,
-      "category": "대학생코너",
+      "originalCategory": "대학생코너",
       "title": "2010년 대진연합회 하반기 학술제를 준비하며",
       "author": "대진연합회 제3기 학술부장 이주열",
       "summary": "2010년 대진연합회 하반기 학술제를 준비하며 지난 8개월의 반성과 각오를 다지며 - 대진연합회 제3기 학술부장 이주열 2010년 호랑이[庚寅]의 해도 어느덧 하반기로 접어들었다. 대순진리에 대한 믿음을 확실하게 하고 싶어서 뛰어들었던 대진연합회, 그...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=144&menu_no=2351&bno=4216&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=144&menu_no=2351&bno=4216&page=1",
+      "category": "대학생코너"
     },
     {
       "id": "w143-b4181-m2331",
@@ -53,11 +70,12 @@
       "issueDateLabel": "대순140년(2010) 9월",
       "webzineId": 143,
       "order": 32,
-      "category": "대학생코너",
+      "originalCategory": "대학생코너",
       "title": "나의 꿈을 되새겨준 여름캠프",
       "author": "동대구2 방면 교정 김슬기 (대진대학교 신문방송학과 3)",
       "summary": "나의 꿈을 되새겨준 여름캠프 동대구2 방면 교정 김슬기 (대진대학교 신문방송학과 3) 나는 지금 대진대학교 신문방송학과에 재학 중이다. 캠프 지도교사로 참여는 두 번째! 지금도 역시 만감이 교차해 펜을 올리기가 벅차고 떨린다. 먼저 올해 봄에 많은 우...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=143&menu_no=2331&bno=4181&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=143&menu_no=2331&bno=4181&page=1",
+      "category": "대학생코너"
     },
     {
       "id": "w143-b4182-m2331",
@@ -66,11 +84,12 @@
       "issueDateLabel": "대순140년(2010) 9월",
       "webzineId": 143,
       "order": 33,
-      "category": "대학생코너",
+      "originalCategory": "대학생코너",
       "title": "대순캠프, 나의 꿈과 새로운 도전",
       "author": "서초2 방면 선무 편경일 (대진대학교 대순종학과 1)",
       "summary": "대순캠프, 나의 꿈과 새로운 도전 서초2 방면 선무 편경일 (대진대학교 대순종학과 1) 내 나이 31세, 늦깎이 대순종학과 신입생이다. 학교에 와서 지난 1학기 동안 다른 사람에게 비친 나의 모습은 바른 이미지, 열심히 노력하는 사람, 책임감 있는 모...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=143&menu_no=2331&bno=4182&page=2"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=143&menu_no=2331&bno=4182&page=2",
+      "category": "대학생코너"
     },
     {
       "id": "w142-b4142-m2306",
@@ -79,11 +98,12 @@
       "issueDateLabel": "대순140년(2010) 8월",
       "webzineId": 142,
       "order": 23,
-      "category": "대학생코너",
+      "originalCategory": "대학생코너",
       "title": "2010 대학생 하계 성지순례 홍보영상 Epilogue",
       "author": "여주대학 방송영상제작과 석동현 (대진연합회 부회장)",
       "summary": "2010 대학생 하계 성지순례 홍보영상 Epilogue 여주대학 방송영상제작과 석동현 (대진연합회 부회장) 석PD의 Epilogue ‘영혼이 있는 영상 만들기 ProjectⅠ’ 내 나이 올해로 31살이다. 작은 꿈을 품고 올해 늦깎이 새내기로 여주대 ...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=142&menu_no=2306&bno=4142&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=142&menu_no=2306&bno=4142&page=1",
+      "category": "대학생코너"
     },
     {
       "id": "w141-b4108-m2286",
@@ -92,11 +112,12 @@
       "issueDateLabel": "대순140년(2010) 8월",
       "webzineId": 141,
       "order": 27,
-      "category": "대학생코너",
+      "originalCategory": "대학생코너",
       "title": "2010 대학생 하계 성지순례",
       "author": "글 교무부",
       "summary": "2010 대학생 하계 성지순례 글 교무부 ㆍ일시 : 2010년 6월 24일(목) ~ 27일(일) ㆍ장소 : 해인사, 도주님 생가, 회룡재, 반구정, 지리산 노고단, 쌍계사 ㆍ참여인원 : 총 164명 (강사 6명, 운영진 8명, 학생 150명) 전국 대...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=141&menu_no=2286&bno=4108&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=141&menu_no=2286&bno=4108&page=1",
+      "category": "대학생코너"
     },
     {
       "id": "w140-b4074-m2267",
@@ -105,11 +126,12 @@
       "issueDateLabel": "대순140년(2010) 7월",
       "webzineId": 140,
       "order": 28,
-      "category": "대학생코너",
+      "originalCategory": "대학생코너",
       "title": "소통의 시대",
       "author": "잠실11 방면 평도인 박준형(고려대 법학과)",
       "summary": "소통의 시대 잠실11 방면 평도인 박준형(고려대 법학과) 얼마 전부터 스스로 느끼는 점인데 사회의 어느 집단에 속하더라도 요즘은 상호 간의 의사소통이 중요한 것 같다. 가정이든 학교든 회사든 심지어 군대 내에서조차도 이제는 수직적 의사전달만으로는 그 ...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=140&menu_no=2267&bno=4074&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=140&menu_no=2267&bno=4074&page=1",
+      "category": "대학생코너"
     },
     {
       "id": "w140-b4075-m2267",
@@ -118,11 +140,12 @@
       "issueDateLabel": "대순140년(2010) 7월",
       "webzineId": 140,
       "order": 29,
-      "category": "대학생코너",
+      "originalCategory": "대학생코너",
       "title": "대순캠프 지도교사 연수를 받으며…",
       "author": "서초2 방면 선무 편경일(대진대학교 대순종학과)",
       "summary": "대순캠프 지도교사 연수를 받으며… 서초2 방면 선무 편경일(대진대학교 대순종학과) 6월 5일, 대순학생회 캠프 지도교사 연수를 위해 학교에서 점심을 먹고 도장으로 출발했다. 차를 타고 도장을 가는 동안 2주 전 교육이 생각났다. 많은 연수생이 하나가 ...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=140&menu_no=2267&bno=4075&page=2"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=140&menu_no=2267&bno=4075&page=2",
+      "category": "대학생코너"
     },
     {
       "id": "w139-b4042-m2248",
@@ -131,11 +154,12 @@
       "issueDateLabel": "대순140년(2010) 6월",
       "webzineId": 139,
       "order": 24,
-      "category": "대학생코너",
+      "originalCategory": "대학생코너",
       "title": "푸르른 5월 연합회 체육대회 준비부터 마지막 땀방울까지",
       "author": "대진연합회 행사부장 김주연 (대진대학교 종교문화학과 2학년)",
       "summary": "푸르른 5월 연합회 체육대회 준비부터 마지막 땀방울까지 대진연합회 행사부장 김주연 (대진대학교 종교문화학과 2학년) 5월의 따뜻한 봄 햇살 아래 대진연합회 체육대회를 마쳤다. 3기 연합회 운영진이 구성된 이후 실시하는 제법 큰 행사라고 할 수 있다. ...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=139&menu_no=2248&bno=4042&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=139&menu_no=2248&bno=4042&page=1",
+      "category": "대학생코너"
     },
     {
       "id": "w139-b4043-m2248",
@@ -144,11 +168,12 @@
       "issueDateLabel": "대순140년(2010) 6월",
       "webzineId": 139,
       "order": 25,
-      "category": "대학생코너",
+      "originalCategory": "대학생코너",
       "title": "봉사활동을 다녀와서",
       "author": "대진연합회 이지희 (대순종학과 1학년)",
       "summary": "봉사활동을 다녀와서 대진연합회 이지희 (대순종학과 1학년) 올해 들어 가장 따뜻한 5월 5일, 대진연합회 회원들은 대순진리회복지재단에 가서 봉사활동을 했다. 사회복지사의 지도를 받고 나서 형광색의 자원봉사자 조끼를 입고 본격적인 봉사활동이 시작되었다....",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=139&menu_no=2248&bno=4043&page=2"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=139&menu_no=2248&bno=4043&page=2",
+      "category": "대학생코너"
     },
     {
       "id": "w138-b4006-m2229",
@@ -157,11 +182,12 @@
       "issueDateLabel": "대순140년(2010) 5월",
       "webzineId": 138,
       "order": 26,
-      "category": "대학생코너",
+      "originalCategory": "대학생코너",
       "title": "도주님의 발자취를 찾는 2010년 대학생 하계 성지순례",
       "author": "글 교무부",
       "summary": "도주님의 발자취를 찾는 2010년 대학생 하계 성지순례 글 교무부 2010년 대학생 하계 성지순례가 6월 24일(목요일)부터 27일(일요일)까지 3박 4일동안 진행 될 예정이다. 이번 하계성지순례는 도주님께서 탄강하신 곳과 50년의 공부로써 진법을 완...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=138&menu_no=2229&bno=4006&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=138&menu_no=2229&bno=4006&page=1",
+      "category": "대학생코너"
     },
     {
       "id": "w138-b4007-m2229",
@@ -170,11 +196,12 @@
       "issueDateLabel": "대순140년(2010) 5월",
       "webzineId": 138,
       "order": 27,
-      "category": "대학생코너",
+      "originalCategory": "대학생코너",
       "title": "가슴이 따뜻해지는 영화 ‘블라인드 사이드(blind side)’를 보고",
       "author": "대진대학교 대순종학과 3학년 박준형",
       "summary": "가슴이 따뜻해지는 영화 ‘블라인드 사이드(blind side)’를 보고 나서 대진대학교 대순종학과 3학년 박준형 보고 또 봐도 가슴을 따듯하게 만드는 영화를 한편 소개하려고 합니다. 최고의 평점과 수많은 관객들을 감동시킨 블라인드 사이드 01 는 미식...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=138&menu_no=2229&bno=4007&page=2"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=138&menu_no=2229&bno=4007&page=2",
+      "category": "대학생코너"
     },
     {
       "id": "w137-b3972-m2209",
@@ -183,11 +210,12 @@
       "issueDateLabel": "대순140년(2010) 4월",
       "webzineId": 137,
       "order": 27,
-      "category": "대학생코너",
+      "originalCategory": "대학생코너",
       "title": "천년의 역사를 간직한 땅 경주에서 초심을 찾다",
       "author": "창원4 방면 이주열(대진대학교 사학과 4학년)",
       "summary": "천년의 역사를 간직한 땅 경주에서 초심을 찾다 창원4 방면 이주열(대진대학교 사학과 4학년) 대순진리회(大巡眞理會)에 입도를 한지 어느덧 18년이 되었다. 아무런 이유 없이 마냥 좋아서 따라다녔던 어린 시절, 나는 아무것도 모르는 아이였지만 임원분들께...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=137&menu_no=2209&bno=3972&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=137&menu_no=2209&bno=3972&page=1",
+      "category": "대학생코너"
     },
     {
       "id": "w137-b3973-m2209",
@@ -196,11 +224,12 @@
       "issueDateLabel": "대순140년(2010) 4월",
       "webzineId": 137,
       "order": 28,
-      "category": "대학생코너",
+      "originalCategory": "대학생코너",
       "title": "중국을 만나다",
       "author": "대진대학교 대순종학과 석사과정 김의성",
       "summary": "중국을 만나다 대진대학교 대순종학과 석사과정 김의성 얼마 전 나는 학과 선후배와 보름간 중국에 배낭여행을 가게 되었다. 출발하는 당일 먼저 가 있는 일행을 만나기 위해 혼자 비행기를 타야 했다. 아침비행기를 타기 위해 전날부터 바리바리 싸둔 짐들을 챙...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=137&menu_no=2209&bno=3973&page=2"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=137&menu_no=2209&bno=3973&page=2",
+      "category": "대학생코너"
     },
     {
       "id": "w136-b3940-m2189",
@@ -209,11 +238,12 @@
       "issueDateLabel": "대순140년(2010) 3월",
       "webzineId": 136,
       "order": 32,
-      "category": "대학생코너",
+      "originalCategory": "대학생코너",
       "title": "대진연합회 3기 회장이 되기까지",
       "author": "대진대학교 대순종학과 3학년 황희연(대진연합회 3기 회장)",
       "summary": "대진연합회 3기 회장이 되기까지 대진대학교 대순종학과 3학년 황희연(대진연합회 3기 회장) 지금으로부터 3년 전으로 돌아가 저와 대진연합회와의 인연이 시작된 첫 만남부터 지금의 대진연합회 3기 회장의 자리에 오기까지, 용기를 내어 솔직한 제 생각을 쓰...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=136&menu_no=2189&bno=3940&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=136&menu_no=2189&bno=3940&page=1",
+      "category": "대학생코너"
     },
     {
       "id": "w135-b3901-m2168",
@@ -222,11 +252,12 @@
       "issueDateLabel": "대순140년(2010) 2월",
       "webzineId": 135,
       "order": 30,
-      "category": "대학생코너",
+      "originalCategory": "대학생코너",
       "title": "나를 케어한 봉사활동",
       "author": "",
       "summary": "나를 케어한 봉사활동 덕양 방면 교무 김광집 (대진대학교 수학과) 난 어려서부터 봉사활동을 많이 다녀보았다. 경험이 많아서인지 이번 대학생 봉사활동에 임하는 나의 마음은 익숙함과 설레임이었다. 어렸을 적 봉사활동을 가면 할머니, 할아버지께 안마해 드리...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=135&menu_no=2168&bno=3901&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=135&menu_no=2168&bno=3901&page=1",
+      "category": "대학생코너"
     },
     {
       "id": "w135-b3902-m2168",
@@ -235,11 +266,12 @@
       "issueDateLabel": "대순140년(2010) 2월",
       "webzineId": 135,
       "order": 31,
-      "category": "대학생코너",
+      "originalCategory": "대학생코너",
       "title": "봉사활동을 다녀와서",
       "author": "자양23 방면 평도인 박동일",
       "summary": "봉사활동을 다녀와서 자양23 방면 평도인 박동일 나는 고등학교를 졸업한 후 스무 살에 입도를 하게 되었다. 그동안 수도를 해 오며 “우리의 일은 남을 잘 되게 하는 공부이니라.”라는 상제님의 말씀을 항상 생각만 할 뿐 스스로를 챙기기에도 바쁘다는 핑계...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=135&menu_no=2168&bno=3902&page=2"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=135&menu_no=2168&bno=3902&page=2",
+      "category": "대학생코너"
     },
     {
       "id": "w131-b3761-m2097",
@@ -248,11 +280,12 @@
       "issueDateLabel": "대순139년(2009) 10월",
       "webzineId": 131,
       "order": 27,
-      "category": "대학생코너",
+      "originalCategory": "대학생코너",
       "title": "대진연합회 해외봉사단에 참여하다!",
       "author": "글 대진연합회 회장 김의성(대진대 대순종학)",
       "summary": "대진연합회 해외봉사단에 참여하다! (1기 대순해외봉사단에 참여하면서 … ) 글 대진연합회 회장 김의성(대진대 대순종학) 해외봉사는 종단 대순진리회의 3대 중요사업 중 하나인 구호자선사업의 일환으로 진행되는 일이다. 그런만큼 대진연합회 학생들이 종단과 ...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=131&menu_no=2097&bno=3761&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=131&menu_no=2097&bno=3761&page=1",
+      "category": "대학생코너"
     },
     {
       "id": "w130-b3727-m2077",
@@ -261,11 +294,12 @@
       "issueDateLabel": "대순139년(2009) 9월",
       "webzineId": 130,
       "order": 28,
-      "category": "대학생코너",
+      "originalCategory": "대학생코너",
       "title": "지구 반대편의 그곳, 에티오피아를 다녀와서",
       "author": "영월5 방면 김연실(부경대 화상정보공학 4)",
       "summary": "지구 반대편의 그곳, 에티오피아를 다녀와서 영월5 방면 김연실(부경대 화상정보공학 4) 모두들 기대하고, 오랜 시간 준비하였던 해외봉사를 위해 에티오피아로 떠나게 된 우리는 출발에 앞서 제1기 해외봉사단의 발대식을 가졌다. 모두들 사고 없이 다녀오겠다...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=130&menu_no=2077&bno=3727&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=130&menu_no=2077&bno=3727&page=1",
+      "category": "대학생코너"
     },
     {
       "id": "w129-b3688-m2056",
@@ -274,11 +308,12 @@
       "issueDateLabel": "대순139년(2009) 8월",
       "webzineId": 129,
       "order": 24,
-      "category": "대학생코너",
+      "originalCategory": "대학생코너",
       "title": "2009 대학생 하계성지순례를 다녀와서",
       "author": "",
       "summary": "2009 대학생 하계성지순례를 다녀와서 # 잠실35 방면 김연정(고려대 행정학과 4) 이번이 처음인 대학생 하계성지순례는 대부분 제가 가보지 않은 지역이어서 저에게 무척 설레는 경험이었습니다. 성지순례를 하는 동안 장마 기간이었지만 예상했던 것처럼 비...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=129&menu_no=2056&bno=3688&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=129&menu_no=2056&bno=3688&page=1",
+      "category": "대학생코너"
     },
     {
       "id": "w128-b3640-m2035",
@@ -287,11 +322,12 @@
       "issueDateLabel": "대순139년(2009) 7월",
       "webzineId": 128,
       "order": 27,
-      "category": "대학생코너",
+      "originalCategory": "대학생코너",
       "title": "2009 대학생 하계 성지순례 이야기",
       "author": "덕양 방면 안세연(대진대학교 건축공학)",
       "summary": "2009 대학생 하계 성지순례 이야기 덕양 방면 안세연(대진대학교 건축공학) 23일 여주본부도장에 모여 서먹서먹한 밤을 친구들과의 전화통화로 보내고, 이른 아침 일어나 읍배를 드리고 ‘남을 잘 되게 하라’를 주제로 3박 4일 하계성지순례의 첫 걸음을 ...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=128&menu_no=2035&bno=3640&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=128&menu_no=2035&bno=3640&page=1",
+      "category": "대학생코너"
     },
     {
       "id": "w127-b3549-m2011",
@@ -300,11 +336,12 @@
       "issueDateLabel": "대순139년(2009) 6월",
       "webzineId": 127,
       "order": 27,
-      "category": "대학생코너",
+      "originalCategory": "대학생코너",
       "title": "하얼빈 유학생활",
       "author": "",
       "summary": "하얼빈 유학생활 잠실13 방면 선무 허정승(대진대학교 대순종학과) 내가 중국유학을 결심한 것은 군대 말년이라고 할 수 있는 병장이 되었을 때였다. 병장이 되었다는 기쁨도 잠시 ‘몇 개월 후 전역을 하고 나면 무엇을 할까?’라는 걱정이 밀려왔다. 전역을...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=127&menu_no=2011&bno=3549&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=127&menu_no=2011&bno=3549&page=1",
+      "category": "대학생코너"
     },
     {
       "id": "w126-b3448-m1985",
@@ -313,11 +350,12 @@
       "issueDateLabel": "대순139년(2009) 5월",
       "webzineId": 126,
       "order": 32,
-      "category": "대학생코너",
+      "originalCategory": "대학생코너",
       "title": "구천상제님의 발자취를 찾는 2009 대학생 하계성지순례",
       "author": "",
       "summary": "구천상제님의 발자취를 찾는 2009 대학생 하계성지순례 - 서해안 갯벌 체험과 함께 - 글 교무부 2009년 대학생 하계성지순례가 6월 23일(화요일)부터 26일(금요일)까지 3박 4일간의 일정으로 진행될 예정이다. 구천상제님의 발자취를 알아보는 이번...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=126&menu_no=1985&bno=3448&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=126&menu_no=1985&bno=3448&page=1",
+      "category": "대학생코너"
     },
     {
       "id": "w126-b3449-m1985",
@@ -326,11 +364,12 @@
       "issueDateLabel": "대순139년(2009) 5월",
       "webzineId": 126,
       "order": 33,
-      "category": "대학생코너",
+      "originalCategory": "대학생코너",
       "title": "미리 가보는 성지답사 및 체험",
       "author": "",
       "summary": "",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=126&menu_no=1985&bno=3449&page=2"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=126&menu_no=1985&bno=3449&page=2",
+      "category": "대학생코너"
     },
     {
       "id": "w125-b3371-m1959",
@@ -339,11 +378,12 @@
       "issueDateLabel": "대순139년(2009) 4월",
       "webzineId": 125,
       "order": 24,
-      "category": "대학생코너",
+      "originalCategory": "대학생코너",
       "title": "입대를 하루 앞두고",
       "author": "고려대 법학과 박준형(잠실 방면)",
       "summary": "입대를 하루 앞두고 고려대 법학과 박준형(잠실 방면) 이 글을 쓰기 위해 펜을 드는 순간 입대까지 하루라는 시간이 내게 남아있다. 대학을 졸업하고 이제 군 입대를 앞두고 있는 나의 심정은 참 복잡하다고 해야 하나, 그래서인지 과거에 있었던 일을 돌이켜...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=125&menu_no=1959&bno=3371&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=125&menu_no=1959&bno=3371&page=1",
+      "category": "대학생코너"
     },
     {
       "id": "w124-b1764-m1922",
@@ -352,11 +392,12 @@
       "issueDateLabel": "대순139년(2009) 3월",
       "webzineId": 124,
       "order": 26,
-      "category": "대학생코너",
+      "originalCategory": "대학생코너",
       "title": "대진연합회 2기 활동을 시작하며",
       "author": "",
       "summary": "대진연합회 2기 활동을 시작하며 대진연합회 2기 회장 김의성(대진대 대순종학과) 어느덧 따뜻한 햇살이 감도는 봄이 시작되었습니다. 봄이 찾아오게 되면 만물이 새롭게 싹을 피우듯이 대진연합회도 새롭게 거듭나야 할 시기라고 여겨집니다. 그동안 1기 운영진...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=124&menu_no=1922&bno=1764&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=124&menu_no=1922&bno=1764&page=1",
+      "category": "대학생코너"
     },
     {
       "id": "w33-b648-m406",
@@ -365,11 +406,12 @@
       "issueDateLabel": "대순139년(2009) 2월",
       "webzineId": 33,
       "order": 38,
-      "category": "대학생코너",
+      "originalCategory": "대학생코너",
       "title": "소중한 추억 만들기",
       "author": "",
       "summary": "소중한 추억 만들기 전북대학교 영문학과 박문영(고령 방면) 설레임과 기대감을 갖고 참가하게 된 2008년 동계 수련회. 수련회에 오기 전 일정표를 보며 3박 4일 동안 많은 걸 체험하고 배우며 다양한 사람들과 소중한 추억을 만들고 싶다는 생각을 했습니...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=33&menu_no=406&bno=648&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=33&menu_no=406&bno=648&page=1",
+      "category": "대학생코너"
     },
     {
       "id": "w33-b649-m406",
@@ -378,11 +420,12 @@
       "issueDateLabel": "대순139년(2009) 2월",
       "webzineId": 33,
       "order": 39,
-      "category": "대학생코너",
+      "originalCategory": "대학생코너",
       "title": "대학생 동계 수련회를 다녀와서",
       "author": "",
       "summary": "대학생 동계 수련회를 다녀와서 서울보건대 유통경영 김진주(영월 방면) 수련회를 시작하면서 지금까지 매번 참석했습니다. 올 때마다 새로운 느낌에 설레였는데, 이번에도 기대를 저버리지 않고 많은 걸 알고 배우는 기회가 되었습니다. 방면에서 수도하는 저에게...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=33&menu_no=406&bno=649&page=2"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=33&menu_no=406&bno=649&page=2",
+      "category": "대학생코너"
     },
     {
       "id": "w32-b436-m382",
@@ -391,11 +434,12 @@
       "issueDateLabel": "대순139년(2009) 1월",
       "webzineId": 32,
       "order": 31,
-      "category": "대학생코너",
+      "originalCategory": "대학생코너",
       "title": "2008 대학생 동계 수련회를 가다",
       "author": "취재 교무부",
       "summary": "2008 대학생 동계 수련회를 가다 취재 교무부 첫째 날 12월 24일 이날 정오, 여주본부도장 신축회관 안내대에는 동계 수련회의 참가자들이 속속 도착하여 명찰을 지급받고 방을 배정받았습니다. 1시에 국제회의실에 집합하여 교무부장의 인솔 하에 봉심을 ...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=32&menu_no=382&bno=436&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=32&menu_no=382&bno=436&page=1",
+      "category": "대학생코너"
     },
     {
       "id": "w32-b437-m382",
@@ -404,11 +448,12 @@
       "issueDateLabel": "대순139년(2009) 1월",
       "webzineId": 32,
       "order": 32,
-      "category": "대학생코너",
+      "originalCategory": "대학생코너",
       "title": "두 번의 하계 성지순례... 그리고 첫 번째 동계 수련회!",
       "author": "안평 방면 1조 이지현",
       "summary": "두 번의 하계 성지순례... 그리고 첫 번째 동계 수련회! 안평 방면 1조 이지현 세 번째 수련회 참가였지만 동계 수련회는 처음이라 다른 어느 때보다 마음이 설레고 걱정 되었습니다. 하계 이후 오랜만에 만나는 반가운 얼굴. 3박 4일 동안 함께 지내게...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=32&menu_no=382&bno=437&page=2"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=32&menu_no=382&bno=437&page=2",
+      "category": "대학생코너"
     },
     {
       "id": "w34-b481-m430",
@@ -417,11 +462,12 @@
       "issueDateLabel": "대순138년(2008) 12월",
       "webzineId": 34,
       "order": 31,
-      "category": "대학생코너",
+      "originalCategory": "대학생코너",
       "title": "등신불(等身佛)의 교훈",
       "author": "오천1 방면 평도인 조광희(대진연합회 학술부 차장)",
       "summary": "등신불(等身佛) 의 교훈 오천1 방면 평도인 조광희(대진연합회 학술부 차장) 11월 22일 서울 충무로 유스호스텔 미지센터에서 대진연합회 학술부 모임이 있었다. 그날 학술부장의 추천으로 ‘등신불’이란 드라마를 보았다. 태평양 전쟁에 학도병으로 끌려 나...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=34&menu_no=430&bno=481&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=34&menu_no=430&bno=481&page=1",
+      "category": "대학생코너"
     },
     {
       "id": "w35-b521-m453",
@@ -430,11 +476,12 @@
       "issueDateLabel": "대순138년(2008) 11월",
       "webzineId": 35,
       "order": 31,
-      "category": "대학생코너",
+      "originalCategory": "대학생코너",
       "title": "2008 대학생동계 수련회",
       "author": "글 교무부",
       "summary": "2008 대학생동계 수련회 글 교무부 2008 대학생 동계 수련회가 12월 24일부터 27일까지 3박4일 일정으로 진행될 예정입니다. 여주본부도장에서 이틀을 보내면서 조원들과의 많은 대화시간을 가질 수 있도록 편성하였고 아울러 화합의 의미를 되새겨 대...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=35&menu_no=453&bno=521&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=35&menu_no=453&bno=521&page=1",
+      "category": "대학생코너"
     },
     {
       "id": "w35-b522-m453",
@@ -443,11 +490,12 @@
       "issueDateLabel": "대순138년(2008) 11월",
       "webzineId": 35,
       "order": 32,
-      "category": "대학생코너",
+      "originalCategory": "대학생코너",
       "title": "수도인의 삶을 시작하면서",
       "author": "잠실2 방면 평도인 이현정(대진연합회 회원)",
       "summary": "수도인 의 삶 을 시작 하면서 잠실2 방면 평도인 이현정(대진연합회 회원) 안녕하세요. 매달 나오는 『대순회보』의 내용 중 특히 수기를 먼저 들추어 보다가 이제야 겨우 몇 자 적어봅니다. 수도를 시작한 이래로 많은 시간이 흐른 것은 아니지만 저에게는 ...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=35&menu_no=453&bno=522&page=2"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=35&menu_no=453&bno=522&page=2",
+      "category": "대학생코너"
     },
     {
       "id": "w36-b558-m473",
@@ -456,11 +504,12 @@
       "issueDateLabel": "대순138년(2008) 10월",
       "webzineId": 36,
       "order": 32,
-      "category": "대학생코너",
+      "originalCategory": "대학생코너",
       "title": "학술부 모임을 시작하며…",
       "author": "",
       "summary": "학술부 모임 을 시작하며… 잠실25 방면 평도인 김의성(대진연합회 학술부장) 2007년 겨울에 대진연합회가 새롭게 발족을 하고 얼마 전인 2008년 8월 1일에 학술부에서 주체하는 학술부 모임을 처음 시작하게 되었다. 장소는 충무로 청소년문화센터에서 ...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=36&menu_no=473&bno=558&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=36&menu_no=473&bno=558&page=1",
+      "category": "대학생코너"
     },
     {
       "id": "w36-b559-m473",
@@ -469,11 +518,12 @@
       "issueDateLabel": "대순138년(2008) 10월",
       "webzineId": 36,
       "order": 33,
-      "category": "대학생코너",
+      "originalCategory": "대학생코너",
       "title": "믿음 그리고 자신감",
       "author": "영월 방면 평도인 황건우(구미폴리텍대학교 전자과)",
       "summary": "믿음 그리고 자신감 영월 방면 평도인 황건우(구미폴리텍대학교 전자과) 잘 기억나지도 않는 어린 시절, 부모님으로 인해 대순진리회를 알게 되었습니다. 그 시간이 벌써 20년이나 되었네요. 이젠 방면 사람들이 가족같이 느껴질 정도니까요. 하지만 항상 저의...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=36&menu_no=473&bno=559&page=2"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=36&menu_no=473&bno=559&page=2",
+      "category": "대학생코너"
     },
     {
       "id": "w37-b599-m498",
@@ -482,11 +532,12 @@
       "issueDateLabel": "대순138년(2008) 9월",
       "webzineId": 37,
       "order": 30,
-      "category": "대학생코너",
+      "originalCategory": "대학생코너",
       "title": "언제 들어도 정겨운 그 이름 할머니",
       "author": "양산8 방면 평도인 조문희(대진연합회 회원)",
       "summary": "언제 들어도 정겨운 그 이름 할머니 양산8 방면 평도인 조문희(대진연합회 회원) 신선한 바람이 불어오기 시작한 8월, 대진연합회의 두 번째 봉사활동을 하게 되었습니다. 이번이 두 번째지만 봉사활동을 가자는 말에 다시 한 번 어떤 기대감이 들었고, 어떤...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=37&menu_no=498&bno=599&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=37&menu_no=498&bno=599&page=1",
+      "category": "대학생코너"
     },
     {
       "id": "w37-b600-m498",
@@ -495,11 +546,12 @@
       "issueDateLabel": "대순138년(2008) 9월",
       "webzineId": 37,
       "order": 31,
-      "category": "대학생코너",
+      "originalCategory": "대학생코너",
       "title": "『THINK HARD! (몰입)』을 읽고서",
       "author": "",
       "summary": "『 THINK HARD! (몰입)』 을 읽고서 오천1 방면 평도인 조광희(대진대학교 종교문화학부) 이 책을 접하게 되었을 때 제목을 보자마자 직감적으로 “상제님께서 말씀하신 일심과 관련이 있겠구나.”라는 생각이 들어 읽어보게 되었다. 먼저 책 소개를 ...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=37&menu_no=498&bno=600&page=2"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=37&menu_no=498&bno=600&page=2",
+      "category": "대학생코너"
     },
     {
       "id": "w38-b686-m521",
@@ -508,11 +560,12 @@
       "issueDateLabel": "대순138년(2008) 8월",
       "webzineId": 38,
       "order": 30,
-      "category": "대학생코너",
+      "originalCategory": "대학생코너",
       "title": "대순의 젊음을 느끼다",
       "author": "수영 방면 선무 김지윤 (동아대학교 원예학과)",
       "summary": "대순 의 젊음 을 느끼다 수영 방면 선무 김지윤 (동아대학교 원예학과) 수련회 ? 오랜만에 들어보는 반갑고 즐거운 단어인 것 같다. 중학교 때 학교에서 갔던 수련회를 제외하고는 지금까지 나에게 ‘수련회’란 없었다. 그래서 처음 참가하는 ‘대학생 하계 ...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=38&menu_no=521&bno=686&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=38&menu_no=521&bno=686&page=1",
+      "category": "대학생코너"
     },
     {
       "id": "w38-b687-m521",
@@ -521,11 +574,12 @@
       "issueDateLabel": "대순138년(2008) 8월",
       "webzineId": 38,
       "order": 31,
-      "category": "대학생코너",
+      "originalCategory": "대학생코너",
       "title": "아침이 밝아 왔다",
       "author": "운암3 방면 평도인 최지연(대진대학교 대순종학과)",
       "summary": "아침 이 밝아 왔다 운암3 방면 평도인 최지연(대진대학교 대순종학과) 눈이 부시다 . 아침이 밝아 왔다. 도장의 아침은 늦잠으로 길들여진 나에게는 너무 이른 느낌이다. 피곤한 몸을 이끌고 이번 수련회 장소인 토성수련도장에 모였다. 벌써 3번째……! 언...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=38&menu_no=521&bno=687&page=2"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=38&menu_no=521&bno=687&page=2",
+      "category": "대학생코너"
     },
     {
       "id": "w39-b724-m544",
@@ -534,11 +588,12 @@
       "issueDateLabel": "대순138년(2008) 7월",
       "webzineId": 39,
       "order": 30,
-      "category": "대학생코너",
+      "originalCategory": "대학생코너",
       "title": "젊은이들의 열정으로 가득한 하계 수련회를 다녀와서...",
       "author": "부평3 방면 평도인 황희연(대진연합회 기획부장)",
       "summary": "젊은이 들의 열정 으로 가득한 하계 수련회 를 다녀와서... 부평3 방면 평도인 황희연(대진연합회 기획부장) 저는 대진연합회에서 기획부장을 맡고 있으며 대진대학교 종교문화학부 1학년에 재학 중입니다. 조금은 늦은 나이에(25세) 대학에 입학했지만 학교...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=39&menu_no=544&bno=724&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=39&menu_no=544&bno=724&page=1",
+      "category": "대학생코너"
     },
     {
       "id": "w39-b725-m544",
@@ -547,11 +602,12 @@
       "issueDateLabel": "대순138년(2008) 7월",
       "webzineId": 39,
       "order": 31,
-      "category": "대학생코너",
+      "originalCategory": "대학생코너",
       "title": "하계수련회 뒷이야기",
       "author": "편집 교무부",
       "summary": "하계 수련회 뒷 이야기 편집 교무부 부산 방면 김태희(대진대학교 환경공학과) 분임토론 시간도 너무 뜻 깊었다. 도에 대해 잘 모르는 나는 조원들이 수도하면서 사회 생활하면서 느꼈던 이야기를 들으며 많은 생각을 하게 되었다. 그리고 나는 맹목적인 믿음이...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=39&menu_no=544&bno=725&page=2"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=39&menu_no=544&bno=725&page=2",
+      "category": "대학생코너"
     },
     {
       "id": "w39-b726-m544",
@@ -560,11 +616,12 @@
       "issueDateLabel": "대순138년(2008) 7월",
       "webzineId": 39,
       "order": 32,
-      "category": "대학생코너",
+      "originalCategory": "대학생코너",
       "title": "2008 대학생 하계수련회를 가다.",
       "author": "취재 교무부",
       "summary": "2008 대학생 하계수련회 를 가다 취재 교무부 교무부에서 주관한 대학생 수련회는 해를 거듭할수록 대학생 수도인 화합의 장으로 자리 매김하고 있다. 이번 ‘2008년 대학생 하계 수련회’는 금강산 토성수련도장을 중심으로 6월 25일부터 3박 4일간의 ...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=39&menu_no=544&bno=726&page=3"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=39&menu_no=544&bno=726&page=3",
+      "category": "대학생코너"
     },
     {
       "id": "w40-b765-m570",
@@ -573,11 +630,12 @@
       "issueDateLabel": "대순138년(2008) 6월",
       "webzineId": 40,
       "order": 31,
-      "category": "대학생코너",
+      "originalCategory": "대학생코너",
       "title": "포스트모던과 신종교 - 한국신종교학회 춘계학술회의를 다녀와서 -",
       "author": "잠실25 방면 평도인 김의성(대진연합회 학술부장)",
       "summary": "포스트모던과 신종교 - 한국신종교학회 춘계학술회의를 다녀와서 - 잠실25 방면 평도인 김의성(대진연합회 학술부장) 저는 현재 대진대학교 대순종학과에 편입해서 공부하고 있다. 어느 날 학과 사무실 앞 게시판을 보니 한국신종교학회에서 학술발표회의를 한다는...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=40&menu_no=570&bno=765&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=40&menu_no=570&bno=765&page=1",
+      "category": "대학생코너"
     },
     {
       "id": "w40-b766-m570",
@@ -586,11 +644,12 @@
       "issueDateLabel": "대순138년(2008) 6월",
       "webzineId": 40,
       "order": 32,
-      "category": "대학생코너",
+      "originalCategory": "대학생코너",
       "title": "1박 2일간의 의미 있는 수련회 답사",
       "author": "불국4 방면 평도인 박병노(대진연합회 기획차장)",
       "summary": "1박 2일간의 의미 있는 수련회 답사 불국4 방면 평도인 박병노(대진연합회 기획차장) 6월 3일 ~ 4일, 양일간 교무부가 주관하는 2008년 대학생 하계 수련회를 위한 최종답사가 있었다. 여기에는 교무부 연구위원들과 함께 대진연합회 운영진 3명이 포...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=40&menu_no=570&bno=766&page=2"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=40&menu_no=570&bno=766&page=2",
+      "category": "대학생코너"
     },
     {
       "id": "w41-b844-m592",
@@ -599,11 +658,12 @@
       "issueDateLabel": "대순138년(2008) 5월",
       "webzineId": 41,
       "order": 28,
-      "category": "대학생코너",
+      "originalCategory": "대학생코너",
       "title": "미리 가본 2008 대학생 하계 수련회",
       "author": "글 교무부",
       "summary": "미리 가본 2008 대학생 하계 수련회 글 교무부 교무부에서 주관하는 <2008 대학생 하계 수련회>의 일정은 지난 수련회의 성과를 토대로 대학생 수도인들의 의견을 수렴한 것입니다. 이미 앞선 회보에서 소개하였듯이 이번 수련회는 3박 4일의 일정으로 ...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=41&menu_no=592&bno=844&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=41&menu_no=592&bno=844&page=1",
+      "category": "대학생코너"
     },
     {
       "id": "w41-b845-m592",
@@ -612,11 +672,12 @@
       "issueDateLabel": "대순138년(2008) 5월",
       "webzineId": 41,
       "order": 29,
-      "category": "대학생코너",
+      "originalCategory": "대학생코너",
       "title": "변화의 시작",
       "author": "부여방면 평도인 신혜정(대진연합회 편집부장)",
       "summary": "변화의 시작 부여방면 평도인 신혜정(대진연합회 편집부장) 5월의 어느 날 아직 봄이지만 대구의 낮 기온은 30도!! 완전 초여름 날씨다. 예쁜 봄을 맘껏 즐기지도 못했는데 벌써 여름이 다가오다니... 짧은 봄이 아쉽게 느껴졌다. 이번 여름은 또 어떻게...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=41&menu_no=592&bno=845&page=2"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=41&menu_no=592&bno=845&page=2",
+      "category": "대학생코너"
     },
     {
       "id": "w42-b908-m617",
@@ -625,11 +686,54 @@
       "issueDateLabel": "대순138년(2008) 4월",
       "webzineId": 42,
       "order": 30,
-      "category": "대학생코너",
+      "originalCategory": "대학생코너",
       "title": "반고흐를 만나다",
       "author": "자양 62방면 평도인 송미영",
       "summary": "반고흐 를 만나다 자양 62방면 평도인 송미영 2008년 3월 6일 목요일, 미술에는 관심이 없던 나에게 정말 우연히 반 고흐의 작품 전시 티켓이 생겼다. 미술관이란 곳에 가본 적이 없었던 나에게는 기대 반 걱정 반이었다. 하지만 걱정했던 것과는 달리...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=42&menu_no=617&bno=908&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=42&menu_no=617&bno=908&page=1",
+      "category": "대학생코너"
+    },
+    {
+      "id": "w43-b991-m639",
+      "issueNo": 81,
+      "issueLabel": "81호",
+      "issueDateLabel": "대순138년(2008) 3월",
+      "webzineId": 43,
+      "order": 27,
+      "originalCategory": "대학생 코너",
+      "title": "2007년 동계수련회를 마치고",
+      "author": "양산방면 교정 정나연(대진대학교 대순종학과)",
+      "summary": "2007년 동계수련회를 마치고 양산방면 교정 정나연(대진대학교 대순종학과) ▲ 두번째 줄 오른쪽에서 세번째가 필자. 안녕하세요.” “오~! 오랜만이에요. 잘 지냈어요?” “아! 반가워요~” 반가운 사람을 만나 즐겁게 인사하는 소리가 곳곳에서 들려왔다....",
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=43&menu_no=639&bno=991&page=1",
+      "category": "대학생코너"
+    },
+    {
+      "id": "w43-b992-m639",
+      "issueNo": 81,
+      "issueLabel": "81호",
+      "issueDateLabel": "대순138년(2008) 3월",
+      "webzineId": 43,
+      "order": 28,
+      "originalCategory": "대학생 코너",
+      "title": "입도에서 열정과 꿈을 그리고 수도에서 사회로…",
+      "author": "남부방면 선무 강수연(대진연합회 부회장)",
+      "summary": "입도에서 열정과 꿈을 그리고 수도에서 사회로… 남부방면 선무 강수연(대진연합회 부회장) 누구나 입도하기까지는 그만한 이유가 있어서 일 것이다. 만겁의 인연이 닿았을까? 2004년 선각을 우연하게 만나 입도치성을 하게 되었다. 고등학생 신분으로 학업보다...",
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=43&menu_no=639&bno=992&page=2",
+      "category": "대학생코너"
+    },
+    {
+      "id": "w43-b993-m639",
+      "issueNo": 81,
+      "issueLabel": "81호",
+      "issueDateLabel": "대순138년(2008) 3월",
+      "webzineId": 43,
+      "order": 29,
+      "originalCategory": "대학생 코너",
+      "title": "대진연합회",
+      "author": "글 대진연합회 1대 회장 이주원",
+      "summary": "대진연합회 글 대진연합회 1대 회장 이주원 1. 운영진 한마디 만물이 생동하는 봄이 시작되고 있습니다. 이 봄과 함께 움직인다는 것은 참 마음에 드는 일입니다. 지금 우리 대진연합회와 맞는 계절이라고 생각합니다. 발족한지 어느덧 3개월째 접어들고 있습...",
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=43&menu_no=639&bno=993&page=3",
+      "category": "대학생코너"
     },
     {
       "id": "w44-b1032-m664",
@@ -638,11 +742,12 @@
       "issueDateLabel": "대순138년(2008) 2월",
       "webzineId": 44,
       "order": 29,
-      "category": "대학생코너",
+      "originalCategory": "대학생코너",
       "title": "대진연합회 봉사활동을 추억하며",
       "author": "박병노(대구미래대학 경찰행정학과 2학년)",
       "summary": "대진연합회 봉사활동을 추억하며 박병노(대구미래대학 경찰행정학과 2학년) 대학생들이 만든 대진연합회가 2월 15일 첫 봉사활동을 하게 되었습니다. 장소는 여주도장에서 30~40분정도 떨어진 산북면에 위치한 노인주간보호시설이었습니다. 노인분들이 계신 복지...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=44&menu_no=664&bno=1032&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=44&menu_no=664&bno=1032&page=1",
+      "category": "대학생코너"
     },
     {
       "id": "w44-b1033-m664",
@@ -651,11 +756,68 @@
       "issueDateLabel": "대순138년(2008) 2월",
       "webzineId": 44,
       "order": 30,
-      "category": "대학생코너",
+      "originalCategory": "대학생코너",
       "title": "내가 체험한 신도(神道)",
       "author": "영월 4방면 평도인 지근호(군산대학교 화학공학과)",
       "summary": "내가 체험한 신도(神道) 영월 4방면 평도인 지근호(군산대학교 화학공학과) 저는 지금으로부터 17년 전 부모님의 손에 이끌려 대순진리회 영월방면 신림동 회관에 가게 되었습니다. 그 이후 어머님을 따라 자주 갔었지만 나이가 어려서 입도 치성을 모시지는 ...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=44&menu_no=664&bno=1033&page=2"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=44&menu_no=664&bno=1033&page=2",
+      "category": "대학생코너"
+    },
+    {
+      "id": "w45-b1072-m686",
+      "issueNo": 79,
+      "issueLabel": "79호",
+      "issueDateLabel": "대순138년(2008) 1월",
+      "webzineId": 45,
+      "order": 29,
+      "originalCategory": "대학생 코너",
+      "title": "화합, 열정, 그리고 무모한 도전",
+      "author": "대진연합회 회장 이주원(흥덕 3방면 평도인)",
+      "summary": "화합, 열정, 그리고 무모한 도전 대진연합회 회장 이주원(흥덕 3방면 평도인) 봄 날씨 같이 따뜻하고 화창한 날씨였다. 신축회관에 들어서자 학교 선ㆍ후배분들, 지난 하계 성지순례 참석자를 비롯해 친분있는 사람들이 눈에 띄었다. 서로 얼싸 안기도 하고,...",
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=45&menu_no=686&bno=1072&page=1",
+      "category": "대학생코너"
+    },
+    {
+      "id": "w45-b1073-m686",
+      "issueNo": 79,
+      "issueLabel": "79호",
+      "issueDateLabel": "대순138년(2008) 1월",
+      "webzineId": 45,
+      "order": 30,
+      "originalCategory": "대학생 코너",
+      "title": "2007 대학생 동계수련회를 다녀와서",
+      "author": "성산방면 평도인 김고은 (남가주주립대-Arc,lnstitute 건축공학과)",
+      "summary": "2007 대학생 동계수련회를 다녀와서 성산방면 평도인 김고은 (남가주주립대-Arc,lnstitute 건축공학과) 생각지도 못한 기회가 왔다. 대순진리회 수련회라는 행사에 어른이 되어서 처음 가게 되었다. 수련회는 어렸을 때는 종종 가곤 했었지만 점점 ...",
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=45&menu_no=686&bno=1073&page=2",
+      "category": "대학생코너"
+    },
+    {
+      "id": "w45-b1074-m686",
+      "issueNo": 79,
+      "issueLabel": "79호",
+      "issueDateLabel": "대순138년(2008) 1월",
+      "webzineId": 45,
+      "order": 31,
+      "originalCategory": "대학생 코너",
+      "title": "회보안에 나 있다",
+      "author": "",
+      "summary": "회보안에 나 있다 이문 18방면 유지영(대진대학교 조소학과) 어영부영 차타고 코스를 따라 빠듯하게 움직였던 하계 때보다 한 곳에서 자리 잡고 한복입기, 교화듣기, 기도 모시기가 더 유익한 것 같다. 하계 때는 일정이 끝나고 집에 오면서 다시는 오지 말...",
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=45&menu_no=686&bno=1074&page=3",
+      "category": "대학생코너"
+    },
+    {
+      "id": "w46-b1152-m704",
+      "issueNo": 78,
+      "issueLabel": "78호",
+      "issueDateLabel": "대순137년(2007) 12월",
+      "webzineId": 46,
+      "order": 31,
+      "originalCategory": "대학생 코너",
+      "title": "다 하지 못한 숙제",
+      "author": "흥덕 3방면 평도인 이주원(대진대학교 대순종학과)",
+      "summary": "다 하지 못한 숙제 흥덕 3방면 평도인 이주원(대진대학교 대순종학과) 어느덧 성인식을 치른지도 8년이 지나가고 있습니다. 학교에 입학한지도 8년이 지났다는 사실이 조금은 안타깝기도 하고, 참 오래 산 것 같은 느낌이 드는 것은 그다지 평탄한 인생을 살...",
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=46&menu_no=704&bno=1152&page=1",
+      "category": "대학생코너"
     },
     {
       "id": "w48-b1297-m744",
@@ -664,11 +826,12 @@
       "issueDateLabel": "대순137년(2007) 10월",
       "webzineId": 48,
       "order": 27,
-      "category": "대학생코너",
+      "originalCategory": "대학생코너",
       "title": "사람에게 있어 가장 큰 재산은 사람이다",
       "author": "원대 10방면 평도인 박연목(경일대 토목학과)",
       "summary": "사람에게 있어 가장 큰 재산은 사람이다 원대 10방면 평도인 박연목(경일대 토목학과) 대구의 여름은 이미 알려진 그대로 ‘덥다’라는 말로는 표현이 모자랄 정도로 뜨겁다. 높이 뜬 태양은 눈이 부실만큼 내리쬐고 폭염의 기세는 꺽일 줄 몰랐다. 아스팔트는...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=48&menu_no=744&bno=1297&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=48&menu_no=744&bno=1297&page=1",
+      "category": "대학생코너"
     },
     {
       "id": "w48-b1298-m744",
@@ -677,11 +840,306 @@
       "issueDateLabel": "대순137년(2007) 10월",
       "webzineId": 48,
       "order": 28,
-      "category": "대학생코너",
+      "originalCategory": "대학생코너",
       "title": "걸음마를 시작하면서",
       "author": "영월 6방면 평도인 장지혜(동서울대 공예디자인학과)",
       "summary": "걸음마를 시작하면서 영월 6방면 평도인 장지혜(동서울대 공예디자인학과) 세상의 빛을 처음 본 갓난아기는 먹는 것도, 입는 것도 모두 엄마의 다정하고 사랑스런 손길이 있어야만 가능합니다. 아무것도 모르는 아이는 그저 필요할 때면 울기만 합니다. 제가 그...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=48&menu_no=744&bno=1298&page=2"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=48&menu_no=744&bno=1298&page=2",
+      "category": "대학생코너"
+    },
+    {
+      "id": "w49-b1352-m764",
+      "issueNo": 75,
+      "issueLabel": "75호",
+      "issueDateLabel": "대순137년(2007) 9월",
+      "webzineId": 49,
+      "order": 20,
+      "originalCategory": "대학생 코너",
+      "title": "남을 잘 되게 하라",
+      "author": "영월 6방면 선무 김진주(서울보건대 유통과학과)",
+      "summary": "남을 잘 되게 하라 영월 6방면 선무 김진주(서울보건대 유통과학과) 어렸을 적부터 봐왔던 것이 『전경』이었고 들었던 것이 주문이었습니다. ‘도’라는 게 뭔지도 모르고 그저 어머니께서 하시는 걸 보고 들었을 뿐입니다. 시간이 지나 도에 대한 관심이 생기...",
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=49&menu_no=764&bno=1352&page=1",
+      "category": "대학생코너"
+    },
+    {
+      "id": "w49-b1353-m764",
+      "issueNo": 75,
+      "issueLabel": "75호",
+      "issueDateLabel": "대순137년(2007) 9월",
+      "webzineId": 49,
+      "order": 21,
+      "originalCategory": "대학생 코너",
+      "title": "3년간의 방황",
+      "author": "달성 4방면 선무 고순옥(한국방송통신대 환경보호학과)",
+      "summary": "3년간의 방황 달성 4방면 선무 고순옥(한국방송통신대 환경보호학과) 제가 대순진리회에 입도한지 12년이 다 되어갑니다. 졸업 후 9년 동안 변함없이 꾸준히 수도를 했더라면 고래 심줄같이 질긴 겁액을 조금이나마 소멸시키고 지금 내 모습이 많이 변해있지 ...",
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=49&menu_no=764&bno=1353&page=2",
+      "category": "대학생코너"
+    },
+    {
+      "id": "w50-b1420-m783",
+      "issueNo": 74,
+      "issueLabel": "74호",
+      "issueDateLabel": "대순137년(2007) 8월",
+      "webzineId": 50,
+      "order": 11,
+      "originalCategory": "대학생 코너",
+      "title": "내가 택한 길",
+      "author": "잠실 25방면 평도인 김의성(상명대학교 소비자주거학과)",
+      "summary": "내가 택한 길 잠실 25방면 평도인 김의성(상명대학교 소비자주거학과) 8월에 코스모스 졸업을 한다. 대학생활을 뒤돌아 보면 후회는 없었던 것 같다. 나는 2000년도에 입학하여 1학년 대학생활을 2개의 동아리 활동에 전부 할애했다. 내가 그렇게 동아리...",
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=50&menu_no=783&bno=1420&page=1",
+      "category": "대학생코너"
+    },
+    {
+      "id": "w50-b1421-m783",
+      "issueNo": 74,
+      "issueLabel": "74호",
+      "issueDateLabel": "대순137년(2007) 8월",
+      "webzineId": 50,
+      "order": 12,
+      "originalCategory": "대학생 코너",
+      "title": "마음으로부터 성찰",
+      "author": "부여방면 평도인 신혜정(대구한의대학교 한방 바이오식품과)",
+      "summary": "마음으로부터 성찰 부여방면 평도인 신혜정(대구한의대학교 한방 바이오식품과) 인간은 불완전한 존재다. ‘인생은 미완성~♪’이란 노래도 있듯이 우리는 미완성으로 태어나 미완성으로 한평생을 살아간다. 인간은 동물과 달리 명석한 두뇌와 따뜻한 마음을 가졌기 ...",
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=50&menu_no=783&bno=1421&page=2",
+      "category": "대학생코너"
+    },
+    {
+      "id": "w50-b1422-m783",
+      "issueNo": 74,
+      "issueLabel": "74호",
+      "issueDateLabel": "대순137년(2007) 8월",
+      "webzineId": 50,
+      "order": 13,
+      "originalCategory": "대학생 코너",
+      "title": "흔적 없는 곳에 남겨진 님의 뜻",
+      "author": "양산방면 교정 정나연(대진대학교 대순종학과 3학년)",
+      "summary": "흔적 없는 곳에 남겨진 님의 뜻 양산방면 교정 정나연(대진대학교 대순종학과 3학년) ▲ 앞에서 두 번째줄 왼쪽에서 일곱 번째가 필자 장마가 시작된다고 하는 더운 여름날. 200여 명이 넘는 사람들이 도주님의 발자취를 찾아 성지순례를 다녔다. 도주님의 ...",
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=50&menu_no=783&bno=1422&page=3",
+      "category": "대학생코너"
+    },
+    {
+      "id": "w51-b1537-m807",
+      "issueNo": 73,
+      "issueLabel": "73호",
+      "issueDateLabel": "대순137년(2007) 8월",
+      "webzineId": 51,
+      "order": 14,
+      "originalCategory": "대학생 코너",
+      "title": "2007 대학생 하계 성지순례",
+      "author": "",
+      "summary": "2007 대학생 하계 성지순례 6 월 25 일 우리는 다시 모였다 . 도주님의 발자취를 따라 한 마음이 되어 보낸 시간들 그 속에서 우리는 도주님의 말씀을 가슴으로 들을 수 있었다 . 정다운 도우들아 ! 우리들이 나눈 이야기들은 시간이 가면 잊혀지겠지...",
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=51&menu_no=807&bno=1537&page=1",
+      "category": "대학생코너"
+    },
+    {
+      "id": "w51-b1538-m807",
+      "issueNo": 73,
+      "issueLabel": "73호",
+      "issueDateLabel": "대순137년(2007) 8월",
+      "webzineId": 51,
+      "order": 15,
+      "originalCategory": "대학생 코너",
+      "title": "도(道)에 한 발자욱 더 다가간 시간",
+      "author": "포항 원대 7방면 5조 장애솔(대진대 중국학과 3학년)",
+      "summary": "도(道)에 한 발자욱 더 다가간 시간 포항 원대 7방면 5조 장애솔(대진대 중국학과 3학년) ▲ 앞에서 두 번째가 장애솔 학생 입도한지 10년째인데 제대로 무엇 하나 해본 적이 없다. 어머니를 따라 덩달아 입도하긴 했지만 그때나 지금이나 어느 것 하나...",
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=51&menu_no=807&bno=1538&page=2",
+      "category": "대학생코너"
+    },
+    {
+      "id": "w51-b1539-m807",
+      "issueNo": 73,
+      "issueLabel": "73호",
+      "issueDateLabel": "대순137년(2007) 8월",
+      "webzineId": 51,
+      "order": 16,
+      "originalCategory": "대학생 코너",
+      "title": "재충전의 기회가 된 성지순례",
+      "author": "군산방면 6조 이주원(대진대 대순종학과 3학년)",
+      "summary": "재충전의 기회가 된 성지순례 군산방면 6조 이주원(대진대 대순종학과 3학년) ▲ 앞줄 오른쪽에서 두 번째가 이주원 학생 이번 ‘하계 성지순례’는 학교에서 갔었던 것을 제외하면 정말 오랜만에 있는 일이다. 99년도까지는 동계수련회까지 포함하여 학과생들도...",
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=51&menu_no=807&bno=1539&page=3",
+      "category": "대학생코너"
+    },
+    {
+      "id": "w51-b1540-m807",
+      "issueNo": 73,
+      "issueLabel": "73호",
+      "issueDateLabel": "대순137년(2007) 8월",
+      "webzineId": 51,
+      "order": 17,
+      "originalCategory": "대학생 코너",
+      "title": "화합의 한 마당, 대학생 성지순례",
+      "author": "합천방면 6조 김현아(동의과학대 실내건축학과 1학년)",
+      "summary": "화합의 한 마당, 대학생 성지순례 합천방면 6조 김현아(동의과학대 실내건축학과 1학년) ▲ 앞 줄 왼쪽에서 네 번째가 김현아 학생 이번 대학생 성지순례는 입도하고 처음으로 가는 것이다. 각 방면의 도인 자녀들이나 직접 도 닦는 대학생 도인들이 모여서 ...",
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=51&menu_no=807&bno=1540&page=4",
+      "category": "대학생코너"
+    },
+    {
+      "id": "w52-b1595-m827",
+      "issueNo": 72,
+      "issueLabel": "72호",
+      "issueDateLabel": "대순137년(2007) 7월",
+      "webzineId": 52,
+      "order": 17,
+      "originalCategory": "대학생 코너",
+      "title": "체육대회와 모내기",
+      "author": "원평 40방면 평도인 전성관 (선문대학교 일어일본학과)",
+      "summary": "체육대회와 모내기 원평 40방면 평도인 전성관 (선문대학교 일어일본학과) 무엇보다도 이 시기에 수호를 들어와서 더 기억에 남는 것은 1년에 봄, 가을 2번 있는 체육대회와 드넓은 논과 밭에 일손이 필요해서 제가 그 일을 할 수 있다는 것입니다. 처음 ...",
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=52&menu_no=827&bno=1595&page=1",
+      "category": "대학생코너"
+    },
+    {
+      "id": "w53-b1633-m849",
+      "issueNo": 71,
+      "issueLabel": "71호",
+      "issueDateLabel": "대순137년(2007) 6월",
+      "webzineId": 53,
+      "order": 22,
+      "originalCategory": "대학생 코너",
+      "title": "동짓날과 공부",
+      "author": "원평 40방면 평도인 전성관(선문대학교 일어일본학과)",
+      "summary": "동짓날과 공부 원평 40방면 평도인 전성관(선문대학교 일어일본학과) 예전까지 공부에 대한 교화를 듣기는 했지만 막연하게 중요하게만 생각했습니다. 여러 번 선각께서 “공부 갈 수 있어요?” 하는 질문에도 “가고 싶습니다.” 라고만 대답했었습니다. 그러던...",
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=53&menu_no=849&bno=1633&page=1",
+      "category": "대학생코너"
+    },
+    {
+      "id": "w53-b1634-m849",
+      "issueNo": 71,
+      "issueLabel": "71호",
+      "issueDateLabel": "대순137년(2007) 6월",
+      "webzineId": 53,
+      "order": 23,
+      "originalCategory": "대학생 코너",
+      "title": "상한 우유 2병",
+      "author": "원대 10방면 평도인 이정선 (대구 한의대 한문학과)",
+      "summary": "상한 우유 2병 원대 10방면 평도인 이정선 (대구 한의대 한문학과) 일하다가 허기를 느끼게 되면 마시려고 사무실 책장에 쪼르륵 세워 둔, 사은행사 1+1 덤으로 딸려온 모 회사에서 제조된 노란 딱꿍의 200ml 우유 2개. 가난한 자취생이 그것을 아...",
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=53&menu_no=849&bno=1634&page=2",
+      "category": "대학생코너"
+    },
+    {
+      "id": "w54-b1672-m872",
+      "issueNo": 70,
+      "issueLabel": "70호",
+      "issueDateLabel": "대순137년(2007) 5월",
+      "webzineId": 54,
+      "order": 21,
+      "originalCategory": "대학생 코너",
+      "title": "도장파기",
+      "author": "",
+      "summary": "도장파기 글 고성 2방면 평도인 이지성(순천대학교 법학과) 이 땅에 ‘나’라는 녀석을 새긴 도장을 만들기 위해 길을 헤매다 적당한 곳에 이르렀다 그곳은 풀밭, 여린 풀들이 적당한 높이로 자란 싱싱한 풀밭이었다 도장을 파는 일은 그리 어렵지 않았다 나는...",
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=54&menu_no=872&bno=1672&page=1",
+      "category": "대학생코너"
+    },
+    {
+      "id": "w54-b1673-m872",
+      "issueNo": 70,
+      "issueLabel": "70호",
+      "issueDateLabel": "대순137년(2007) 5월",
+      "webzineId": 54,
+      "order": 22,
+      "originalCategory": "대학생 코너",
+      "title": "아침편지",
+      "author": "",
+      "summary": "아침편지 글 합천방면 평도인 지탁건(동서대학교 마케팅과) 첫 번째, 일뿐 아니라 쉬는 시간도 충실히 보내라. 졸음을 아껴가며 일에 전념한 뒤 쉬는 시간을 확보하자. 일할 때와 다른 충실감을 맛보는 능력도 실력 있는 비지니스맨이 갖춰야 할 자세다. 두 ...",
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=54&menu_no=872&bno=1673&page=2",
+      "category": "대학생코너"
+    },
+    {
+      "id": "w55-b1714-m896",
+      "issueNo": 69,
+      "issueLabel": "69호",
+      "issueDateLabel": "대순137년(2007) 4월",
+      "webzineId": 55,
+      "order": 21,
+      "originalCategory": "대학생 코너",
+      "title": "필리핀에서의 즐거웠던 추억",
+      "author": "글 고성 2방면 선무 이동화(부산외국어대학교 아랍어학과)",
+      "summary": "필리핀에서의 즐거웠던 추억 글 고성 2방면 선무 이동화(부산외국어대학교 아랍어학과) 안녕하세요. 저는 작년 12월 대학생 동계수련회에 참가했던 고성2방면에 속한 이동화 선무라고 합니다. 필리핀에서 너무도 소중하고 잊지 못할 추억들이 많아 제가 경험하고...",
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=55&menu_no=896&bno=1714&page=1",
+      "category": "대학생코너"
+    },
+    {
+      "id": "w55-b1715-m896",
+      "issueNo": 69,
+      "issueLabel": "69호",
+      "issueDateLabel": "대순137년(2007) 4월",
+      "webzineId": 55,
+      "order": 22,
+      "originalCategory": "대학생 코너",
+      "title": "사진으로 미리 본 2007 대학생 하계 성지순례지",
+      "author": "",
+      "summary": "사진으로 미리 본 2007 대학생 하계 성지순례지 이번 2007년 대학생 하계 성지순례는 도주님의 발자취를 따라 3박 4일의 일정으로 전개될 것입니다. 도주님께서 만주에서 고국으로 오실 때부터 무극도를 창도하신 후 종교해산령이 내릴 때까지의 업적을 답...",
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=55&menu_no=896&bno=1715&page=2",
+      "category": "대학생코너"
+    },
+    {
+      "id": "w56-b1961-m919",
+      "issueNo": 68,
+      "issueLabel": "68호",
+      "issueDateLabel": "대순137년(2007) 3월",
+      "webzineId": 56,
+      "order": 22,
+      "originalCategory": "대학생 코너",
+      "title": "시간의 향기속에 파묻히다",
+      "author": "글 원대 10방면 평도인 이정선(대구 한의대 한문학과)",
+      "summary": "시간의 향기속에 파묻히다 글 원대 10방면 평도인 이정선(대구 한의대 한문학과) 호랑이는 죽어서 가죽을 남기고 사람은 죽어서 이름을 남긴다고 하지만 꼭 사람이 이름만을 남기는 것은 아니다. 인간의 수명은 한 세기를 넘기는 경우가 흔하지 않지만 인간과 ...",
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=56&menu_no=919&bno=1961&page=1",
+      "category": "대학생코너"
+    },
+    {
+      "id": "w56-b1962-m919",
+      "issueNo": 68,
+      "issueLabel": "68호",
+      "issueDateLabel": "대순137년(2007) 3월",
+      "webzineId": 56,
+      "order": 23,
+      "originalCategory": "대학생 코너",
+      "title": "젊음..., 그리고 도전!",
+      "author": "글 자양 3방면 정리 안진웅(중앙대학교 법학과)",
+      "summary": "젊음..., 그리고 도전! 글 자양 3방면 정리 안진웅(중앙대학교 법학과) 요즘 ‘이태백’, ‘이구백’이라는 말을 많이 들어보게 된다. 이십대 태반이 백수고, 이십대 구십퍼센트가 백수라는 말처럼 청년 실업의 실태가 매우 심각한 사회 문제로 대두되고 있...",
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=56&menu_no=919&bno=1962&page=2",
+      "category": "대학생코너"
+    },
+    {
+      "id": "w57-b2034-m944",
+      "issueNo": 67,
+      "issueLabel": "67호",
+      "issueDateLabel": "대순137년(2007) 2월",
+      "webzineId": 57,
+      "order": 21,
+      "originalCategory": "대학생 코너",
+      "title": "대순진리회의 큰 진리와 올바른 모습",
+      "author": "글 남부방면 선무 김기영",
+      "summary": "대순진리회의 큰 진리와 올바른 모습 글 남부방면 선무 김기영 ▲ 왼쪽 끝에 서있는 김기영 학생 그동안 입도한 지 8년. 스무 살에 입도해서 어느새 스물여덟 살까지 수도 생활을 하면서 아직 대순진리회의 큰 진리를 이해하지 못하고, 그 큰 진리를 제대로 ...",
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=57&menu_no=944&bno=2034&page=1",
+      "category": "대학생코너"
+    },
+    {
+      "id": "w57-b2035-m944",
+      "issueNo": 67,
+      "issueLabel": "67호",
+      "issueDateLabel": "대순137년(2007) 2월",
+      "webzineId": 57,
+      "order": 22,
+      "originalCategory": "대학생 코너",
+      "title": "진리로 모인 순수한 만남과 시간들",
+      "author": "글 자양 27방면 평도인 안태원",
+      "summary": "진리로 모인 순수한 만남과 시간들 글 자양 27방면 평도인 안태원 ‘2006 대학생 동계수련회’를 마친 지금, 지난 3박 4일간의 수련회를 통해 보낸 시간들과 느낌을 정리하려 한다. 글을 쓰기에 앞서 동계수련회라는 뜻 깊은 자리에 저를 보내주신 선각분...",
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=57&menu_no=944&bno=2035&page=2",
+      "category": "대학생코너"
+    },
+    {
+      "id": "w57-b2036-m944",
+      "issueNo": 67,
+      "issueLabel": "67호",
+      "issueDateLabel": "대순137년(2007) 2월",
+      "webzineId": 57,
+      "order": 23,
+      "originalCategory": "대학생 코너",
+      "title": "心卽道 - 모든 길은 마음속에 있다",
+      "author": "글 원대 10방면 평도인 이정선",
+      "summary": "心卽道 - 모든 길은 마음속에 있다 글 원대 10방면 평도인 이정선 창밖으로 뼛속을 에이는 찬바람이 인다. 희뿌연 새벽안개 속에 얼어붙은 겨울의 알갱이들이 미흡했던 어제를 돌아보는 내 마음속에 후회로 남아 매일매일 생채기를 더해가던 나날이었다. 어머니...",
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=57&menu_no=944&bno=2036&page=3",
+      "category": "대학생코너"
     }
   ]
 }

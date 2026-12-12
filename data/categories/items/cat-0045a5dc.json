@@ -1,6 +1,6 @@
 {
   "version": "20261201.0052",
-  "generatedAt": "2026-12-01T00:52:53.091Z",
+  "generatedAt": "2026-12-12T08:02:31.703Z",
   "source": "https://webzine.daesoon.org/",
   "category": "꽁트",
   "categoryId": "cat-0045a5dc",
@@ -14,11 +14,12 @@
       "issueDateLabel": "대순120년(1990) 5월",
       "webzineId": 107,
       "order": 29,
-      "category": "꽁트",
+      "originalCategory": "꽁트",
       "title": "할머니의 기도",
       "author": "김 소 영<선사 영주3방면>",
       "summary": "할머니의 기도 김 소 영<선사 영주3방면> 라일락 향기가 짙어가고 있었다. 꽃바람을 타고 온 그 향기는 대순진리회의 P포덕소 창틈으로까지 스며들고 있었다. K선무는 창틈으로 스며드는 라일락 향기를 맡으며 창 너머로 시선을 던진다. 아무 생각없이 던지는...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=107&menu_no=1929&bno=2424&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=107&menu_no=1929&bno=2424&page=1",
+      "category": "꽁트"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "version": "20261201.0052",
-  "generatedAt": "2026-12-01T00:52:53.073Z",
+  "generatedAt": "2026-12-12T08:02:31.668Z",
   "source": "https://webzine.daesoon.org/",
   "category": "훈회",
   "categoryId": "cat-004e0781",
@@ -14,11 +14,12 @@
       "issueDateLabel": "대순138년(2008) 8월",
       "webzineId": 38,
       "order": 25,
-      "category": "훈회",
+      "originalCategory": "훈회",
       "title": "남을 잘 되게 하라",
       "author": "",
       "summary": "",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=38&menu_no=4162&bno=7582&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=38&menu_no=4162&bno=7582&page=1",
+      "category": "훈회"
     },
     {
       "id": "w39-b7583-m4163",
@@ -27,11 +28,12 @@
       "issueDateLabel": "대순138년(2008) 7월",
       "webzineId": 39,
       "order": 22,
-      "category": "훈회",
+      "originalCategory": "훈회",
       "title": "은혜를 저버리지 말라",
       "author": "",
       "summary": "",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=39&menu_no=4163&bno=7583&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=39&menu_no=4163&bno=7583&page=1",
+      "category": "훈회"
     }
   ]
 }

@@ -1,12 +1,110 @@
 {
   "version": "20261201.0052",
-  "generatedAt": "2026-12-01T00:52:53.015Z",
+  "generatedAt": "2026-12-12T08:02:31.605Z",
   "source": "https://webzine.daesoon.org/",
   "category": "기자수첩",
   "categoryId": "cat-26c68b54",
-  "articleCount": 29,
-  "latestIssueNo": 262,
+  "articleCount": 47,
+  "latestIssueNo": 303,
   "articles": [
+    {
+      "id": "w347-b10626-m5692",
+      "issueNo": 303,
+      "issueLabel": "303호",
+      "issueDateLabel": "대순156년(2026) 3월",
+      "webzineId": 347,
+      "order": 24,
+      "originalCategory": "기자 수첩",
+      "title": "대진대학교 대순종학과 김안주교수",
+      "author": "출판팀",
+      "summary": "대진대학교 대순종학과 김안주교수 출판팀 오늘날 컴퓨터 활용과 AI 문해력은 지식인의 기본 소양이다. 따라서 교리 전달을 문자에서 이미지와 동영상으로 전환할 필요가 있다. 이는 대순진리회 이념을 시각적 콘텐츠로 제작하여 대중과 유연하게 소통하려는 포덕 ...",
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=347&menu_no=5692&bno=10626&page=1",
+      "category": "기자수첩"
+    },
+    {
+      "id": "w345-b10562-m5664",
+      "issueNo": 301,
+      "issueLabel": "301호",
+      "issueDateLabel": "대순156년(2026) 1월",
+      "webzineId": 345,
+      "order": 19,
+      "originalCategory": "기자 수첩",
+      "title": "대진대 산업디자인학과 송규호 교수 세계적인 디자인 공모전 최고상 수상",
+      "author": "출판팀 김인수",
+      "summary": "대진대 산업디자인학과 송규호 교수 세계적인 디자인 공모전 최고상 수상 출판팀 김인수 대진대학교 산업디자인학과 송규호 교수(이하 송 교수)는 2025년 10월 싱가포르에서 개최된 세계 3대 디자인 공모전 중 하나인 ‘2025 레드닷 디자인 어워드(Red...",
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=345&menu_no=5664&bno=10562&page=1",
+      "category": "기자수첩"
+    },
+    {
+      "id": "w344-b10527-m5646",
+      "issueNo": 300,
+      "issueLabel": "300호",
+      "issueDateLabel": "대순155년(2025) 12월",
+      "webzineId": 344,
+      "order": 17,
+      "originalCategory": "기자 수첩",
+      "title": "2025년 제4회 세계상생포럼 국제학술대회",
+      "author": "출판팀",
+      "summary": "2025년 제4회 세계상생포럼 국제학술대회 출판팀 대순사상학술원이 주최ㆍ주관하고 대순진리회 여주본부도장, 세계신종교학회, 국제도교학회가 후원한 제4회 ‘세계상생포럼 국제학술대회’가 10월 24일부터 26일까지 대진대학교 대진교육관에서 개최됐다. 이번 ...",
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=344&menu_no=5646&bno=10527&page=1",
+      "category": "기자수첩"
+    },
+    {
+      "id": "w331-b10167-m5489",
+      "issueNo": 287,
+      "issueLabel": "287호",
+      "issueDateLabel": "대순154년(2024) 12월",
+      "webzineId": 331,
+      "order": 23,
+      "originalCategory": "기자 수첩",
+      "title": "대만 도교 대표단 여주본부도장 방문",
+      "author": "",
+      "summary": "대만 도교 대표단 여주본부도장 방문 출판팀 한상덕 지난 9월 27일, 대만 각 지역의 궁묘를 대표하는 65명의 도교 관련 인사들이 여주본부도장을 방문했다. 이번 방문에는 오일성모궁(烏日聖母宮)을 비롯한 송산자우궁(松山慈祐宮), 신항봉천궁(新港奉天宮),...",
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=331&menu_no=5489&bno=10167&page=1",
+      "category": "기자수첩"
+    },
+    {
+      "id": "w328-b10068-m5443",
+      "issueNo": 284,
+      "issueLabel": "284호",
+      "issueDateLabel": "대순154년(2024) 9월",
+      "webzineId": 328,
+      "order": 10,
+      "originalCategory": "기자 수첩",
+      "title": "대진국제자원봉사단, 베트남 정부와 협력 강화",
+      "author": "출판팀 한상덕",
+      "summary": "대진국제자원봉사단, 베트남 정부와 협력 강화 출판팀 한상덕 베트남 팜 민 찐(Pham Minh Chinh) 총리가 6월 30일부터 7월 3일까지 한덕수 국무총리의 초청으로 한국을 방문했다. 찐 총리는 공산당 서기장과 국가 주석에 이은 베트남 서열 3위...",
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=328&menu_no=5443&bno=10068&page=1",
+      "category": "기자수첩"
+    },
+    {
+      "id": "w325-b9984-m5398",
+      "issueNo": 281,
+      "issueLabel": "281호",
+      "issueDateLabel": "대순154년(2024) 6월",
+      "webzineId": 325,
+      "order": 16,
+      "originalCategory": "기자 수첩",
+      "title": "바자회에서 울려 퍼진 화합의 노래",
+      "author": "출판팀 임정화",
+      "summary": "바자회에서 울려 퍼진 화합의 노래 출판팀 임정화 영산홍이 흐드러지게 피던 봄을 보내고 어느덧 입하(立夏)를 맞았다. 여름의 시작과 함께 내린 비는 미세먼지를 씻어내며 잎사귀들을 더욱 푸릇하게 물들였다. 입하 다음 날, 대순진리회복지재단 내 대진청소년수...",
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=325&menu_no=5398&bno=9984&page=1",
+      "category": "기자수첩"
+    },
+    {
+      "id": "w314-b9695-m5243",
+      "issueNo": 270,
+      "issueLabel": "270호",
+      "issueDateLabel": "대순153년(2023) 7월",
+      "webzineId": 314,
+      "order": 16,
+      "originalCategory": "기자 수첩",
+      "title": "동학농민혁명기념제를 다녀와서",
+      "author": "출판팀 김대현",
+      "summary": "동학농민혁명기념제를 다녀와서 출판팀 김대현 ▲ 동학농민혁명기념공원 동상 (출처: 정읍시 공공저작물 개방) 동학과 관련하여 정읍에서는 매년 5월 행사 하나를 개최한다. 동학농민혁명기념제가 바로 그것이다. 올해 56회를 맞은 이 행사는 좀 더 특별했다. ...",
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=314&menu_no=5243&bno=9695&page=1",
+      "category": "기자수첩"
+    },
     {
       "id": "w306-b9516-m5146",
       "issueNo": 262,
@@ -14,11 +112,138 @@
       "issueDateLabel": "대순152년(2022) 11월",
       "webzineId": 306,
       "order": 13,
-      "category": "기자수첩",
+      "originalCategory": "기자수첩",
       "title": "대진대학교, 종단 임원 초청 설명회 개최",
       "author": "",
       "summary": "대진대학교, 종단 임원 초청 설명회 개최 10월 26일 대진대학교(총장 임영문) 교수회관 3층 세미나실에서 “종단 대순진리회 임원 초청 설명회”를 개최했다. 100여 명의 상급임원이 참여한 설명회에서 윤은도 이사장은 “짧은 시간에 눈부신 발전을 이룩한...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=306&menu_no=5146&bno=9516&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=306&menu_no=5146&bno=9516&page=1",
+      "category": "기자수첩"
+    },
+    {
+      "id": "w305-b9495-m5135",
+      "issueNo": 261,
+      "issueLabel": "261호",
+      "issueDateLabel": "대순152년(2022) 10월",
+      "webzineId": 305,
+      "order": 17,
+      "originalCategory": "기자 수첩",
+      "title": "제1회 대진서예 작품전 개최",
+      "author": "출판팀 이공균",
+      "summary": "제1회 대진서예 작품전 개최 출판팀 이공균 ▲ 대진서예작품전시장(강천보 한강문화관 한강갤러리) 9월 1일 여주시 강천보 한강문화관 한강갤러리에서 제1회 대진서예 작품전이 열렸다. 대진서예교실이 주최한 작품전에서는 이귀우 선생 외 17명의 회원이 70여...",
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=305&menu_no=5135&bno=9495&page=1",
+      "category": "기자수첩"
+    },
+    {
+      "id": "w303-b9447-m5105",
+      "issueNo": 259,
+      "issueLabel": "259호",
+      "issueDateLabel": "대순152년(2022) 9월",
+      "webzineId": 303,
+      "order": 9,
+      "originalCategory": "기자 수첩",
+      "title": "대진대학교 대순종학과, 변화를 선택하다",
+      "author": "출판팀",
+      "summary": "대진대학교 대순종학과, 변화를 선택하다 출판팀 세계 어느 대학에도 없는 유일무이한 학과인 대순종학과는 ‘대진대학에 대순 종학에 대한 과목을 두어야 한다’(1993.1.28)는 도전님 말씀에 따라 만들어졌다. ‘대순종학과’라는 명칭은 도전님께서 직접 정...",
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=303&menu_no=5105&bno=9447&page=1",
+      "category": "기자수첩"
+    },
+    {
+      "id": "w303-b9458-m5105",
+      "issueNo": 259,
+      "issueLabel": "259호",
+      "issueDateLabel": "대순152년(2022) 9월",
+      "webzineId": 303,
+      "order": 10,
+      "originalCategory": "기자 수첩",
+      "title": "2023학년도 대진대학교 대순종학과 신입생 수시모집",
+      "author": "",
+      "summary": "▶지원자격 국내 고등학교 졸업자 및 2023년 2월 국내 고등학교 졸업예정자, 국내 고등학교 졸업 학력 검정고시 합격자 및 법령에 의하여 동등 이상의 학력이 있다고 인정된 자로서 종단 대순진리회 각 방면 수임선감(책임자)의 추천을 받은 자 ▶장학제도 ...",
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=303&menu_no=5105&bno=9458&page=2",
+      "category": "기자수첩"
+    },
+    {
+      "id": "w297-b9321-m5029",
+      "issueNo": 253,
+      "issueLabel": "253호",
+      "issueDateLabel": "대순152년(2022) 3월",
+      "webzineId": 297,
+      "order": 17,
+      "originalCategory": "기자 수첩",
+      "title": "가야리 터줏대감 이창기, 도장 터와의 인연을 듣다",
+      "author": "출판팀",
+      "summary": "가야리 터줏대감 이창기, 도장 터와의 인연을 듣다 출판팀 경기도 여주시 강천면 가야리, 여주본부도장이 자리하고 있다. 도인 누구나 여주본부도장을 알지만, 도장 터를 매입하는 과정을 아는 이는 드물다. 도장건립 초기를 기억하는 지역주민 이창기 씨를 만나...",
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=297&menu_no=5029&bno=9321&page=1",
+      "category": "기자수첩"
+    },
+    {
+      "id": "w296-b9296-m5016",
+      "issueNo": 252,
+      "issueLabel": "252호",
+      "issueDateLabel": "대순152년(2022) 2월",
+      "webzineId": 296,
+      "order": 15,
+      "originalCategory": "기자 수첩",
+      "title": "대진대학교 교정원",
+      "author": "출판팀",
+      "summary": "대진대학교 교정원 출판팀 종단의 3대 중요사업 중 교육사업의 일환으로 지어진 대진대학교는 종립대학이라는 특성상 종교와 관련된 업무가 있다. 1993년, 중곡도장에 있던 교무부가 대진대로 이전해서 교직원 교화 및 대순사상 함양을 위한 학과 지원을 하다가...",
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=296&menu_no=5016&bno=9296&page=1",
+      "category": "기자수첩"
+    },
+    {
+      "id": "w295-b9273-m5003",
+      "issueNo": 251,
+      "issueLabel": "251호",
+      "issueDateLabel": "대순152년(2022) 1월",
+      "webzineId": 295,
+      "order": 16,
+      "originalCategory": "기자 수첩",
+      "title": "정예 장교 양성의 요람, 대진대학교 학군단",
+      "author": "출판팀",
+      "summary": "정예 장교 양성의 요람, 대진대학교 학군단 출판팀 대진대학교 208 학군단(이하 대진대 학군단)은 2021년 학군사관 여후보생 16명을 최종합격시켰다. 권역별 경쟁01을 하지 않는 여대를 제외한 107개 학군단 중에서 최다 합격생을 만들어 내는 쾌거를...",
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=295&menu_no=5003&bno=9273&page=1",
+      "category": "기자수첩"
+    },
+    {
+      "id": "w294-b9245-m4987",
+      "issueNo": 250,
+      "issueLabel": "250호",
+      "issueDateLabel": "대순151년(2021) 12월",
+      "webzineId": 294,
+      "order": 15,
+      "originalCategory": "기자 수첩",
+      "title": "대진대학교, 3주기 연속 교육부 재정지원대학 선정",
+      "author": "출판팀 이공균",
+      "summary": "대진대학교, 3주기 연속 교육부 재정지원대학 선정 출판팀 이공균 요즘 사회에서 대두되고 있는 가장 큰 문제가 바로 출산율이다. 오래전부터 꾸준히 낮아지던 출산율은 자연스럽게 학령인구 감소로 이어졌다. 대학교육연구소가 발표한 자료에 따르면 수도권 학령인...",
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=294&menu_no=4987&bno=9245&page=1",
+      "category": "기자수첩"
+    },
+    {
+      "id": "w290-b9160-m4936",
+      "issueNo": 246,
+      "issueLabel": "246호",
+      "issueDateLabel": "대순151년(2021) 8월",
+      "webzineId": 290,
+      "order": 13,
+      "originalCategory": "기자 수첩",
+      "title": "위기의 시대, 약진하는 대진대학교",
+      "author": "출판팀 이공균",
+      "summary": "위기의 시대, 약진하는 대진대학교 출판팀 이공균 2019년 말 발생한 코로나19는 팬데믹이라는 거대한 괴물이 되어 세계를 침묵시켰다. 2년째 지속된 코로나19 상황은 사람들의 생활뿐만 아니라 학교 수업에도 변화를 가져왔다. 학교 강의는 온라인 강의로 ...",
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=290&menu_no=4936&bno=9160&page=1",
+      "category": "기자수첩"
+    },
+    {
+      "id": "w286-b9072-m4887",
+      "issueNo": 242,
+      "issueLabel": "242호",
+      "issueDateLabel": "대순151년(2021) 4월",
+      "webzineId": 286,
+      "order": 11,
+      "originalCategory": "기자 수첩",
+      "title": "초로焦勞한 선생님의 바다",
+      "author": "출판팀 이공균",
+      "summary": "초로焦勞한 선생님의 바다 마음으로 가르치는 한 교육자의 이야기 출판팀 이공균 신유식 선생님 약력 - 1985 서야고등학교 국어교사 - 1987 한서고등학교 국어교사 - 1995 대진고등학교 국어교사 - 2000 문학박사 취득 - 2003 대진대학교 강...",
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=286&menu_no=4887&bno=9072&page=1",
+      "category": "기자수첩"
     },
     {
       "id": "w272-b8737-m4697",
@@ -27,11 +252,40 @@
       "issueDateLabel": "대순150년(2020) 3월",
       "webzineId": 272,
       "order": 23,
-      "category": "기자수첩",
+      "originalCategory": "기자수첩",
       "title": "학술교류로 세계에 다가서는 대순사상학술원",
       "author": "출판팀 이공균",
       "summary": "학술교류로 세계에 다가서는 대순사상학술원 출판팀 이공균 대순사상학술원(약칭 학술원)은 1992년 대진대학교 설립이념인 해원상생·보은상생 양대 진리를 학술적으로 연구하는 것을 목적으로 설립됐다. 학술원은 『대순사상논총』 편찬과 더불어 2016년 세계적인...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=272&menu_no=4697&bno=8737&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=272&menu_no=4697&bno=8737&page=1",
+      "category": "기자수첩"
+    },
+    {
+      "id": "w271-b8713-m4687",
+      "issueNo": 227,
+      "issueLabel": "227호",
+      "issueDateLabel": "대순150년(2020) 1월",
+      "webzineId": 271,
+      "order": 29,
+      "originalCategory": "기자 수첩",
+      "title": "대한민국 디자인을 빛내다, 김윤배 교수",
+      "author": "출판팀",
+      "summary": "대한민국 디자인을 빛내다, 김윤배 교수 출판팀 어느 분야든 10년 넘게 일하면 전문가라 부를 수 있다. 30년 넘게 일했다고 한다면 전문가 중에서도 전문가일 것이다. 대한민국 디자인 분야에서 34년간 일한 공로로 대한민국디자인대상 대통령 표창을 받은 ...",
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=271&menu_no=4687&bno=8713&page=1",
+      "category": "기자수첩"
+    },
+    {
+      "id": "w262-b8462-m4562",
+      "issueNo": 220,
+      "issueLabel": "220호",
+      "issueDateLabel": "대순149년(2019) 7월",
+      "webzineId": 262,
+      "order": 25,
+      "originalCategory": "기자 수첩",
+      "title": "‘옷장 공기 청정 시스템’으로 경기도 기술개발사업에 선정된 김미숙 교수",
+      "author": "출판팀",
+      "summary": "‘옷장 공기 청정 시스템’으로 경기도 기술개발사업에 선정된 김미숙 교수 출판팀 대진대학교 정문을 지나 중문을 향해 곧게 뻗은 도로를 지나다 보면 각종 현수막이 걸려있다. 그 중 ‘디자인학부 김미숙 교수 경기도 기술개발사업 선정’이라는 내용의 현수막이 ...",
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=262&menu_no=4562&bno=8462&page=1",
+      "category": "기자수첩"
     },
     {
       "id": "w260-b8408-m4538",
@@ -40,11 +294,12 @@
       "issueDateLabel": "대순149년(2019) 6월",
       "webzineId": 260,
       "order": 27,
-      "category": "기자수첩",
+      "originalCategory": "기자수첩",
       "title": "환경과의 상생, ‘세계 물의 날’기념 대통령 표창을 받은 이창해 교수",
       "author": "",
       "summary": "환경과의 상생, ‘세계 물의 날’기념 대통령 표창을 받은 이창해 교수 출판팀 ▲ 대진대학교 에너지환경공학부 이창해 교수 지구 온난화로 극지방의 얼음이 녹아 해수면이 상승한다는 뉴스는 환경에 대한 경각심을 일으킨다. 바다 한가운데 남한 면적 몇 배 크기...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=260&menu_no=4538&bno=8408&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=260&menu_no=4538&bno=8408&page=1",
+      "category": "기자수첩"
     },
     {
       "id": "w256-b8262-m4466",
@@ -53,11 +308,12 @@
       "issueDateLabel": "대순149년(2019) 3월",
       "webzineId": 256,
       "order": 25,
-      "category": "기자수첩",
+      "originalCategory": "기자수첩",
       "title": "우리는 모두 연결되어 있습니다",
       "author": "",
       "summary": "우리는 모두 연결되어 있습니다 We are all Connected. DKB 출판팀 이공균 짜장면 시키신 분! 우린 본능세대! 한국 맛 좋다! TV 광고에서 누구나 한 번쯤은 들어본 광고문구다. 광고 제작을 업으로 삼은 30여 년 동안 걸어온 그들의 ...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=256&menu_no=4466&bno=8262&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=256&menu_no=4466&bno=8262&page=1",
+      "category": "기자수첩"
     },
     {
       "id": "w254-b8148-m4405",
@@ -66,11 +322,12 @@
       "issueDateLabel": "대순149년(2019) 1월",
       "webzineId": 254,
       "order": 24,
-      "category": "기자수첩",
+      "originalCategory": "기자수첩",
       "title": "대진여자고등학교 연극부 ‘일막일장첫구절’",
       "author": "",
       "summary": "대진여자고등학교 연극부 ‘일막일장첫구절’ 연구원 이공균 대진여자고등학교(교장 임관철)에는 1년 내내 희망의 원동력을 품고 있는 이들이 있다. 대진여고 연극부 ‘일막일장첫구절’. PLAY라는 말처럼 항상 즐기는 마음으로 임하는 것이 대진여고 연극부의 신...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=254&menu_no=4405&bno=8148&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=254&menu_no=4405&bno=8148&page=1",
+      "category": "기자수첩"
     },
     {
       "id": "w252-b8014-m4353",
@@ -79,11 +336,12 @@
       "issueDateLabel": "대순148년(2018) 11월",
       "webzineId": 252,
       "order": 24,
-      "category": "기자수첩",
+      "originalCategory": "기자수첩",
       "title": "여성 학군장교 전국 최다합격 대진대학교 학군단",
       "author": "",
       "summary": "여성 학군장교 전국 최다합격 대진대학교 학군단 연구원 이공균 ▲ 임관 축하 행사 2018년 학군사관 59기 선발에서 대진대학교 2학년 여학생 17명이 최종합격하는 쾌거를 이뤘다. 전국 113개의 학생군사교육단(이하 학군단, ROTC: Reserve O...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=252&menu_no=4353&bno=8014&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=252&menu_no=4353&bno=8014&page=1",
+      "category": "기자수첩"
     },
     {
       "id": "w250-b7942-m4324",
@@ -92,11 +350,12 @@
       "issueDateLabel": "대순148년(2018) 10월",
       "webzineId": 250,
       "order": 20,
-      "category": "기자수첩",
+      "originalCategory": "기자수첩",
       "title": "2018년 대학 기본역량 진단 평가 대진대학교 ‘자율개선대학’ 선정",
       "author": "",
       "summary": "2018년 대학 기본역량 진단 평가 대진대학교 ‘자율개선대학’ 선정 연구원 이공균 2018년 대학 기본역량 진단으로 대학가에 비상이 걸렸다. 교육부와 한국교육개발원이 8월 23일 발표한 결과에 따르면 전체 대학(323개 교) 중 64%인 207개 대학...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=250&menu_no=4324&bno=7942&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=250&menu_no=4324&bno=7942&page=1",
+      "category": "기자수첩"
     },
     {
       "id": "w242-b7621-m4170",
@@ -105,11 +364,12 @@
       "issueDateLabel": "대순148년(2018) 2월",
       "webzineId": 242,
       "order": 24,
-      "category": "기자수첩",
+      "originalCategory": "기자수첩",
       "title": "지역성장동력 창출의 거점 경기대진테크노파크",
       "author": "",
       "summary": "지역성장동력 창출의 거점 경기대진테크노파크 연구원 조광희 (재)경기대진테크노파크(이하 대진테크노파크)는 경기 북부지역의 중소기업육성에 필요한 기술지원 및 인프라 구축과 지역 성장동력 창출의 거점이라는 비전 아래 경기도청, 포천시, 대진대학교 출연과 종...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=242&menu_no=4170&bno=7621&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=242&menu_no=4170&bno=7621&page=1",
+      "category": "기자수첩"
     },
     {
       "id": "w240-b7513-m4132",
@@ -118,11 +378,12 @@
       "issueDateLabel": "대순147년(2017) 12월",
       "webzineId": 240,
       "order": 27,
-      "category": "기자수첩",
+      "originalCategory": "기자수첩",
       "title": "대진대학교 대순사상학술원, 2017년 제1회 세계상생포럼 성황리에 개최",
       "author": "",
       "summary": "대진대학교 대순사상학술원, 2017년 제1회 세계상생포럼 성황리에 개최 연구원 조광희 국내외 10여 개국의 종교학자들은 10월 14일부터 15일 오전까지 1박 2일간 기조 강연과 5세션에 걸쳐 ‘해원상생의 종교 사회적 의의와 인류의 미래’ 등 16편의...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=240&menu_no=4132&bno=7513&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=240&menu_no=4132&bno=7513&page=1",
+      "category": "기자수첩"
     },
     {
       "id": "w240-b7514-m4132",
@@ -131,11 +392,12 @@
       "issueDateLabel": "대순147년(2017) 12월",
       "webzineId": 240,
       "order": 28,
-      "category": "기자수첩",
+      "originalCategory": "기자수첩",
       "title": "4차 산업혁명, 그리고 인간의 성숙",
       "author": "",
       "summary": "4차 산업혁명, 그리고 인간의 성숙 출판팀 세계경제포럼 01 의 창립자인 클라우스 슈밥(Klaus Schwab) 회장이 지난 2016년 ‘다보스 세계경제포럼’에서 4차 산업혁명을 언급한 이래 이에 대한 각계각층의 논의와 관심이 국내외적으로 뜨겁다. 4...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=240&menu_no=4132&bno=7514&page=2"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=240&menu_no=4132&bno=7514&page=2",
+      "category": "기자수첩"
     },
     {
       "id": "w235-b7319-m4027",
@@ -144,11 +406,12 @@
       "issueDateLabel": "대순147년(2017) 8월",
       "webzineId": 235,
       "order": 15,
-      "category": "기자수첩",
+      "originalCategory": "기자수첩",
       "title": "대진국제자원봉사단 베트남 봉사",
       "author": "",
       "summary": "대진국제자원봉사단과 분당제생병원 베트남 문화·의료 봉사활동 펼쳐 연구원 조광희 ▲ 타이응우옌 의료봉사 현장 / 푸르엉군 특장면 보건소 \" 우리는 베트남에 특별히 바라는 것이 없으며, 종단의 양대 진리인 해원상생·보은상생의 이념에 따라 자원봉사활동 본연...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=235&menu_no=4027&bno=7319&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=235&menu_no=4027&bno=7319&page=1",
+      "category": "기자수첩"
     },
     {
       "id": "w233-b7237-m3984",
@@ -157,11 +420,12 @@
       "issueDateLabel": "대순147년(2017) 6월",
       "webzineId": 233,
       "order": 15,
-      "category": "기자수첩",
+      "originalCategory": "기자수첩",
       "title": "함께할수록 커지는 행복 2017 대순화합한마당",
       "author": "",
       "summary": "함께할수록 커지는 행복 2017 대순화합한마당 연구원 이공균 입하(立夏)가 하루 지난 5월 6일, 봄이 여름을 맞이하는 화창한 날에 ‘2017 대순화합한마당’이 열렸다. 시작부터 성대했던 행사에 만여 명의 도인이 참여해 즐거움을 만끽했다. 일 년에 한...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=233&menu_no=3984&bno=7237&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=233&menu_no=3984&bno=7237&page=1",
+      "category": "기자수첩"
     },
     {
       "id": "w227-b7002-m3872",
@@ -170,11 +434,12 @@
       "issueDateLabel": "대순146년(2016) 12월",
       "webzineId": 227,
       "order": 30,
-      "category": "기자수첩",
+      "originalCategory": "기자수첩",
       "title": "2016 대순문예 공모전 시상식을 가다",
       "author": "",
       "summary": "2016 대순문예 공모전 시상식을 가다 연구원 이공균 여름은 뭐가 그리 아쉬워서 가을 자락을 잡고 이날까지 놔주지 않았을까. 여느 때와 다르게 유난히 따뜻했던 10월 18일, 본부도장 신축회관 1층 국제회의실에서는 아쉬워하는 여름과는 다른 이유로 많은...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=227&menu_no=3872&bno=7002&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=227&menu_no=3872&bno=7002&page=1",
+      "category": "기자수첩"
     },
     {
       "id": "w225-b6916-m3826",
@@ -183,11 +448,12 @@
       "issueDateLabel": "대순146년(2016) 10월",
       "webzineId": 225,
       "order": 19,
-      "category": "기자수첩",
+      "originalCategory": "기자수첩",
       "title": "대순청소년캠프를 알아보자",
       "author": "",
       "summary": "대순청소년캠프를 알아보자 연구원 이공균 “도장에서 하는 캠프는 재미있고 아이들에게도 좋으니 이번에 꼭 참석시켜 보거라.” 나이 지긋하신 방면 교감께서 자식이 있는 후각들에게 하신 말씀이다. 주변 수도인들의 캠프에 대한 보편적인 생각도 방면 교감과 크게...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=225&menu_no=3826&bno=6916&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=225&menu_no=3826&bno=6916&page=1",
+      "category": "기자수첩"
     },
     {
       "id": "w224-b6879-m3806",
@@ -196,11 +462,12 @@
       "issueDateLabel": "대순146년(2016) 9월",
       "webzineId": 224,
       "order": 21,
-      "category": "기자수첩",
+      "originalCategory": "기자수첩",
       "title": "글로벌 리더 육성의 요람 대진대학교 DUCC",
       "author": "",
       "summary": "글로벌 리더 육성의 요람 대진대학교 DUCC 연구원 이공균 ▲ 대진대학교 쑤저우 캠퍼스 22기 졸업사진(2016. 5. 25) 대진대학교가 교육부와 한국대학교육협의회가 주관하는 ‘2016년 고교교육 정상화 기여대학 지원사업’에 선정됐다. 2013년 ‘...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=224&menu_no=3806&bno=6879&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=224&menu_no=3806&bno=6879&page=1",
+      "category": "기자수첩"
     },
     {
       "id": "w222-b6803-m3765",
@@ -209,11 +476,12 @@
       "issueDateLabel": "대순146년(2016) 7월",
       "webzineId": 222,
       "order": 27,
-      "category": "기자수첩",
+      "originalCategory": "기자수첩",
       "title": "내일의 희망을 준비하는 대진전자통신고등학교",
       "author": "",
       "summary": "내일의 희망을 준비하는 대진전자통신고등학교 연구원 조광희 장기간 지속된 경기불황의 여파로 청년 취업난이 나날이 심각해지는 요즘, 현장 맞춤형 교육을 진행해 졸업생들에게 취업의 길을 열어주는 학교가 있다. 바로 부산의 대진전자통신고등학교이다. 최근 몇 ...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=222&menu_no=3765&bno=6803&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=222&menu_no=3765&bno=6803&page=1",
+      "category": "기자수첩"
     },
     {
       "id": "w221-b6764-m3744",
@@ -222,11 +490,12 @@
       "issueDateLabel": "대순146년(2016) 6월",
       "webzineId": 221,
       "order": 25,
-      "category": "기자수첩",
+      "originalCategory": "기자수첩",
       "title": "2016 종교문화답사 ‘상제님의 발자취를 찾아서’",
       "author": "",
       "summary": "2016 종교문화답사 ‘상제님의 발자취를 찾아서’ 연구원 조광희 따뜻한 봄 햇살 아래 벚꽃이 만개한 2016년 4월. 대진청소년수련원 지하 대강당에서 봄의 생기를 듬뿍 담은 대진국제봉사단 문화봉사 “한마당” 풍물단의 힘찬 북소리가 들렸다. “두둥 두둥...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=221&menu_no=3744&bno=6764&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=221&menu_no=3744&bno=6764&page=1",
+      "category": "기자수첩"
     },
     {
       "id": "w219-b6682-m3700",
@@ -235,11 +504,12 @@
       "issueDateLabel": "대순146년(2016) 4월",
       "webzineId": 219,
       "order": 24,
-      "category": "기자수첩",
+      "originalCategory": "기자수첩",
       "title": "행복한 노후를 위한 선택 대진요양병원",
       "author": "",
       "summary": "행복한 노후를 위한 선택 대진요양병원 연구원 조광희 최근 보건복지부에서 대진요양병원의 의료서비스 수준과 의료기관 운영실태를 평가한 결과, 인증기준을 모두 충족시키며 높은 의료서비스의 질과 환자의 안전 추구 등으로 신뢰할 수 있는 ‘인증의료기관’으로 선...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=219&menu_no=3700&bno=6682&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=219&menu_no=3700&bno=6682&page=1",
+      "category": "기자수첩"
     },
     {
       "id": "w215-b6476-m3620",
@@ -248,11 +518,12 @@
       "issueDateLabel": "대순145년(2015) 12월",
       "webzineId": 215,
       "order": 33,
-      "category": "기자수첩",
+      "originalCategory": "기자수첩",
       "title": "공감 AND 나눔",
       "author": "",
       "summary": "공감 AND 나눔 연구원 조광희 올해 3월 종단의 복지재단 대진청소년수련원에서 ‘공감 AND 나눔’이라는 새로운 청소년 봉사활동 프로그램을 선보였다. 11월까지 대진남고와 여고에서 총 15차례 참가한 학생 수만 1,200여 명에 이른다. 자체설문조사 ...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=215&menu_no=3620&bno=6476&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=215&menu_no=3620&bno=6476&page=1",
+      "category": "기자수첩"
     },
     {
       "id": "w213-b6382-m3581",
@@ -261,11 +532,12 @@
       "issueDateLabel": "대순145년(2015) 10월",
       "webzineId": 213,
       "order": 34,
-      "category": "기자수첩",
+      "originalCategory": "기자수첩",
       "title": "최고의 보약 웃음",
       "author": "",
       "summary": "최고의 보약 웃음 연구원 조광희 ‘야 야 야 내 나이가 어때서~, 사랑하기 딱 좋은 나인데 ~.’ 흥겨운 전주와 함께 ‘내 나이가 어때서’ 노래가 시작되자 누구 할 것 없이 어깨를 들썩거린다. 만면엔 절로 웃음꽃이 핀다. 어르신들을 웃게 한 이는 바로...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=213&menu_no=3581&bno=6382&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=213&menu_no=3581&bno=6382&page=1",
+      "category": "기자수첩"
     },
     {
       "id": "w211-b6295-m3533",
@@ -274,11 +546,12 @@
       "issueDateLabel": "대순145년(2015) 8월",
       "webzineId": 211,
       "order": 27,
-      "category": "기자수첩",
+      "originalCategory": "기자수첩",
       "title": "상생을 위한 소통의 자리",
       "author": "",
       "summary": "상생을 위한 소통의 자리 연구원 조광희 “오늘만큼은 제가 20년간 수도하면서 그동안 하지 못했던 가슴 속 깊은 이야기를 해야 할 것 같습니다.” 긴장한 탓인지 음성이 심하게 떨렸다. 하지만 마이크를 힘껏 움켜잡은 손에서 남다른 각오가 느껴졌다. 이날 ...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=211&menu_no=3533&bno=6295&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=211&menu_no=3533&bno=6295&page=1",
+      "category": "기자수첩"
     },
     {
       "id": "w210-b6259-m3512",
@@ -287,11 +560,12 @@
       "issueDateLabel": "대순145년(2015) 7월",
       "webzineId": 210,
       "order": 24,
-      "category": "기자수첩",
+      "originalCategory": "기자수첩",
       "title": "‘행복한 노후 아름다운 동행’ 대진요양시설",
       "author": "",
       "summary": "‘행복한 노후 아름다운 동행’ 대진요양시설 연구원 조광희 인간의 삶은 거부할 수 없는 시간의 흐름에 지배 받는다. 하루 하루 인생의 끝을 향해 달려가는 시간의 굴레를 벗어나기 힘든 것이 보통 사람의 운명인 것이다. 이 여정의 끝에 놓인 10년에서 20...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=210&menu_no=3512&bno=6259&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=210&menu_no=3512&bno=6259&page=1",
+      "category": "기자수첩"
     },
     {
       "id": "w208-b6181-m3470",
@@ -300,11 +574,12 @@
       "issueDateLabel": "대순145년(2015) 5월",
       "webzineId": 208,
       "order": 25,
-      "category": "기자수첩",
+      "originalCategory": "기자수첩",
       "title": "두 번째 가족 대진노인복지센터",
       "author": "",
       "summary": "두 번째 가족 대진노인복지센터 연구원 조광희 “2010년도 처음 평가를 받을 당시 무엇을 준비해야 할지 몰라 허둥지둥 갈피를 잡지 못할 때가 엊그제 같은데 2012년도에 이어 2014년 평가에도 최우수 A등급을 받게 될 줄은 몰랐습니다.”(웃음) 4월...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=208&menu_no=3470&bno=6181&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=208&menu_no=3470&bno=6181&page=1",
+      "category": "기자수첩"
     },
     {
       "id": "w207-b6132-m3444",
@@ -313,11 +588,12 @@
       "issueDateLabel": "대순145년(2015) 4월",
       "webzineId": 207,
       "order": 28,
-      "category": "기자수첩",
+      "originalCategory": "기자수첩",
       "title": "대순진리회의 세계화에 기여할 인재를 양성하는 대진대학교 대순종학과",
       "author": "",
       "summary": "대순진리회의 세계화에 기여할 인재를 양성하는 대진대학교 대순종학과 연구원 이공균 우당 박한경 도전(牛堂 朴漢慶 都典)님께서는 일찍이 인간교육과 인재교육을 통한 대순진리의 실현과 국가와 인류의 발전에 기여할 동량을 육성하시고자 1984년 2월 학교법인 ...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=207&menu_no=3444&bno=6132&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=207&menu_no=3444&bno=6132&page=1",
+      "category": "기자수첩"
     },
     {
       "id": "w206-b6089-m3425",
@@ -326,11 +602,12 @@
       "issueDateLabel": "대순145년(2015) 3월",
       "webzineId": 206,
       "order": 30,
-      "category": "기자수첩",
+      "originalCategory": "기자수첩",
       "title": "DIVA 대진국제자원봉사단의 소외계층 봉사활동",
       "author": "",
       "summary": "DIVA 대진국제자원봉사단의 소외계층 봉사활동 연구원 조광희 언제부터인가 우리 사회는 복지 사각지대에 놓인 소외계층의 생활고가 큰 이슈가 되고 있다. 작년 밀린 집세와 공과금을 남기고 동반 자살한 ‘송파 세 모녀 사건’ 그리고 자신의 장례비와 함께 ‘...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=206&menu_no=3425&bno=6089&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=206&menu_no=3425&bno=6089&page=1",
+      "category": "기자수첩"
     },
     {
       "id": "w205-b6054-m3408",
@@ -339,11 +616,12 @@
       "issueDateLabel": "대순145년(2015) 2월",
       "webzineId": 205,
       "order": 33,
-      "category": "기자수첩",
+      "originalCategory": "기자수첩",
       "title": "대순의 꿈나무를 양성하는 청소년문화교류팀을 만나다",
       "author": "",
       "summary": "대순의 꿈나무를 양성하는 청소년문화교류팀을 만나다 연구원 이공균 청소년은 미래를 이끌어갈 인재로서 지역사회뿐만 아니라 많은 종교단체에서도 큰 관심을 보이고 있다. 지역사회에서는 도시마다 청소년수련관, 청소년문화의집 등을 설립하고, 도서관에서도 아동과 ...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=205&menu_no=3408&bno=6054&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=205&menu_no=3408&bno=6054&page=1",
+      "category": "기자수첩"
     },
     {
       "id": "w204-b6015-m3387",
@@ -352,11 +630,12 @@
       "issueDateLabel": "대순145년(2015) 1월",
       "webzineId": 204,
       "order": 22,
-      "category": "기자수첩",
+      "originalCategory": "기자수첩",
       "title": "도장의 숨은 일꾼 대순부녀회를 만나다",
       "author": "",
       "summary": "도장의 숨은 일꾼 대순부녀회를 만나다 연구원 이공균 도전님께서 창설하신 대순진리회는 짧지만 큰 역사를 이어오고 있다. 도전님의 뜻에 따라 구호자선사업·사회복지사업·제반 교육사업을 종단의 3대 중요사업으로 하고 연차적인 계획을 수립하여 사업을 진행한다....",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=204&menu_no=3387&bno=6015&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=204&menu_no=3387&bno=6015&page=1",
+      "category": "기자수첩"
     },
     {
       "id": "w202-b5948-m3352",
@@ -365,11 +644,12 @@
       "issueDateLabel": "대순144년(2014) 11월",
       "webzineId": 202,
       "order": 23,
-      "category": "기자수첩",
+      "originalCategory": "기자수첩",
       "title": "대순한마당의 ‘비상’이 있기까지",
       "author": "",
       "summary": "대순한마당의 ‘비상’이 있기까지 연구원 조광희 9월 28일 오후 8시경. 날은 어두워지고 날씨는 어느새 가을을 느낄 만큼 제법 쌀쌀했다. 걷어붙인 소매를 내리고 옷깃을 세우려는 순간 “제4회 충주시 전국 모둠북 난타 경연대회 일반부 대상….”이라는 사...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=202&menu_no=3352&bno=5948&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=202&menu_no=3352&bno=5948&page=1",
+      "category": "기자수첩"
     },
     {
       "id": "w196-b5717-m3228",
@@ -378,11 +658,12 @@
       "issueDateLabel": "대순144년(2014) 6월",
       "webzineId": 196,
       "order": 17,
-      "category": "기자수첩",
+      "originalCategory": "기자수첩",
       "title": "부평방면 봉사활동 인터뷰",
       "author": "",
       "summary": "부평방면 봉사활동 인터뷰 연구원 김현진 보이지 않는 곳에서 묵묵히 종단의 3대 중요사업을 실천하고 있는 방면들이 있다. 그 중 부평방면에 인터뷰를 요청하였다. 처음에는 당연한 일을 하였을 뿐이라며 극구 사양을 하였으나, 여러 번의 요청 끝에 부평1 방...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=196&menu_no=3228&bno=5717&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=196&menu_no=3228&bno=5717&page=1",
+      "category": "기자수첩"
     }
   ]
 }

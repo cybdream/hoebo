@@ -1,6 +1,6 @@
 {
   "version": "20261201.0052",
-  "generatedAt": "2026-12-01T00:52:53.049Z",
+  "generatedAt": "2026-12-12T08:02:31.642Z",
   "source": "https://webzine.daesoon.org/",
   "category": "부녀회 홍보",
   "categoryId": "cat-f818b930",
@@ -14,11 +14,12 @@
       "issueDateLabel": "대순146년(2016) 2월",
       "webzineId": 217,
       "order": 23,
-      "category": "부녀회 홍보",
+      "originalCategory": "부녀회 홍보",
       "title": "대순부녀회원 도우(道友)를 초대합니다~",
       "author": "",
       "summary": "대순부녀회원 도우(道友)를 초대합니다~",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=217&menu_no=3653&bno=6601&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=217&menu_no=3653&bno=6601&page=1",
+      "category": "부녀회 홍보"
     }
   ]
 }

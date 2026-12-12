@@ -1,6 +1,6 @@
 {
   "version": "20261201.0052",
-  "generatedAt": "2026-12-01T00:52:53.103Z",
+  "generatedAt": "2026-12-12T08:02:31.712Z",
   "source": "https://webzine.daesoon.org/",
   "category": "대진고등학교",
   "categoryId": "cat-d93677b9",
@@ -14,11 +14,12 @@
       "issueDateLabel": "대순115년(1985) 7월",
       "webzineId": 121,
       "order": 28,
-      "category": "대진고등학교",
+      "originalCategory": "대진고등학교",
       "title": "學校法人 大眞高等學校",
       "author": "",
       "summary": "學校法人 大眞高等學校 誠實·敬虔·信念을 校訓으로 알찬 전인교육 도인들의 성심으로 설립된 배움의 전당 ▲ 도봉구 불암산기슭의 대진고등학교 1. 學校現況 大眞高等學校는 1984년 2월 6일 문교부장관으로부터 학교법인 大眞學院 설립허가를 받고 1984년 1...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=121&menu_no=1860&bno=6547&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=121&menu_no=1860&bno=6547&page=1",
+      "category": "대진고등학교"
     }
   ]
 }

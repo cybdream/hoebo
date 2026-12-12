@@ -1,6 +1,6 @@
 {
   "version": "20261201.0052",
-  "generatedAt": "2026-12-01T00:52:53.060Z",
+  "generatedAt": "2026-12-12T08:02:31.655Z",
   "source": "https://webzine.daesoon.org/",
   "category": "영상화보",
   "categoryId": "cat-5508b105",
@@ -14,11 +14,12 @@
       "issueDateLabel": "대순142년(2012) 6월",
       "webzineId": 170,
       "order": 29,
-      "category": "영상화보",
+      "originalCategory": "영상화보",
       "title": "영상화보",
       "author": "",
       "summary": "",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=170&menu_no=2756&bno=4932&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=170&menu_no=2756&bno=4932&page=1",
+      "category": "영상화보"
     },
     {
       "id": "w126-b3443-m1980",
@@ -27,11 +28,12 @@
       "issueDateLabel": "대순139년(2009) 5월",
       "webzineId": 126,
       "order": 27,
-      "category": "영상화보",
+      "originalCategory": "영상화보",
       "title": "도장의 봄",
       "author": "",
       "summary": "",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=126&menu_no=1980&bno=3443&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=126&menu_no=1980&bno=3443&page=1",
+      "category": "영상화보"
     },
     {
       "id": "w54-b1665-m869",
@@ -40,11 +42,12 @@
       "issueDateLabel": "대순137년(2007) 5월",
       "webzineId": 54,
       "order": 14,
-      "category": "영상화보",
+      "originalCategory": "영상화보",
       "title": "영상화보",
       "author": "",
       "summary": "",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=54&menu_no=869&bno=1665&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=54&menu_no=869&bno=1665&page=1",
+      "category": "영상화보"
     }
   ]
 }

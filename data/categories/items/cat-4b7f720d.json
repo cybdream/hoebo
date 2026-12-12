@@ -1,6 +1,6 @@
 {
   "version": "20261201.0052",
-  "generatedAt": "2026-12-01T00:52:53.058Z",
+  "generatedAt": "2026-12-12T08:02:31.653Z",
   "source": "https://webzine.daesoon.org/",
   "category": "인문학 고전산책",
   "categoryId": "cat-4b7f720d",
@@ -14,11 +14,12 @@
       "issueDateLabel": "대순142년(2012) 12월",
       "webzineId": 176,
       "order": 27,
-      "category": "인문학 고전산책",
+      "originalCategory": "인문학 고전산책",
       "title": "헤겔 『역사철학 강의』",
       "author": "연구위원 김태수",
       "summary": "헤겔『역사철학 강의』 연구위원 김태수 이번 호부터는 수도인들의 인문 교양에 대한 심화를 위해 국내외 인문학 양서들을 소개하고자 합니다. 처음으로는 서양의 이성 중심의 관념철학을 확립시킨 헤겔의 『역사철학 강의』에 대한 소개입니다. 정리된 내용만을 소개...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=176&menu_no=2884&bno=5132&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=176&menu_no=2884&bno=5132&page=1",
+      "category": "인문학 고전산책"
     }
   ]
 }

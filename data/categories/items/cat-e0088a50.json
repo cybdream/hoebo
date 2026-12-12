@@ -1,6 +1,6 @@
 {
   "version": "20261201.0052",
-  "generatedAt": "2026-12-01T00:52:53.061Z",
+  "generatedAt": "2026-12-12T08:02:31.657Z",
   "source": "https://webzine.daesoon.org/",
   "category": "지식공유의 창 - TED",
   "categoryId": "cat-e0088a50",
@@ -14,11 +14,12 @@
       "issueDateLabel": "대순142년(2012) 1월",
       "webzineId": 164,
       "order": 26,
-      "category": "지식공유의 창 - TED",
+      "originalCategory": "지식공유의 창 - TED",
       "title": "전 세계적인 지식 공유 - TED",
       "author": "글 교무부 연구실",
       "summary": "전 세계적인 지식 공유 - TED 글 교무부 연구실 TED는 Technology(기술), Entertainment(엔터테인먼트), Design(디자인)의 약자로 미국의 비영리 재단에서 개최하는 강연회입니다. 1984년에 창립되어 1990년부터 매년 개...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=164&menu_no=2657&bno=4754&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=164&menu_no=2657&bno=4754&page=1",
+      "category": "지식공유의 창 - TED"
     }
   ]
 }

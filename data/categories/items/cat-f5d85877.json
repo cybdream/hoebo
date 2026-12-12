@@ -1,6 +1,6 @@
 {
   "version": "20261201.0052",
-  "generatedAt": "2026-12-01T00:52:53.048Z",
+  "generatedAt": "2026-12-12T08:02:31.642Z",
   "source": "https://webzine.daesoon.org/",
   "category": "DIVA 후원 안내",
   "categoryId": "cat-f5d85877",
@@ -14,11 +14,12 @@
       "issueDateLabel": "대순146년(2016) 5월",
       "webzineId": 220,
       "order": 30,
-      "category": "DIVA 후원 안내",
+      "originalCategory": "DIVA 후원 안내",
       "title": "상생 실천",
       "author": "",
       "summary": "상생 실천 베트남 고엽제 피해 가정 후원 베트남 박장성 보육원, 양로원 지원 매달 2가구 소외계층 도배장판 및 집수리 매달 2회 독거노인 반찬 배달 소외계층 겨울 난방유 지원 재난 재해 물적 인적 복구 지원 환경보호 캠페인 행사지원 풍물단 재능기부 공...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=220&menu_no=3724&bno=6725&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=220&menu_no=3724&bno=6725&page=1",
+      "category": "DIVA 후원 안내"
     }
   ]
 }
