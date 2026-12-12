@@ -3,6 +3,7 @@ import { createDataController } from "./js/data-controller.js";
 
 const INDEX_URL = "data/index.json";
 const CATEGORY_INDEX_URL = "data/categories/index.json";
+const SEARCH_INDEX_URL = "data/search-index.json";
 
 const state = {
   payload: null,
@@ -16,6 +17,10 @@ const state = {
   isLoadingCorner: false,
   selectedIssueId: "all",
   selectedCategory: "all",
+  searchScope: "issue",
+  searchIndex: null,
+  searchIndexPromise: null,
+  searchIndexError: false,
   cornerFilter: "all",
   selectedArticleId: null,
   viewMode: "issue",
@@ -41,6 +46,8 @@ const el = {
   articleCopyLinkBtn: document.querySelector("#articleCopyLinkBtn"),
   issuePdfLink: document.querySelector("#issuePdfLink"),
   searchInput: document.querySelector("#searchInput"),
+  searchScopeSelect: document.querySelector("#searchScopeSelect"),
+  searchScopeField: document.querySelector("#searchScopeField"),
   categorySelect: document.querySelector("#categorySelect"),
   categoryField: document.querySelector("#categoryField"),
   cornerFilterSelect: document.querySelector("#cornerFilterSelect"),
@@ -73,6 +80,7 @@ dataController = createDataController({
   el,
   indexUrl: INDEX_URL,
   categoryIndexUrl: CATEGORY_INDEX_URL,
+  searchIndexUrl: SEARCH_INDEX_URL,
   updateIssueNavVisibility,
   renderIssueNav,
   renderCategoryOptions,
@@ -95,6 +103,8 @@ viewController = createViewController({
   getDefaultCorner,
   ensureSelectedCornerLoaded,
   loadIssueData,
+  ensureSearchIndexLoaded,
+  globalSearchResults: () => dataController.globalSearchResults(),
   setMobileIssuePanelOpen,
   scrollReaderIntoViewIfMobile,
   resetArticleScrollPosition,
@@ -237,11 +247,19 @@ function bindEvents() {
     const isHidden = el.issueCoverImg.hidden;
     el.issueCoverImg.hidden = !isHidden;
     el.issueCoverToggle.textContent = isHidden ? "표지 ▴" : "표지 ▾";
+    el.issueCoverToggle.setAttribute("aria-expanded", String(isHidden));
   });
 
   el.searchInput.addEventListener("input", () => {
     state.query = el.searchInput.value.trim().toLowerCase();
     if (state.viewMode === "corner") renderCornerList();
+    renderArticleList();
+  });
+
+  el.searchScopeSelect?.addEventListener("change", () => {
+    state.searchScope = el.searchScopeSelect.value === "all" ? "all" : "issue";
+    dataController.updateSearchPlaceholder();
+    if (state.searchScope === "all") ensureSearchIndexLoaded().then(renderArticleList, renderArticleList);
     renderArticleList();
   });
 
@@ -279,6 +297,19 @@ function bindEvents() {
 
   el.tabIssue.addEventListener("click", () => switchViewMode("issue"));
   el.tabCorner.addEventListener("click", () => switchViewMode("corner"));
+
+  // [KO] 탭 목록에서 좌우 화살표로 탭을 옮길 수 있게 합니다(WAI-ARIA 탭 패턴).
+  // [EN] Arrow keys move between tabs (WAI-ARIA tabs pattern).
+  [el.tabIssue, el.tabCorner].forEach((tab) => {
+    tab.addEventListener("keydown", (event) => {
+      if (!["ArrowLeft", "ArrowRight", "Home", "End"].includes(event.key)) return;
+      event.preventDefault();
+      const next = tab === el.tabIssue ? el.tabCorner : el.tabIssue;
+      const target = event.key === "Home" ? el.tabIssue : event.key === "End" ? el.tabCorner : next;
+      target.focus();
+      switchViewMode(target === el.tabIssue ? "issue" : "corner");
+    });
+  });
 
   window.addEventListener("resize", () => {
     if (window.innerWidth > 1100 && state.isMobileIssuePanelOpen) {
@@ -384,6 +415,12 @@ async function switchIssue(webzineId) {
 // [EN] Loads detailed data for a specific issue when needed.
 async function loadIssueData(webzineId) {
   return dataController.loadIssueData(webzineId);
+}
+
+// [KO] 전체 호수 검색 색인을 필요할 때 한 번만 불러옵니다.
+// [EN] Loads the cross-issue search index once, on demand.
+async function ensureSearchIndexLoaded() {
+  return dataController.ensureSearchIndexLoaded();
 }
 
 // [KO] 보기 모드를 호별/코너별로 전환합니다.

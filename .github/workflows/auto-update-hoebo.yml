@@ -42,12 +42,21 @@ jobs:
         if: steps.check.outputs.has_new_issue == 'true'
         run: npm run build:data
 
+      - name: Smoke test the viewer with new data
+        # [KO] 새 데이터로 화면이 깨지지 않는지 실제 브라우저로 확인한 뒤에만 커밋합니다.
+        # [EN] Commit only after a real browser confirms the viewer still works with the new data.
+        if: steps.check.outputs.has_new_issue == 'true'
+        run: |
+          npm install --no-save playwright@1
+          npx playwright install --with-deps chromium
+          npm run test:smoke
+
       - name: Commit and push changes
         if: steps.check.outputs.has_new_issue == 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add data/index.json data/issues data/categories
+          git add data/index.json data/issues data/categories data/search-index.json
           if git diff --cached --quiet; then
             echo "No changes to commit"
             exit 0

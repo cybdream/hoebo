@@ -145,7 +145,12 @@ function parseArticle(html, issueInfo, link, order) {
     extract(contentHtmlRaw, /<font size="5">([\s\S]*?)<\/font>/i) ||
     link.title
   );
-  const author = normalizeAuthor(extract(contentHtmlRaw, /<p[^>]*align="right"[^>]*>([\s\S]*?)<\/p>/i));
+  const rawAuthor = normalizeAuthor(extract(contentHtmlRaw, /<p[^>]*align="right"[^>]*>([\s\S]*?)<\/p>/i));
+  // KR: 필자 칸에 날짜가 오면(도전님 훈시의 훈시 일자 등) 필자 대신 dateNote로 보관한다.
+  // EN: A date in the author slot (e.g. the date of a 훈시) is kept as dateNote instead.
+  const isDateOnly = /^\(?\d{4}\s*[.년]\s*\d{1,2}/.test(rawAuthor);
+  const author = isDateOnly ? "" : rawAuthor;
+  const dateNote = isDateOnly ? rawAuthor : "";
   const imageUrls = [...contentHtmlRaw.matchAll(/<img[^>]*src=["']([^"']+)["'][^>]*>/gi)]
     .map((match) => normalizeAssetUrl(match[1]))
     .filter(Boolean);
@@ -159,6 +164,7 @@ function parseArticle(html, issueInfo, link, order) {
     category,
     title,
     author,
+    ...(dateNote ? { dateNote } : {}),
     summary: summarize(bodyText),
     bodyText,
     bodyHtml: contentHtml,
@@ -231,6 +237,10 @@ async function fetchHtml(url) {
 // EN: Cleans body HTML by removing noisy inline attributes.
 function cleanupBodyHtml(html) {
   return String(html || "")
+    // KR: 인라인 이벤트 핸들러와 javascript: 링크는 보안상 제거한다.
+    // EN: Remove inline event handlers and javascript: links for safety.
+    .replace(/\s+on[a-z]+\s*=\s*("[^"]*"|'[^']*'|[^\s>]+)/gi, "")
+    .replace(/(href|src)\s*=\s*(["'])\s*javascript:[^"']*\2/gi, "")
     .replace(/name='zb_target_resize'/gi, "")
     .replace(/onclick='imgOpen\(this\);'/gi, "")
     .replace(/align="top"/gi, "")
@@ -287,6 +297,7 @@ function normalizeText(value) {
 function normalizeAuthor(value) {
   // author 필드에서 실제 HTML 태그만 제거하고, <선무ㆍ...> 같은 텍스트 표기는 유지한다.
   const stripped = String(value || "")
+    .replace(/<img\b[^>]*>/gi, " ")
     .replace(/<\/?(?:span|font|br|b|strong|em|i|u|o:p|p)(?:\s+[^>]*)?>/gi, " ")
     .replace(/<<\s*(?=span|font|br|b|strong|em|i|u|o:p|p)/gi, "<");
   return normalizeText(stripped);

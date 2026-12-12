@@ -33,12 +33,16 @@ async function main() {
 
     for (const article of articles) {
       const prevAuthor = String(article.author || "");
-      const nextAuthor = normalizeAuthor(prevAuthor);
+      const { author: nextAuthor, dateNote } = splitAuthorDate(normalizeAuthor(prevAuthor));
       if (prevAuthor !== nextAuthor) {
         // 기존 데이터의 author HTML 태그를 제거해 화면 노출 오염을 방지한다.
         article.author = nextAuthor;
         issueTouched = true;
         changedAuthors += 1;
+      }
+      if (dateNote && article.dateNote !== dateNote) {
+        article.dateNote = dateNote;
+        issueTouched = true;
       }
     }
 
@@ -51,9 +55,20 @@ async function main() {
   console.log(`[clean-authors] done: ${changedIssues} issues, ${changedAuthors} author fields updated`);
 }
 
+// [KO] 필자 칸에 들어온 날짜(예: "1992. 2. 8(음 1. 5)")는 필자가 아니므로 dateNote로 옮깁니다.
+// [EN] A date captured in the author slot (e.g. "1992. 2. 8(음 1. 5)") is moved to dateNote.
+function splitAuthorDate(author) {
+  if (/^\(?\d{4}\s*[.년]\s*\d{1,2}/.test(author)) {
+    return { author: "", dateNote: author };
+  }
+  return { author, dateNote: "" };
+}
+
 function normalizeAuthor(value) {
   // 실제 HTML 태그만 제거하고, <선무ㆍ...> 같은 저자 표기 괄호는 남긴다.
+  // 필자 칸에 잘못 들어온 이미지 태그는 통째로 지운다.
   const stripped = String(value || "")
+    .replace(/<img\b[^>]*>/gi, " ")
     .replace(/<\/?(?:span|font|br|b|strong|em|i|u|o:p|p)(?:\s+[^>]*)?>/gi, " ")
     .replace(/<<\s*(?=span|font|br|b|strong|em|i|u|o:p|p)/gi, "<");
 

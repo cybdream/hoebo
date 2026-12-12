@@ -6,6 +6,7 @@ export function createDataController(deps) {
     el,
     indexUrl,
     categoryIndexUrl,
+    searchIndexUrl,
     updateIssueNavVisibility,
     renderIssueNav,
     renderCategoryOptions,
@@ -97,6 +98,68 @@ export function createDataController(deps) {
     state.loadedIssues.set(key, articles);
   }
 
+  // KO: 보기 방식과 검색 범위에 맞춰 검색창 안내 문구를 바꿉니다.
+  // EN: Update the search placeholder for the current view and scope.
+  function updateSearchPlaceholder() {
+    if (state.viewMode === "corner") {
+      el.searchInput.placeholder = "코너 이름, 제목, 필자로 검색";
+    } else if (state.searchScope === "all") {
+      el.searchInput.placeholder = "제목, 필자, 코너로 전체 호수 검색";
+    } else {
+      el.searchInput.placeholder = "제목, 필자, 본문으로 검색";
+    }
+  }
+
+  // KO: 전체 호수 검색 색인(제목·필자·코너)을 한 번만 불러와 캐시합니다.
+  // EN: Load and cache the cross-issue search index (title/author/corner) once.
+  function ensureSearchIndexLoaded() {
+    if (state.searchIndex) return Promise.resolve(state.searchIndex);
+    if (state.searchIndexPromise) return state.searchIndexPromise;
+
+    const issueById = new Map(state.issues.map((issue) => [Number(issue.webzineId), issue]));
+    state.searchIndexError = false;
+    state.searchIndexPromise = fetch(versionedUrl(searchIndexUrl))
+      .then((response) => {
+        if (!response.ok) throw new Error(`HTTP ${response.status}`);
+        return response.json();
+      })
+      .then((payload) => {
+        const entries = Array.isArray(payload.articles) ? payload.articles : [];
+        state.searchIndex = entries.map((entry) => {
+          const issue = issueById.get(Number(entry.w));
+          return {
+            id: entry.id,
+            webzineId: entry.w,
+            issueNo: entry.n,
+            issueLabel: issue?.issueLabel || `${entry.n}호`,
+            title: entry.t,
+            author: entry.a,
+            category: entry.c,
+            searchBlob: `${entry.t} ${entry.a} ${entry.c}`.toLowerCase()
+          };
+        });
+        return state.searchIndex;
+      })
+      .catch((error) => {
+        state.searchIndexError = true;
+        throw error;
+      })
+      .finally(() => {
+        state.searchIndexPromise = null;
+      });
+    return state.searchIndexPromise;
+  }
+
+  // KO: 전체 호수 검색 결과를 반환합니다. 색인이 없으면 null입니다.
+  // EN: Return cross-issue search results, or null while the index is not loaded.
+  function globalSearchResults() {
+    if (!state.searchIndex) return null;
+    return state.searchIndex.filter((entry) => {
+      if (state.selectedCategory !== "all" && entry.category !== state.selectedCategory) return false;
+      return entry.searchBlob.includes(state.query);
+    });
+  }
+
   // KO: 호수 모드/코너 모드를 전환하고 화면 상태를 맞춥니다.
   // EN: Switch between issue and corner modes and align UI state.
   // KO: preset으로 진입할 코너/기사를 미리 지정할 수 있습니다(공유 링크 복원용).
@@ -115,6 +178,14 @@ export function createDataController(deps) {
     }
     el.tabIssue.classList.toggle("is-active", mode === "issue");
     el.tabCorner.classList.toggle("is-active", mode === "corner");
+    el.tabIssue.setAttribute("aria-selected", String(mode === "issue"));
+    el.tabCorner.setAttribute("aria-selected", String(mode === "corner"));
+    el.tabIssue.tabIndex = mode === "issue" ? 0 : -1;
+    el.tabCorner.tabIndex = mode === "corner" ? 0 : -1;
+    if (el.searchScopeField) {
+      el.searchScopeField.hidden = mode === "corner";
+    }
+    updateSearchPlaceholder();
     el.issuePanel.classList.toggle("is-corner-mode", mode === "corner");
     el.listTitle.textContent = mode === "corner" ? "코너별 제목" : "기사 목록";
     updateIssueNavVisibility();
@@ -349,6 +420,9 @@ export function createDataController(deps) {
     loadData,
     switchIssue,
     loadIssueData,
+    ensureSearchIndexLoaded,
+    globalSearchResults,
+    updateSearchPlaceholder,
     switchViewMode,
     initializeCornerMode,
     loadCategoryIndex,
