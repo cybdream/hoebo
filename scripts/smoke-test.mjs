@@ -20,7 +20,8 @@ const MIME = {
   ".json": "application/json; charset=utf-8",
   ".png": "image/png",
   ".gif": "image/gif",
-  ".svg": "image/svg+xml"
+  ".svg": "image/svg+xml",
+  ".webmanifest": "application/manifest+json"
 };
 
 const failures = [];
@@ -118,6 +119,52 @@ async function run() {
         await shared.waitForFunction((expected) => document.querySelector("#articleTitle")?.textContent.trim() === expected, secondTitle, { timeout: 15000 }).catch(() => {});
         check((await shared.textContent("#articleTitle"))?.trim() === secondTitle, "a shared link opens the same article");
       }
+
+      check(pageErrors.length === 0, `no page errors${pageErrors.length ? `: ${pageErrors.join(" | ")}` : ""}`);
+      await context.close();
+    }
+    console.log("[smoke] installable app (PWA)");
+    {
+      const context = await browser.newContext({ viewport: { width: 390, height: 844 } });
+      await context.route("**/*", (route) => {
+        const url = route.request().url();
+        return url.startsWith(base) ? route.continue() : route.abort();
+      });
+      const page = await context.newPage();
+      const pageErrors = [];
+      page.on("pageerror", (error) => pageErrors.push(error.message));
+      await page.goto(base, { waitUntil: "networkidle" });
+
+      const manifestHref = await page.getAttribute('link[rel="manifest"]', "href");
+      const manifestResponse = manifestHref ? await page.request.get(new URL(manifestHref, base).href) : null;
+      const manifest = manifestResponse?.ok() ? await manifestResponse.json().catch(() => null) : null;
+      check(Boolean(manifest), "web app manifest is linked and valid JSON");
+      check(manifest?.display === "standalone" && manifest?.start_url === "./" && manifest?.scope === "./", "manifest opens standalone with relative start_url/scope");
+      const iconSizes = (manifest?.icons || []).map((icon) => icon.sizes);
+      check(iconSizes.includes("192x192") && iconSizes.includes("512x512"), "manifest has 192px and 512px icons");
+      for (const icon of manifest?.icons || []) {
+        const response = await page.request.get(new URL(icon.src, base).href);
+        check(response.ok(), `icon ${icon.src} exists`);
+      }
+
+      const swReady = await page.evaluate(async () => {
+        const registration = await Promise.race([
+          navigator.serviceWorker.ready,
+          new Promise((resolve) => setTimeout(() => resolve(null), 10000))
+        ]);
+        return Boolean(registration?.active);
+      });
+      check(swReady, "service worker is registered and active");
+
+      await page.reload({ waitUntil: "networkidle" });
+      check(await page.evaluate(() => Boolean(navigator.serviceWorker.controller)), "service worker controls the page");
+      const onlineTitle = (await page.textContent("#articleTitle"))?.trim();
+
+      await context.setOffline(true);
+      await page.reload({ waitUntil: "load" }).catch(() => {});
+      await page.waitForFunction(() => document.querySelector("#articleTitle")?.textContent.trim(), null, { timeout: 15000 }).catch(() => {});
+      check((await page.textContent("#articleTitle"))?.trim() === onlineTitle, "an article already seen opens offline");
+      await context.setOffline(false);
 
       check(pageErrors.length === 0, `no page errors${pageErrors.length ? `: ${pageErrors.join(" | ")}` : ""}`);
       await context.close();
