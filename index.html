@@ -4,12 +4,23 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>대순회보 뷰어</title>
+  <meta name="description" content="대순진리회 웹진 대순회보 1호부터 최신호까지의 기사를 호수별·코너별로 찾아 읽을 수 있는 뷰어입니다. 제목, 필자, 코너로 전체 호수를 검색할 수 있습니다." />
+  <meta name="theme-color" content="#5c2612" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="ko_KR" />
+  <meta property="og:site_name" content="대순회보 뷰어" />
+  <meta property="og:title" content="대순회보 뷰어" />
+  <meta property="og:description" content="대순회보 전 호수의 기사를 호수별·코너별로 찾아 읽고, 제목·필자·코너로 검색할 수 있습니다." />
+  <meta name="twitter:card" content="summary" />
+  <link rel="icon" href="assets/daesoon-logo-transparent.png" type="image/png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800&family=Noto+Serif+KR:wght@500;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=20261212a" />
+  <link rel="stylesheet" href="styles.css?v=20261212b" />
 </head>
 <body>
+  <a class="skip-link" href="#articleView">본문 바로가기</a>
+  <noscript><p class="noscript-note">이 뷰어는 자바스크립트가 필요합니다. 브라우저에서 자바스크립트를 켜 주세요.</p></noscript>
   <div class="page-shell">
     <header class="hero">
       <div class="hero-brand">
@@ -17,7 +28,7 @@
         <div class="hero-brand-copy">
           <p class="eyebrow">Daesoon Webzine Archive</p>
           <h1>대순회보를 로컬에서 탐색하고 읽기</h1>
-          <p id="heroMeta" class="hero-copy">데이터를 불러오는 중입니다.</p>
+          <p id="heroMeta" class="hero-copy" aria-live="polite">데이터를 불러오는 중입니다.</p>
         </div>
       </div>
       <div class="hero-actions">
@@ -26,23 +37,30 @@
       </div>
     </header>
 
-    <div class="view-tabs">
-      <button id="tabIssue" class="view-tab is-active" type="button">호수별</button>
-      <button id="tabCorner" class="view-tab" type="button">코너별</button>
+    <div class="view-tabs" role="tablist" aria-label="보기 방식">
+      <button id="tabIssue" class="view-tab is-active" type="button" role="tab" aria-selected="true" aria-controls="issuePanel">호수별</button>
+      <button id="tabCorner" class="view-tab" type="button" role="tab" aria-selected="false" aria-controls="issuePanel" tabindex="-1">코너별</button>
     </div>
 
-    <section class="toolbar panel">
+    <section class="toolbar panel" role="search">
       <label class="field grow">
         <span>검색</span>
-        <input id="searchInput" type="search" placeholder="제목, 필자, 본문으로 검색" />
+        <input id="searchInput" type="search" placeholder="제목, 필자, 본문으로 검색" aria-label="기사 검색" />
+      </label>
+      <label id="searchScopeField" class="field">
+        <span>검색 범위</span>
+        <select id="searchScopeSelect" aria-label="검색 범위">
+          <option value="issue">현재 호</option>
+          <option value="all">전체 호수 (제목·필자·코너)</option>
+        </select>
       </label>
       <label id="categoryField" class="field">
         <span>카테고리</span>
-        <select id="categorySelect"></select>
+        <select id="categorySelect" aria-label="카테고리"></select>
       </label>
       <label id="cornerFilterField" class="field" hidden>
         <span>코너 필터</span>
-        <select id="cornerFilterSelect"></select>
+        <select id="cornerFilterSelect" aria-label="코너 필터"></select>
       </label>
     </section>
 
@@ -51,7 +69,7 @@
     </button>
 
     <main class="workspace">
-      <div id="issuePanel" class="panel left-panel">
+      <nav id="issuePanel" class="panel left-panel" aria-label="호수·코너 목록">
         <div class="issue-section">
           <div id="issueNav" class="issue-nav">
             <button id="prevIssueBtn" class="issue-nav-btn" type="button" aria-label="이전호" title="이전호">◀</button>
@@ -60,7 +78,7 @@
           </div>
 
           <div id="issueCoverWrap" class="issue-cover-wrap" hidden>
-            <button id="issueCoverToggle" class="issue-cover-toggle-btn" type="button">표지 ▾</button>
+            <button id="issueCoverToggle" class="issue-cover-toggle-btn" type="button" aria-expanded="false" aria-controls="issueCoverImg">표지 ▾</button>
             <img id="issueCoverImg" class="issue-cover-img" src="" alt="" loading="lazy" hidden />
           </div>
         </div>
@@ -70,18 +88,18 @@
         <div class="list-section">
           <div class="panel-head">
             <h2 id="listTitle">기사 목록</h2>
-            <p id="resultMeta" class="muted"></p>
+            <p id="resultMeta" class="muted" role="status" aria-live="polite"></p>
           </div>
           <div id="articleList" class="article-list"></div>
         </div>
-      </div>
+      </nav>
 
       <article class="panel reader-panel">
           <div id="articleEmpty" class="empty-state">
             기사를 선택하면 본문이 여기 표시됩니다.
           </div>
 
-          <div id="articleView" class="article-view is-hidden">
+          <div id="articleView" class="article-view is-hidden" tabindex="-1">
             <div class="article-top">
               <div>
                 <p id="articleIssue" class="muted"></p>
@@ -99,13 +117,13 @@
         </article>
     </main>
 
-    <div id="quickNav" class="quick-nav" hidden>
+    <div id="quickNav" class="quick-nav" role="navigation" aria-label="빠른 이동" hidden>
       <button id="quickToListTopBtn" class="quick-nav-btn" type="button">목록 상단</button>
       <button id="quickToTopBtn" class="quick-nav-btn" type="button">본문 상단</button>
       <button id="quickToMenuBtn" class="quick-nav-btn" type="button">상단 메뉴</button>
     </div>
   </div>
 
-  <script type="module" src="app.js?v=20261212b"></script>
+  <script type="module" src="app.js?v=20261212c"></script>
 </body>
 </html>

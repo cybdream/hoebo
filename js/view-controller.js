@@ -13,12 +13,20 @@ export function createViewController(deps) {
     getDefaultCorner,
     ensureSelectedCornerLoaded,
     loadIssueData,
+    ensureSearchIndexLoaded,
+    globalSearchResults,
     setMobileIssuePanelOpen,
     scrollReaderIntoViewIfMobile,
     resetArticleScrollPosition,
     updateQuickNavVisibility,
     syncLocation
   } = deps;
+
+  // KO: 움직임 줄이기 설정을 켠 사용자에게는 부드러운 스크롤 대신 즉시 이동합니다.
+  // EN: Jump instead of smooth-scrolling for users who prefer reduced motion.
+  function scrollBehavior() {
+    return window.matchMedia?.("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth";
+  }
 
   // KO: HTML 텍스트를 안전하게 이스케이프합니다.
   // EN: Escape text for safe HTML rendering.
@@ -68,7 +76,7 @@ export function createViewController(deps) {
     }
 
     requestAnimationFrame(() => {
-      el.readerPanel?.scrollIntoView({ behavior: "smooth", block: "start" });
+      el.readerPanel?.scrollIntoView({ behavior: scrollBehavior(), block: "start" });
     });
   }
 
@@ -110,34 +118,34 @@ export function createViewController(deps) {
   function scrollArticleListTop() {
     if (window.innerWidth <= 1100) {
       if (state.isMobileIssuePanelOpen) {
-        el.issuePanel?.scrollTo({ top: 0, behavior: "smooth" });
+        el.issuePanel?.scrollTo({ top: 0, behavior: scrollBehavior() });
         return;
       }
 
-      el.articleList?.scrollIntoView({ behavior: "smooth", block: "start" });
+      el.articleList?.scrollIntoView({ behavior: scrollBehavior(), block: "start" });
       return;
     }
 
-    el.articleList?.scrollTo({ top: 0, behavior: "smooth" });
+    el.articleList?.scrollTo({ top: 0, behavior: scrollBehavior() });
   }
 
   // KO: 본문을 맨 위로 부드럽게 이동합니다.
   // EN: Smoothly scroll the article body to the top.
   function scrollArticleTop() {
     if (window.innerWidth <= 1100) {
-      window.scrollTo({ top: 0, behavior: "smooth" });
+      window.scrollTo({ top: 0, behavior: scrollBehavior() });
       return;
     }
 
-    el.articleBody?.scrollTo({ top: 0, behavior: "smooth" });
+    el.articleBody?.scrollTo({ top: 0, behavior: scrollBehavior() });
   }
 
   // KO: 상단 메뉴 쪽으로 돌아갑니다.
   // EN: Scroll back to the top menu area.
   function scrollToTopMenu() {
-    el.tabIssue?.scrollIntoView({ behavior: "smooth", block: "start" });
+    el.tabIssue?.scrollIntoView({ behavior: scrollBehavior(), block: "start" });
     if (window.innerWidth > 1100) {
-      el.articleBody?.scrollTo({ top: 0, behavior: "smooth" });
+      el.articleBody?.scrollTo({ top: 0, behavior: scrollBehavior() });
     }
   }
 
@@ -283,6 +291,7 @@ export function createViewController(deps) {
       btn.type = "button";
       btn.className = `corner-card${state.selectedCorner === cat ? " is-active" : ""}`;
       btn.textContent = cat;
+      btn.setAttribute("aria-expanded", String(shouldExpandCorner(cat)));
       btn.addEventListener("click", () => {
         state.selectedCorner = cat;
         state.selectedArticleId = null;
@@ -406,6 +415,11 @@ export function createViewController(deps) {
       return;
     }
 
+    if (state.viewMode === "issue" && state.searchScope === "all" && state.query) {
+      renderGlobalSearchResults();
+      return;
+    }
+
     if (state.viewMode === "issue" && state.isLoadingIssue) {
       el.resultMeta.textContent = "불러오는 중...";
       el.articleList.innerHTML = `<div class="empty-state">기사를 불러오는 중입니다...</div>`;
@@ -463,6 +477,7 @@ export function createViewController(deps) {
       card.className = state.viewMode === "corner"
         ? `corner-article-row${state.selectedArticleId === article.id ? " is-active" : ""}`
         : `article-card${state.selectedArticleId === article.id ? " is-active" : ""}`;
+      if (state.selectedArticleId === article.id) card.setAttribute("aria-current", "true");
       if (state.viewMode === "corner") {
         card.innerHTML = `
         <span class="corner-issue">${escapeHtml(article.issueLabel)}</span>
@@ -472,7 +487,7 @@ export function createViewController(deps) {
         card.innerHTML = `
         <div class="article-meta">${escapeHtml(article.issueLabel)} · ${escapeHtml(article.category || "미분류")}</div>
         <strong>${escapeHtml(article.title)}</strong>
-        <div class="article-author">${escapeHtml(article.author || "필자 정보 없음")}</div>
+        <div class="article-author">${escapeHtml(authorLine(article))}</div>
         <p class="article-summary">${escapeHtml(article.summary)}</p>
       `;
       }
@@ -489,6 +504,115 @@ export function createViewController(deps) {
     updateQuickNavVisibilityInternal();
   }
 
+  // KO: 전체 호수 검색 결과(제목·필자·코너)를 목록에 렌더링합니다.
+  // EN: Render cross-issue search results (title/author/corner) in the list.
+  function renderGlobalSearchResults() {
+    const MAX_RESULTS = 200;
+    const results = globalSearchResults();
+
+    if (!results) {
+      if (state.searchIndexError) {
+        el.resultMeta.textContent = "";
+        el.articleList.innerHTML = `<div class="empty-state">전체 검색 색인을 불러오지 못했습니다.</div>`;
+        return;
+      }
+      el.resultMeta.textContent = "전체 검색 준비 중...";
+      el.articleList.innerHTML = `<div class="empty-state">전체 호수 검색 색인을 불러오는 중입니다...</div>`;
+      ensureSearchIndexLoaded().then(renderArticleList, renderArticleList);
+      return;
+    }
+
+    el.resultMeta.textContent = results.length > MAX_RESULTS
+      ? `전체 ${results.length}건 중 최근 ${MAX_RESULTS}건`
+      : `전체 호수 ${results.length}건`;
+
+    if (results.length === 0) {
+      el.articleList.innerHTML = `<div class="empty-state">전체 호수에서 맞는 기사가 없습니다.</div>`;
+      return;
+    }
+
+    results.slice(0, MAX_RESULTS).forEach((entry) => {
+      const card = document.createElement("button");
+      card.type = "button";
+      const isActive = state.selectedArticleId === entry.id;
+      card.className = `article-card${isActive ? " is-active" : ""}`;
+      if (isActive) card.setAttribute("aria-current", "true");
+      card.innerHTML = `
+        <div class="article-meta">${escapeHtml(entry.issueLabel)} · ${escapeHtml(entry.category || "미분류")}</div>
+        <strong>${escapeHtml(entry.title)}</strong>
+        <div class="article-author">${escapeHtml(entry.author || "필자 정보 없음")}</div>
+      `;
+      card.addEventListener("click", async () => {
+        await loadIssueData(String(entry.webzineId));
+        state.selectedArticleId = entry.id;
+        renderArticleList();
+        renderArticleDetail();
+        scrollReaderIntoViewIfMobileInternal();
+      });
+      el.articleList.appendChild(card);
+    });
+
+    renderArticleDetail();
+    updateQuickNavVisibilityInternal();
+  }
+
+  // KO: 원문 HTML에서 스크립트, 인라인 이벤트, javascript: 링크 같은 위험 요소를 걷어냅니다.
+  // EN: Strip scripts, inline event handlers and javascript: URLs from source HTML.
+  function sanitizeBodyHtml(html) {
+    const template = document.createElement("template");
+    template.innerHTML = String(html || "");
+    template.content.querySelectorAll("script, iframe, object, embed, style, link, meta, form").forEach((node) => node.remove());
+    template.content.querySelectorAll("*").forEach((node) => {
+      [...node.attributes].forEach((attr) => {
+        const name = attr.name.toLowerCase();
+        const value = attr.value.trim().toLowerCase();
+        if (name.startsWith("on")) {
+          node.removeAttribute(attr.name);
+        } else if ((name === "href" || name === "src" || name === "xlink:href") && value.startsWith("javascript:")) {
+          node.removeAttribute(attr.name);
+        }
+      });
+    });
+    template.content.querySelectorAll("a[href]").forEach((link) => {
+      link.setAttribute("target", "_blank");
+      link.setAttribute("rel", "noreferrer noopener");
+    });
+    return template.content;
+  }
+
+  // KO: 본문 맨 앞에서 제목을 그대로 반복하는 문단(예: "도전님 훈시_제목")을 지웁니다.
+  // EN: Remove leading paragraphs that just repeat the title (e.g. "도전님 훈시_<title>").
+  function removeLeadingTitleRepeat(fragment, title) {
+    const normalize = (value) => String(value || "").replace(/[\s\u00a0]+/g, "");
+    const target = normalize(title);
+    if (!target) return;
+
+    let checked = 0;
+    for (const node of [...fragment.childNodes]) {
+      if (checked >= 3) break;
+      const text = normalize(node.textContent);
+      const hasMedia = node.nodeType === 1 && node.querySelector?.("img, video, table");
+      if (!text) {
+        if (!hasMedia && node.nodeType === 1 && node.tagName !== "BR") node.remove();
+        if (hasMedia) break;
+        continue;
+      }
+      checked += 1;
+      if (!hasMedia && text.length <= target.length + 20 && text.endsWith(target)) {
+        node.remove();
+        break;
+      }
+    }
+  }
+
+  // KO: 필자 줄에 표시할 문구를 정합니다. 필자가 없고 날짜만 있으면 날짜를 보여 줍니다.
+  // EN: Text for the author line; shows the date note when there is no author.
+  function authorLine(article) {
+    if (article.author) return article.author;
+    if (article.dateNote) return article.dateNote;
+    return "필자 정보 없음";
+  }
+
   // KO: 선택된 기사 ID로 상세 기사를 찾습니다.
   // EN: Find the article matching the selected article id.
   function findArticleById(id) {
@@ -500,7 +624,15 @@ export function createViewController(deps) {
       }
       return null;
     }
-    return state.articles.find((a) => a.id === id) || null;
+    const inCurrentIssue = state.articles.find((a) => a.id === id);
+    if (inCurrentIssue) return inCurrentIssue;
+    // KO: 전체 호수 검색으로 다른 호 기사를 연 경우 캐시된 호에서 찾습니다.
+    // EN: Articles opened from cross-issue search live in other cached issues.
+    for (const articles of state.loadedIssues.values()) {
+      const found = articles.find((a) => a.id === id);
+      if (found) return found;
+    }
+    return null;
   }
 
   // KO: 본문 상세 뷰를 렌더링합니다.
@@ -511,6 +643,7 @@ export function createViewController(deps) {
       el.articleEmpty.classList.remove("is-hidden");
       el.articleView.classList.add("is-hidden");
       state.lastRenderedArticleId = null;
+      document.title = "대순회보 뷰어";
       updateQuickNavVisibilityInternal();
       return;
     }
@@ -522,14 +655,19 @@ export function createViewController(deps) {
     el.articleIssue.textContent = `${article.issueLabel} · ${article.issueDateLabel}`;
     el.articleCategory.textContent = article.category || "미분류";
     el.articleTitle.textContent = article.title;
-    el.articleAuthor.textContent = article.author || "필자 정보 없음";
+    el.articleAuthor.textContent = authorLine(article);
+    el.articleAuthor.classList.toggle("is-date", !article.author && Boolean(article.dateNote));
     el.articleSourceLink.href = article.sourceUrl;
-    el.articleBody.innerHTML = article.bodyHtml || `<p>${escapeHtml(article.bodyText || "본문이 없습니다.")}</p>`;
+    const body = sanitizeBodyHtml(article.bodyHtml || `<p>${escapeHtml(article.bodyText || "본문이 없습니다.")}</p>`);
+    removeLeadingTitleRepeat(body, article.title);
+    el.articleBody.replaceChildren(body);
+    document.title = `${article.title} · ${article.issueLabel} · 대순회보 뷰어`;
 
     const articleImages = el.articleBody.querySelectorAll("img");
     articleImages.forEach((img) => {
       img.setAttribute("loading", "lazy");
       img.setAttribute("decoding", "async");
+      if (!img.hasAttribute("alt")) img.setAttribute("alt", "");
     });
 
     // KO: 첫 렌더링에서는 스크롤하지 않습니다. 모바일에서 첫 진입 시 상단 메뉴와 검색창이 가려지는 문제를 막습니다.

@@ -25,6 +25,9 @@ async function main() {
   issues.sort((a, b) => Number(b.issueNo || 0) - Number(a.issueNo || 0));
 
   const categoryMap = new Map();
+  // [KO] 전체 호수 검색용 가벼운 색인(제목·필자·코너)입니다. 본문은 너무 커서 넣지 않습니다.
+  // [EN] Lightweight cross-issue search index (title/author/corner). Bodies are too large to include.
+  const searchEntries = [];
 
   for (const issue of issues) {
     if (!issue?.filePath) {
@@ -37,6 +40,16 @@ async function main() {
     const articles = Array.isArray(issueData.articles) ? issueData.articles : [];
 
     for (const article of articles) {
+      searchEntries.push({
+        id: article.id,
+        w: Number(issue.webzineId || 0),
+        n: Number(issue.issueNo || 0),
+        o: Number(article.order || 0),
+        t: article.title || "",
+        a: article.author || "",
+        c: article.category || ""
+      });
+
       const originalCategory = normalizeCategory(article.category);
       const { key, label } = groupCategory(originalCategory);
       if (!categoryMap.has(key)) {
@@ -136,7 +149,17 @@ async function main() {
 
   await fs.writeFile(path.join(categoriesDir, "index.json"), `${JSON.stringify(categoriesIndex, null, 2)}\n`, "utf-8");
 
-  console.log(`[build-categories] done: ${indexItems.length} categories`);
+  searchEntries.sort((a, b) => b.n - a.n || a.o - b.o);
+  const searchIndex = {
+    version: index.version,
+    fields: { id: "article id", w: "webzineId", n: "issueNo", o: "order", t: "title", a: "author", c: "category" },
+    articles: searchEntries.map(({ o, ...rest }) => rest)
+  };
+  // [KO] 용량을 줄이려고 들여쓰기 없이 저장합니다.
+  // [EN] Written without indentation to keep the file small.
+  await fs.writeFile(path.join(outputDir, "search-index.json"), `${JSON.stringify(searchIndex)}\n`, "utf-8");
+
+  console.log(`[build-categories] done: ${indexItems.length} categories, ${searchEntries.length} search entries`);
 }
 
 // [KO] 비어 있거나 누락된 카테고리를 기본 라벨로 정규화합니다.
