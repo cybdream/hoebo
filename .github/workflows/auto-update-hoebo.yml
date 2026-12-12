@@ -40,7 +40,13 @@ jobs:
 
       - name: Build latest data
         if: steps.check.outputs.has_new_issue == 'true'
-        run: npm run build:data
+        # [KO] 새 호와 함께 직전 호도 다시 수집합니다. 원 사이트가 새 호를 올린 직후에는 날짜가 직전 호와 같게
+        #      표시되는 경우가 있어(305호, 311호), 한 달 뒤 다시 수집해 바로잡힌 날짜를 반영합니다.
+        # [EN] Re-scrape the previous issue too: right after publication the source sometimes shows the previous
+        #      issue's month (issues 305 and 311), so the next run picks up the corrected label.
+        run: |
+          node scripts/scrape-webzine.mjs --latest 2 --output data
+          node scripts/build-categories.mjs --output data
 
       - name: Smoke test the viewer with new data
         # [KO] 새 데이터로 화면이 깨지지 않는지 실제 브라우저로 확인한 뒤에만 커밋합니다.
