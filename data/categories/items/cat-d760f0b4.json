@@ -1,6 +1,6 @@
 {
   "version": "20261201.0052",
-  "generatedAt": "2026-12-01T00:52:53.053Z",
+  "generatedAt": "2026-12-12T08:02:31.646Z",
   "source": "https://webzine.daesoon.org/",
   "category": "종교산책-한국종교편",
   "categoryId": "cat-d760f0b4",
@@ -14,11 +14,12 @@
       "issueDateLabel": "대순144년(2014) 9월",
       "webzineId": 199,
       "order": 22,
-      "category": "종교산책-한국종교편",
+      "originalCategory": "종교산책-한국종교편",
       "title": "갱정유도(更定儒道)",
       "author": "",
       "summary": "갱정유도(更定儒道) 연세대학교 국학연구원 연구교수 한재훈 1. 도조 영신당주의 도통과 창도 1) 탄생과 구도 갱정유도(更定儒道)를 창립한 도조 영신당주(迎新堂主) 강대성(姜大成:1890~1954)은 1890년 9월 17일 전라북도 순창군 구암면 봉곡리...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=199&menu_no=3292&bno=5840&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=199&menu_no=3292&bno=5840&page=1",
+      "category": "종교산책-한국종교편"
     }
   ]
 }

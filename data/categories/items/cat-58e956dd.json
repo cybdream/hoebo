@@ -1,10 +1,10 @@
 {
   "version": "20261201.0052",
-  "generatedAt": "2026-12-01T00:52:53.001Z",
+  "generatedAt": "2026-12-12T08:02:31.598Z",
   "source": "https://webzine.daesoon.org/",
   "category": "고전 에세이",
   "categoryId": "cat-58e956dd",
-  "articleCount": 23,
+  "articleCount": 31,
   "latestIssueNo": 311,
   "articles": [
     {
@@ -14,11 +14,12 @@
       "issueDateLabel": "대순156년(2026) 10월",
       "webzineId": 355,
       "order": 22,
-      "category": "고전 에세이",
+      "originalCategory": "고전 에세이",
       "title": "집대성(集大成)과 금성옥진(金聲玉振)",
       "author": "",
       "summary": "집대성(集大成)과 금성옥진(金聲玉振) 교무부 송하명 ▲ 종묘제례악 : 편종, 편경, 해금, 대금, 아쟁, 장구 등 여러 종류의 전통 악기가 조화를 이룬다 공자의 출생지인 중국 산동성 곡부시에 있는 공묘(孔廟)의 첫 관문인 삼문(三門)에는 ‘금성옥진’이...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=355&menu_no=5786&bno=10838&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=355&menu_no=5786&bno=10838&page=1",
+      "category": "고전 에세이"
     },
     {
       "id": "w354-b10816-m5777",
@@ -27,11 +28,26 @@
       "issueDateLabel": "대순156년(2026) 10월",
       "webzineId": 354,
       "order": 24,
-      "category": "고전 에세이",
+      "originalCategory": "고전 에세이",
       "title": "우산지목(牛山之木)",
       "author": "교무부 박종식",
       "summary": "우산지목(牛山之木) 교무부 박종식 사람들은 흔히 마음을 닦는다고 말한다. 마음을 닦는다는 것은 본래 맑고 깨끗했던 마음에 때가 묻어 있기 때문에 수양을 통해서 본성을 회복하고자 하는 것이다. 때는 본래부터 있었던 것이 아니라 세월이 흐르면서 쌓인 것이...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=354&menu_no=5777&bno=10816&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=354&menu_no=5777&bno=10816&page=1",
+      "category": "고전 에세이"
+    },
+    {
+      "id": "w341-b10451-m5612",
+      "issueNo": 297,
+      "issueLabel": "297호",
+      "issueDateLabel": "대순155년(2025) 9월",
+      "webzineId": 341,
+      "order": 15,
+      "originalCategory": "고전에세이",
+      "title": "지자천려 필유일실, 우자천려 필유일득",
+      "author": "교무부 백기호",
+      "summary": "지자천려 필유일실, 우자천려 필유일득 교무부 백기호 “智者千慮 必有一失, 愚者千慮 必有一得”은 한고조(漢高祖) 유방(劉邦)이 천하를 통일하기 위해 전쟁을 벌이던 때, 한나라와의 전투에서 패한 조나라의 전략가 광무군(廣武君, 이좌거)이 연나라와 제나라를...",
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=341&menu_no=5612&bno=10451&page=1",
+      "category": "고전 에세이"
     },
     {
       "id": "w325-b9981-m5396",
@@ -40,11 +56,12 @@
       "issueDateLabel": "대순154년(2024) 6월",
       "webzineId": 325,
       "order": 13,
-      "category": "고전 에세이",
+      "originalCategory": "고전 에세이",
       "title": "마중지봉(麻中之蓬)",
       "author": "교무부 손영배",
       "summary": "마중지봉(麻中之蓬) 교무부 손영배 경상북도 청도의 특산물 중에는 씨 없는 홍시를 이름한 반시가 유명하다. 청도 감나무의 감은 씨가 없는데 이곳 감나무를 다른 지역에 심으면 씨가 있는 감이 열린다. 청도에서 씨 없는 감이 열리는 것은 그곳의 독특한 토질...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=325&menu_no=5396&bno=9981&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=325&menu_no=5396&bno=9981&page=1",
+      "category": "고전 에세이"
     },
     {
       "id": "w324-b9956-m5382",
@@ -53,11 +70,12 @@
       "issueDateLabel": "대순154년(2024) 5월",
       "webzineId": 324,
       "order": 15,
-      "category": "고전 에세이",
+      "originalCategory": "고전 에세이",
       "title": "반구저기(反求諸己)",
       "author": "교무부 이광주",
       "summary": "반구저기(反求諸己) 교무부 이광주 우리 사회의 구성원들은 저마다 다양한 조직이나 단체에 소속되어 있으면서 자신이 속한 집단의 목적 달성을 위해 노력하고 있다. 그 과정에서 성공과 실패를 경험하기도 하고 크고 작은 문제들에 직면하기도 한다. 이때 추진하...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=324&menu_no=5382&bno=9956&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=324&menu_no=5382&bno=9956&page=1",
+      "category": "고전 에세이"
     },
     {
       "id": "w323-b9929-m5368",
@@ -66,11 +84,12 @@
       "issueDateLabel": "대순154년(2024) 4월",
       "webzineId": 323,
       "order": 11,
-      "category": "고전 에세이",
+      "originalCategory": "고전 에세이",
       "title": "일기일회(一期一會)",
       "author": "교무부 조규제",
       "summary": "일기일회(一期一會) 교무부 조규제 ▲ 『역대제왕도권(歷代帝王圖卷)』, &#10102;광무황제 유수 &#10103;위문제 조비 &#10104;오왕 손권 &#10105;촉왕 유비 &#10106;진무제 사마염, 17세기 (출처: 위키미디어커먼스) 중국 춘추...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=323&menu_no=5368&bno=9929&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=323&menu_no=5368&bno=9929&page=1",
+      "category": "고전 에세이"
     },
     {
       "id": "w321-b9876-m5339",
@@ -79,11 +98,12 @@
       "issueDateLabel": "대순154년(2024) 2월",
       "webzineId": 321,
       "order": 15,
-      "category": "고전 에세이",
+      "originalCategory": "고전 에세이",
       "title": "예번즉란(禮煩則亂)",
       "author": "교무부 조광희",
       "summary": "예번즉란(禮煩則亂) 교무부 조광희 ▲ 종묘제례 오늘날 우리가 일상에서 행하는 ‘예(禮)’는 사람들 간의 관계에서 마땅히 지켜야 할 도리 혹은 규범으로 이해하고 있다. 이는 공동체에서 구성원 간의 윤리와 도덕에 관련된 것으로 사회질서를 유지하는 데 꼭 ...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=321&menu_no=5339&bno=9876&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=321&menu_no=5339&bno=9876&page=1",
+      "category": "고전 에세이"
     },
     {
       "id": "w320-b9852-m5327",
@@ -92,11 +112,12 @@
       "issueDateLabel": "대순154년(2024) 1월",
       "webzineId": 320,
       "order": 17,
-      "category": "고전 에세이",
+      "originalCategory": "고전 에세이",
       "title": "앞 수레의 뒤집힌 바퀴 자국",
       "author": "교무부 조규제",
       "summary": "앞 수레의 뒤집힌 바퀴 자국 교무부 조규제 수레는 인류가 만들어 낸 가장 중요한 발명품 중 하나로 기원전 3000년경에 서아시아에서 실용화된 것으로 알려져 있다. 수레의 발명으로 인간은 몸으로 이고, 지고, 들고 다니던 불편함에서 해방되었다. ‘수레[...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=320&menu_no=5327&bno=9852&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=320&menu_no=5327&bno=9852&page=1",
+      "category": "고전 에세이"
     },
     {
       "id": "w284-b9034-m4867",
@@ -105,11 +126,12 @@
       "issueDateLabel": "대순151년(2021) 2월",
       "webzineId": 284,
       "order": 15,
-      "category": "고전 에세이",
+      "originalCategory": "고전 에세이",
       "title": "내시반청(內視反聽)",
       "author": "교무부 신상미",
       "summary": "내시반청(內視反聽) 교무부 신상미 옛 속담에 “잘되면 제 탓 못되면 조상 탓”이란 말이 있다. 일이 잘되면 자기 덕이라 여기고 일이 안 되면 그 책임을 남에게 돌리는 경우를 주변에서 종종 보게 된다. 살면서 남 탓 한번 안 한 사람이 얼마나 있을까? ...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=284&menu_no=4867&bno=9034&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=284&menu_no=4867&bno=9034&page=1",
+      "category": "고전 에세이"
     },
     {
       "id": "w283-b9013-m4855",
@@ -118,11 +140,12 @@
       "issueDateLabel": "대순151년(2021) 1월",
       "webzineId": 283,
       "order": 21,
-      "category": "고전 에세이",
+      "originalCategory": "고전 에세이",
       "title": "구방심(求放心), 잃어버린 마음 찾기",
       "author": "연구위원 김주우",
       "summary": "구방심(求放心), 잃어버린 마음 찾기 연구위원 김주우 인류 문명사에서 ‘잘 산다’는 의미는 시대마다 사람마다 달랐다. 이를 크게 둘로 나누면 물질적 풍요와 정신적 성취일 것이다. 전자는 부의 증진, 과학기술 발달 등 육체를 위한 가치라면 후자는 지적 ...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=283&menu_no=4855&bno=9013&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=283&menu_no=4855&bno=9013&page=1",
+      "category": "고전 에세이"
     },
     {
       "id": "w282-b8985-m4841",
@@ -131,11 +154,12 @@
       "issueDateLabel": "대순150년(2020) 12월",
       "webzineId": 282,
       "order": 21,
-      "category": "고전 에세이",
+      "originalCategory": "고전 에세이",
       "title": "화이부동(和而不同)",
       "author": "연구원 김귀만",
       "summary": "화이부동(和而不同) 연구원 김귀만 사회는 다양성으로 가득하다. 사회를 구성하는 사람들은 얼굴 생김새부터 시작하여 성격과 체질이 다르고 지적 수준이나 경제적 여건, 정치적 성향과 삶의 경험 등이 모두 다르다. 이러한 다름이 모여 하나의 조직을 이루고 공...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=282&menu_no=4841&bno=8985&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=282&menu_no=4841&bno=8985&page=1",
+      "category": "고전 에세이"
     },
     {
       "id": "w279-b8903-m4801",
@@ -144,11 +168,26 @@
       "issueDateLabel": "대순150년(2020) 9월",
       "webzineId": 279,
       "order": 10,
-      "category": "고전 에세이",
+      "originalCategory": "고전 에세이",
       "title": "인자심동仁者心動 - 그대들의 마음이 움직인다.",
       "author": "대순종교문화연구소 최치봉",
       "summary": "인자심동仁者心動 -그대들의 마음이 움직인다. 대순종교문화연구소 최치봉 우리는 일상생활 속에서 끊임없이 생각을 한다. 이러한 생각은 놓아두면 일정한 지향점이 없어 이리저리 날뛰게 마련이다. 또한, 생각의 대부분을 차지하는 것은 현실에서의 사소한 고민과 ...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=279&menu_no=4801&bno=8903&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=279&menu_no=4801&bno=8903&page=1",
+      "category": "고전 에세이"
+    },
+    {
+      "id": "w275-b8810-m4744",
+      "issueNo": 231,
+      "issueLabel": "231호",
+      "issueDateLabel": "대순150년(2020) 5월",
+      "webzineId": 275,
+      "order": 14,
+      "originalCategory": "고전에세이",
+      "title": "남의 아름다움을 이루어주다(成人之美)",
+      "author": "연구원 조광희",
+      "summary": "남의 아름다움을 이루어주다(成人之美) 연구원 조광희 인간은 자신의 욕망을 좇는 이기심이 앞설 때도 있지만, 한편으로는 동병상련(同病相憐)의 연민을 느끼기도 한다. 이는 맹자가 말한 것처럼 우물가에 기어가는 어린아이를 보면 안타깝고 불쌍히 여기는 측은지...",
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=275&menu_no=4744&bno=8810&page=1",
+      "category": "고전 에세이"
     },
     {
       "id": "w271-b8703-m4679",
@@ -157,11 +196,12 @@
       "issueDateLabel": "대순150년(2020) 1월",
       "webzineId": 271,
       "order": 19,
-      "category": "고전 에세이",
+      "originalCategory": "고전 에세이",
       "title": "맹자의 종신지우(終身之憂)",
       "author": "연구위원 김주우",
       "summary": "맹자의 종신지우(終身之憂) 연구위원 김주우 옛말에 ‘걱정 없는 사람은 없다’고 했듯이 우리는 다양한 근심과 걱정을 안고 산다. 어쩌면 자신이 헤쳐 갈 불확실한 미래는 당연한 고민거리라 할 수 있다. 그러나 크고 작은 걱정이 지나칠 때마다 그것이 현재의...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=271&menu_no=4679&bno=8703&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=271&menu_no=4679&bno=8703&page=1",
+      "category": "고전 에세이"
     },
     {
       "id": "w263-b8520-m4579",
@@ -170,11 +210,12 @@
       "issueDateLabel": "대순149년(2019) 8월",
       "webzineId": 263,
       "order": 19,
-      "category": "고전 에세이",
+      "originalCategory": "고전 에세이",
       "title": "노마십가(駑馬十駕)",
       "author": "연구원 조광희",
       "summary": "노마십가(駑馬十駕) 연구원 조광희 어느 조직에서나 탁월한 역량으로 앞서 나가는 사람이 있으면 그렇지 못한 사람도 있기 마련이다. 그럴 때면 누군가가 비교를 하지 않아도 스스로 위축되거나 자신의 능력을 한탄하여 자괴감에 빠질 수도 있다. 이렇게 자괴감에...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=263&menu_no=4579&bno=8520&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=263&menu_no=4579&bno=8520&page=1",
+      "category": "고전 에세이"
     },
     {
       "id": "w257-b8312-m4487",
@@ -183,11 +224,40 @@
       "issueDateLabel": "대순149년(2019) 4월",
       "webzineId": 257,
       "order": 27,
-      "category": "고전 에세이",
+      "originalCategory": "고전 에세이",
       "title": "총욕약경(寵辱若驚)",
       "author": "",
       "summary": "총욕약경(寵辱若驚) 연구원 한상덕 우리의 삶은 한 치 앞을 내다볼 수 없는 상황이 많다. 좋은 일과 나쁜 일이 예기치 않게 일어나기도 하고, 간혹 우연한 행운에 기뻐 우쭐하기도 하며 뜻밖의 불행한 일로 좌절하여 슬퍼하기도 한다. 때로는 복이 화가 되기...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=257&menu_no=4487&bno=8312&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=257&menu_no=4487&bno=8312&page=1",
+      "category": "고전 에세이"
+    },
+    {
+      "id": "w253-b8075-m4378",
+      "issueNo": 213,
+      "issueLabel": "213호",
+      "issueDateLabel": "대순148년(2018) 12월",
+      "webzineId": 253,
+      "order": 26,
+      "originalCategory": "고전에세이",
+      "title": "직정경행(直情徑行)",
+      "author": "",
+      "summary": "직정경행(直情徑行) 연구원 강대성 『대순진리회요람』에서는 ‘안신(安身)’에 대해 “마음의 현상을 나타내는 것은 몸이니 모든 행동을 법례에 합당케 하며 도리에 알맞게 하고 의리와 예법에 맞지 않는 허영에 함부로 행동하지 말아야 한다”라고 하였다. 여기에...",
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=253&menu_no=4378&bno=8075&page=1",
+      "category": "고전 에세이"
+    },
+    {
+      "id": "w231-b7163-m3950",
+      "issueNo": 192,
+      "issueLabel": "192호",
+      "issueDateLabel": "대순147년(2017) 4월",
+      "webzineId": 231,
+      "order": 17,
+      "originalCategory": "고전에세이",
+      "title": "임금과 바닷새",
+      "author": "",
+      "summary": "임금과 바닷새 연구원 조광희 공자가 말했습니다. “너는 들어보지 못했느냐? 옛날 바닷새가 노나라 서울 밖에 날아와 앉았다. 노나라 임금이 새를 친히 종묘 안으로 데리고 와 술을 권하고, 구소(九韶)의 음악을 연주해주고, 소와 돼지, 양을 잡아 대접했다...",
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=231&menu_no=3950&bno=7163&page=1",
+      "category": "고전 에세이"
     },
     {
       "id": "w217-b6583-m3655",
@@ -196,11 +266,12 @@
       "issueDateLabel": "대순146년(2016) 2월",
       "webzineId": 217,
       "order": 25,
-      "category": "고전 에세이",
+      "originalCategory": "고전 에세이",
       "title": "염일방일(拈一放一)",
       "author": "",
       "summary": "염일방일(拈一放一) 연구원 김오식 이제 천하 창생이 진멸할 지경에 닥쳤음에도 조금도 깨닫지 못하고 오직 재리에만 눈이 어두우니 어찌 애석하지 않으리오. (교법 1장 1절) 세상을 살다 보면 사소한 부분에 집착하거나 급급해 하면서 정작 중요한 것을 놓치...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=217&menu_no=3655&bno=6583&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=217&menu_no=3655&bno=6583&page=1",
+      "category": "고전 에세이"
     },
     {
       "id": "w216-b6533-m3636",
@@ -209,11 +280,12 @@
       "issueDateLabel": "대순146년(2016) 1월",
       "webzineId": 216,
       "order": 30,
-      "category": "고전 에세이",
+      "originalCategory": "고전 에세이",
       "title": "득도다조(得道多助)",
       "author": "",
       "summary": "득도다조(得道多助) 연구원 김오식 요즘 우리 주위에는 사람의 마음을 잃고 심지어 가장 가까운 가족까지 등을 돌려 세상과 단절된 채 살아가는 사람들이 있다. 이것은 평소 주변 사람들에게 인망과 신뢰를 얻지 못한 까닭이다. 반면 평소에 사람의 마음을 얻은...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=216&menu_no=3636&bno=6533&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=216&menu_no=3636&bno=6533&page=1",
+      "category": "고전 에세이"
     },
     {
       "id": "w213-b6374-m3574",
@@ -222,11 +294,12 @@
       "issueDateLabel": "대순145년(2015) 10월",
       "webzineId": 213,
       "order": 26,
-      "category": "고전 에세이",
+      "originalCategory": "고전 에세이",
       "title": "기소불욕 물시어인(己所不欲 勿施於人)",
       "author": "",
       "summary": "기소불욕 물시어인(己所不欲 勿施於人) 연구원 이공균 솔선수범은 마음에서 우러나와서 좋은 일을 많이 함으로써 남이 나를 본받을 수 있도록 하는 수도의 기본이 되는 덕목이다. 도전님께서는 도인이 반드시 실천해야 하는 3대 실천 사항인 ‘솔선수범&#129;...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=213&menu_no=3574&bno=6374&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=213&menu_no=3574&bno=6374&page=1",
+      "category": "고전 에세이"
     },
     {
       "id": "w211-b6290-m3528",
@@ -235,11 +308,40 @@
       "issueDateLabel": "대순145년(2015) 8월",
       "webzineId": 211,
       "order": 22,
-      "category": "고전 에세이",
+      "originalCategory": "고전 에세이",
       "title": "실지호리 차이천리(失之毫釐 差以千里)",
       "author": "",
       "summary": "실지호리 차이천리(失之毫釐 差以千里) 연구원 송상범 중국 전한(前漢)시대 역사가인 사마천(司馬遷)이 집필한 『사기(史記)』 「진서(晉書)」 ‘우예전(虞預傳)’에 실려 있는 이 경구는 줄여서 ‘호리천리(毫釐千里)’라 한다. 호와 리는 자와 저울의 눈금으...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=211&menu_no=3528&bno=6290&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=211&menu_no=3528&bno=6290&page=1",
+      "category": "고전 에세이"
+    },
+    {
+      "id": "w202-b5944-m3348",
+      "issueNo": 163,
+      "issueLabel": "163호",
+      "issueDateLabel": "대순144년(2014) 11월",
+      "webzineId": 202,
+      "order": 19,
+      "originalCategory": "고전에세이",
+      "title": "운용지묘존호일심(運用之妙存乎一心)",
+      "author": "",
+      "summary": "운용지묘존호일심(運用之妙存乎一心) 연구원 전성기 운용지묘존호일심(運用之妙存乎一心)은 ‘모든 일에 있어서 운용의 묘는 오직 자신의 한마음에 달려 있다.’는 뜻으로 ‘운용지묘재일심(運用之妙在一心)’이라고 쓰기도 한다. 이 말은 『송사(宋史)』 「악비전(岳...",
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=202&menu_no=3348&bno=5944&page=1",
+      "category": "고전 에세이"
+    },
+    {
+      "id": "w201-b5894-m3327",
+      "issueNo": 162,
+      "issueLabel": "162호",
+      "issueDateLabel": "대순144년(2014) 10월",
+      "webzineId": 201,
+      "order": 26,
+      "originalCategory": "고전에세이",
+      "title": "일폭십한(一暴十寒)",
+      "author": "",
+      "summary": "일폭십한(一暴十寒) 연구원 강남규 일폭십한은 『맹자(孟子)』 「고자상(告子上)」에 있는 말로서 초목을 기르는데 하루만 볕에 쬐고 열흘은 응달에 둔다는 뜻으로, 일을 꾸준히 하지 못하고 중단됨이 많으면 공(功)을 이룰 수 없다는 것을 비유하는 말이다. ...",
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=201&menu_no=3327&bno=5894&page=1",
+      "category": "고전 에세이"
     },
     {
       "id": "w198-b5795-m3267",
@@ -248,11 +350,12 @@
       "issueDateLabel": "대순144년(2014) 8월",
       "webzineId": 198,
       "order": 18,
-      "category": "고전 에세이",
+      "originalCategory": "고전 에세이",
       "title": "벌가 벌가 기측불원(伐柯伐柯 其則不遠)",
       "author": "",
       "summary": "벌가 벌가 기측불원(伐柯伐柯 其則不遠) 연구원 이공균 『전경』 공사 3장 21절을 보면 “시운 벌가 벌가 기측불원(詩云 伐柯伐柯 其則不遠)이라.”라는 구절을 볼 수 있다. 벌가 벌가 기측불원(伐柯伐柯 其則不遠)은 ‘도끼 자루를 베고 또 벰이여, 그 방...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=198&menu_no=3267&bno=5795&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=198&menu_no=3267&bno=5795&page=1",
+      "category": "고전 에세이"
     },
     {
       "id": "w197-b5754-m3249",
@@ -261,11 +364,40 @@
       "issueDateLabel": "대순144년(2014) 7월",
       "webzineId": 197,
       "order": 18,
-      "category": "고전 에세이",
+      "originalCategory": "고전 에세이",
       "title": "성중형외(誠中形外)",
       "author": "",
       "summary": "성중형외(誠中形外) 연구원 강남규 성중형외는 『대학(大學)』「성의장(誠意章)」에 있는 말로, ‘마음이 진실로 가득 차면 밖으로 드러난다.’는 의미다. 이와 관련하여 다음과 같은 말이 있다. 이른바 그 뜻을 참되게 한다는 것은 스스로 속이지 않는 것이니...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=197&menu_no=3249&bno=5754&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=197&menu_no=3249&bno=5754&page=1",
+      "category": "고전 에세이"
+    },
+    {
+      "id": "w188-b5521-m3107",
+      "issueNo": 151,
+      "issueLabel": "151호",
+      "issueDateLabel": "대순143년(2013) 12월",
+      "webzineId": 188,
+      "order": 22,
+      "originalCategory": "고전에세이",
+      "title": "군자지덕풍(君子之德風)",
+      "author": "",
+      "summary": "군자지덕풍(君子之德風) 연구원 전성기 군자지덕풍은 군자(君子)의 덕은 바람과 같아서 백성은 모두 그 풍화(風化)를 입는다는 말로, 바람이 불면 풀이 그 방향으로 눕듯이 윗사람의 행동은 곧 아랫사람이 행동하는 데 표본이 된다는 의미이다. 즉 지도적인 위...",
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=188&menu_no=3107&bno=5521&page=1",
+      "category": "고전 에세이"
+    },
+    {
+      "id": "w186-b5437-m3071",
+      "issueNo": 149,
+      "issueLabel": "149호",
+      "issueDateLabel": "대순143년(2013) 10월",
+      "webzineId": 186,
+      "order": 14,
+      "originalCategory": "고전에세이",
+      "title": "문과즉희(聞過則喜)",
+      "author": "연구원 전성기",
+      "summary": "문과즉희(聞過則喜) 연구원 전성기 ‘문과즉희’는 들을 문(聞), 허물 과(過), 곧 즉(則), 기뻐할 희(喜)라는 네 글자로 구성되어 있고 그 의미는 자신의 허물을 들으면 기뻐한다는 뜻이다. 곧 잘못을 저질렀을 때 비판을 기꺼이 받아들인다는 뜻이다. ...",
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=186&menu_no=3071&bno=5437&page=1",
+      "category": "고전 에세이"
     },
     {
       "id": "w168-b4850-m2709",
@@ -274,11 +406,12 @@
       "issueDateLabel": "대순142년(2012) 4월",
       "webzineId": 168,
       "order": 14,
-      "category": "고전 에세이",
+      "originalCategory": "고전 에세이",
       "title": "청백리(淸白吏)",
       "author": "연구위원 염장선",
       "summary": "청백리(淸白吏) 연구위원 염장선 청백리(淸白吏)는 재물에 대한 욕심이 없이 곧고 깨끗한 관리라는 뜻이며 관직 수행 능력과 청렴(淸廉) &#8901; 근검(勤儉) &#8901; 도덕(道德) &#8901; 경효(敬孝) &#8901; 인의(仁義) 등의 덕목...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=168&menu_no=2709&bno=4850&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=168&menu_no=2709&bno=4850&page=1",
+      "category": "고전 에세이"
     },
     {
       "id": "w167-b4819-m2690",
@@ -287,11 +420,12 @@
       "issueDateLabel": "대순142년(2012) 3월",
       "webzineId": 167,
       "order": 17,
-      "category": "고전 에세이",
+      "originalCategory": "고전 에세이",
       "title": "문이졸진(文以拙進) 도이졸성(道以拙成)",
       "author": "연구위원 박영수",
       "summary": "문이졸진(文以拙進) 도이졸성(道以拙成) 연구위원 박영수 ‘문이졸진(文以拙進) 도이졸성(道以拙成)’은 홍자성(洪自誠)의 『채근담[菜根譚(萬曆本)]』 「후집(後集)」 93장에 나오는 글귀로 문장은 서툰 데서 나아감이 있고 도는 순박함으로써 이룬다는 의미다...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=167&menu_no=2690&bno=4819&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=167&menu_no=2690&bno=4819&page=1",
+      "category": "고전 에세이"
     },
     {
       "id": "w165-b4780-m2670",
@@ -300,11 +434,12 @@
       "issueDateLabel": "대순142년(2012) 2월",
       "webzineId": 165,
       "order": 19,
-      "category": "고전 에세이",
+      "originalCategory": "고전 에세이",
       "title": "권권복응(拳拳服膺)",
       "author": "글 교무부",
       "summary": "권권복응(拳拳服膺) 글 교무부 권권복응(拳拳服膺)의 권권(拳拳)은 ‘소중히 받들어 힘써 지킨다’는 뜻이고 복응(服膺)은 ‘심중(心中)에 각인하여 잠시도 잊지 않는다’는 뜻이다. 권(拳)의 자전적 의미에는 ‘주먹’ 이외에 ‘부지런히 힘쓰다, 소중히 받들...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=165&menu_no=2670&bno=4780&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=165&menu_no=2670&bno=4780&page=1",
+      "category": "고전 에세이"
     }
   ]
 }

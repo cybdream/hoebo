@@ -1,10 +1,10 @@
 {
   "version": "20261201.0052",
-  "generatedAt": "2026-12-01T00:52:53.047Z",
+  "generatedAt": "2026-12-12T08:02:31.641Z",
   "source": "https://webzine.daesoon.org/",
   "category": "벽화이야기",
   "categoryId": "cat-47d01974",
-  "articleCount": 11,
+  "articleCount": 14,
   "latestIssueNo": 185,
   "articles": [
     {
@@ -14,11 +14,26 @@
       "issueDateLabel": "대순146년(2016) 9월",
       "webzineId": 224,
       "order": 16,
-      "category": "벽화이야기",
+      "originalCategory": "벽화이야기",
       "title": "세심세성(洗心洗性)",
       "author": "",
       "summary": "세심세성(洗心洗性) 교무부 세심(洗心)은 ‘마음을 깨끗하게 함’이고, 세성(洗性)이란 말은 잘 쓰지 않지만 ‘성품을 깨끗이 한다.’는 것으로, 세심세성(洗心洗性)이란 ‘마음과 성품을 깨끗하게 한다.’는 뜻입니다. 세속에 물들어 오염된 마음과 성품을 본...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=224&menu_no=3801&bno=6874&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=224&menu_no=3801&bno=6874&page=1",
+      "category": "벽화이야기"
+    },
+    {
+      "id": "w212-b6326-m3546",
+      "issueNo": 173,
+      "issueLabel": "173호",
+      "issueDateLabel": "대순145년(2015) 9월",
+      "webzineId": 212,
+      "order": 19,
+      "originalCategory": "벽화 이야기",
+      "title": "겁액(劫厄)을 극복하라",
+      "author": "",
+      "summary": "겁액(劫厄)을 극복하라 글 교무부 여주본부도장 정각원 2층 벽화 이 벽화는 한 사람이 험준한 벼랑을 힘들게 올라가는 장면입니다. 어떤 일을 이루어 가는 과정에 닥치는 겁액을 극복하기 위해 노력하는 과정을 형상화한 것입니다. 겁액(劫厄)이란 어떤 일을 ...",
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=212&menu_no=3546&bno=6326&page=1",
+      "category": "벽화이야기"
     },
     {
       "id": "w209-b6212-m3485",
@@ -27,11 +42,12 @@
       "issueDateLabel": "대순145년(2015) 6월",
       "webzineId": 209,
       "order": 20,
-      "category": "벽화이야기",
+      "originalCategory": "벽화이야기",
       "title": "춘하추동(春夏秋冬)",
       "author": "",
       "summary": "춘하추동(春夏秋冬) 글 교무부 이 벽화는 여주본부도장 자양당의 벽면에 있는 그림입니다. 4계절의 변화를 나타내고 있는 이 그림은 자양당뿐만 아니라 도장 건물 내부나 외부의 벽면에 여러 곳에 그려져 있습니다. 이 단순한 4폭의 그림에는 도(道)적으로 많...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=209&menu_no=3485&bno=6212&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=209&menu_no=3485&bno=6212&page=1",
+      "category": "벽화이야기"
     },
     {
       "id": "w199-b5828-m3284",
@@ -40,11 +56,12 @@
       "issueDateLabel": "대순144년(2014) 9월",
       "webzineId": 199,
       "order": 11,
-      "category": "벽화이야기",
+      "originalCategory": "벽화이야기",
       "title": "호생지덕(好生之德)",
       "author": "",
       "summary": "호생지덕(好生之德) 글 교무부 상제께서는 어려서부터 성품이 원만하시고 관후하시며 남달리 총명하셔서 뭇 사람들로부터 경대를 받으셨도다. 어리실 때부터 나무심기를 즐기고 초목 하나 꺾지 아니하시고 지극히 작은 곤충도 해치지 않으실 만큼 호생의 덕이 두터우...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=199&menu_no=3284&bno=5828&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=199&menu_no=3284&bno=5828&page=1",
+      "category": "벽화이야기"
     },
     {
       "id": "w195-b5684-m3206",
@@ -53,11 +70,12 @@
       "issueDateLabel": "대순144년(2014) 5월",
       "webzineId": 195,
       "order": 13,
-      "category": "벽화이야기",
+      "originalCategory": "벽화이야기",
       "title": "은혜를 저버리지 말라",
       "author": "",
       "summary": "은혜를 저버리지 말라 忘其父者無道 忘其君者無道 忘其師者無道 世無忠 世無孝 世無烈 是故天下皆病 (행록 5장 38절) 이 벽화는 스승이 어린 학동들을 가르치고 있는 그림입니다. 인간은 누구나 이 세상에 태어날 때 아버지의 뼈를 받고 어머니의 살을 받아 출...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=195&menu_no=3206&bno=5684&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=195&menu_no=3206&bno=5684&page=1",
+      "category": "벽화이야기"
     },
     {
       "id": "w189-b5560-m3123",
@@ -66,11 +84,12 @@
       "issueDateLabel": "대순144년(2014) 1월",
       "webzineId": 189,
       "order": 19,
-      "category": "벽화이야기",
+      "originalCategory": "벽화이야기",
       "title": "금의창생(錦衣蒼生)",
       "author": "",
       "summary": "금의창생(錦衣蒼生) 글 교무부 후천에는 사람마다 불로불사하여 장생을 얻으며 궤합을 열면 옷과 밥이 나오며 만국이 화평하여 시기 질투와 전쟁이 끊어지리라. (예시 80절) 후천에는 또 천하가 한집안이 되어 위무와 형벌을 쓰지 않고도 조화로써 창생을 법리...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=189&menu_no=3123&bno=5560&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=189&menu_no=3123&bno=5560&page=1",
+      "category": "벽화이야기"
     },
     {
       "id": "w188-b5519-m3105",
@@ -79,11 +98,12 @@
       "issueDateLabel": "대순143년(2013) 12월",
       "webzineId": 188,
       "order": 19,
-      "category": "벽화이야기",
+      "originalCategory": "벽화이야기",
       "title": "무병장수(無病長壽)",
       "author": "",
       "summary": "무병장수(無病長壽) 글 교무부 후천에는 사람마다 불로불사하여 장생을 얻으며 궤합을 열면 옷과 밥이 나오며 만국이 화평하여 시기 질투와 전쟁이 끊어지리라. (예시 80절) 벽화 ‘무병장수(無病長壽)’는 신선들이 술을 놓고 대작하는 광경을 묘사한 그림입니...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=188&menu_no=3105&bno=5519&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=188&menu_no=3105&bno=5519&page=1",
+      "category": "벽화이야기"
     },
     {
       "id": "w184-b5374-m3033",
@@ -92,11 +112,12 @@
       "issueDateLabel": "대순143년(2013) 8월",
       "webzineId": 184,
       "order": 12,
-      "category": "벽화이야기",
+      "originalCategory": "벽화이야기",
       "title": "상부상조(相扶相助)",
       "author": "글 교무부",
       "summary": "상부상조(相扶相助) 글 교무부 남을 잘 되게 함은 상생대도(相生大道)의 기본원리(基本原理)요 구제창생(救濟蒼生)의 근본이념(根本理念)이라. 남을 위해서는 수고(手苦)를 아끼지 말고, 성사(成事)에는 타인(他人)과의 힘을 합(合)하여야 된다는 정신(精神...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=184&menu_no=3033&bno=5374&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=184&menu_no=3033&bno=5374&page=1",
+      "category": "벽화이야기"
     },
     {
       "id": "w176-b5119-m2873",
@@ -105,11 +126,12 @@
       "issueDateLabel": "대순142년(2012) 12월",
       "webzineId": 176,
       "order": 14,
-      "category": "벽화이야기",
+      "originalCategory": "벽화이야기",
       "title": "혈식천추 도덕군자(血食千秋道德君子)",
       "author": "글 교무부",
       "summary": "혈식천추 도덕군자 (血食千秋道德君子) 글 교무부 상제께서 화천하시기 전해 섣달 어느 날 백지에 二十四방위를 돌려 쓰고 복판에 혈식천추 도덕군자(血食千秋道德君子)를 쓰시고 “천지가 간방(艮方)으로부터 시작되었다고 하나 二十四방위에서 한꺼번에 이루어졌느니...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=176&menu_no=2873&bno=5119&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=176&menu_no=2873&bno=5119&page=1",
+      "category": "벽화이야기"
     },
     {
       "id": "w173-b5021-m2808",
@@ -118,11 +140,12 @@
       "issueDateLabel": "대순142년(2012) 9월",
       "webzineId": 173,
       "order": 13,
-      "category": "벽화이야기",
+      "originalCategory": "벽화이야기",
       "title": "오선위기(五仙圍碁)",
       "author": "글 교무부",
       "summary": "오선위기(五仙圍碁) 글 교무부 현하 대세가 오선위기(五仙圍碁)와 같으니 두 신선이 판을 대하고 있느니라. 두 신선은 각기 훈수하는데 한 신선은 주인이라 어느 편을 훈수할 수 없어 수수방관하고 다만 대접할 일만 맡았나니 연사에만 큰 흠이 없이 대접만 빠...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=173&menu_no=2808&bno=5021&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=173&menu_no=2808&bno=5021&page=1",
+      "category": "벽화이야기"
     },
     {
       "id": "w170-b4921-m2746",
@@ -131,11 +154,26 @@
       "issueDateLabel": "대순142년(2012) 6월",
       "webzineId": 170,
       "order": 18,
-      "category": "벽화이야기",
+      "originalCategory": "벽화이야기",
       "title": "선녀직금(仙女織錦)",
       "author": "글 교무부",
       "summary": "선녀직금(仙女織錦) 글 교무부 선녀직금이란 선녀가 베틀로 비단옷감을 짠다는 뜻입니다. 비단옷감은 비단 실의 씨줄(가로줄)과 날줄(세로줄)이 서로 교차하며 직조됩니다. 이때 씨줄이나 날줄의 실의 가닥을 ‘올’이라 하는데, 실이나 줄의 가닥을 세는 단위로...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=170&menu_no=2746&bno=4921&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=170&menu_no=2746&bno=4921&page=1",
+      "category": "벽화이야기"
+    },
+    {
+      "id": "w169-b4879-m2725",
+      "issueNo": 132,
+      "issueLabel": "132호",
+      "issueDateLabel": "대순142년(2012) 5월",
+      "webzineId": 169,
+      "order": 12,
+      "originalCategory": "벽화 이야기",
+      "title": "상호이해(相互理解)",
+      "author": "글 교무부",
+      "summary": "상호이해(相互理解) 글 교무부 트집을 잡고 싸우려는 사람에게 마음을 누그리고 지는 사람이 상등 사람이고 복된 사람이니라. 분에 이기지 못하여 어울려 싸우는 자는 하등 사람이니 신명의 도움을 받지 못하리라. 어찌 잘 되기를 바라리오. (교법 1장 55절...",
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=169&menu_no=2725&bno=4879&page=1",
+      "category": "벽화이야기"
     },
     {
       "id": "w165-b4777-m2666",
@@ -144,11 +182,26 @@
       "issueDateLabel": "대순142년(2012) 2월",
       "webzineId": 165,
       "order": 15,
-      "category": "벽화이야기",
+      "originalCategory": "벽화이야기",
       "title": "보은상생(報恩相生)",
       "author": "",
       "summary": "보은상생(報恩相生) 글 교무부 이 벽화의 제목은 ‘보은상생(報恩相生)’입니다. 아버지가 산에서 나무를 해서 집으로 돌아오는 길에 아들이 달려나와 마중하는 모습입니다. 아마도 아들이 “아버지, 그 지게 이리 주세요. 제가 지고 갈께요!” 하고 외치는 것...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=165&menu_no=2666&bno=4777&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=165&menu_no=2666&bno=4777&page=1",
+      "category": "벽화이야기"
+    },
+    {
+      "id": "w164-b4742-m2645",
+      "issueNo": 128,
+      "issueLabel": "128호",
+      "issueDateLabel": "대순142년(2012) 1월",
+      "webzineId": 164,
+      "order": 14,
+      "originalCategory": "벽화 이야기",
+      "title": "해원상생(解&#20900;相生)",
+      "author": "글 교무부 연구실",
+      "summary": "해원상생(解 &#20900; 相生) 글 교무부 연구실 우리 도장에는 많은 벽화가 있습니다. 인류의 문화유산에서 벽화나 그림이 차지하는 비중은 적지 않습니다. 세계적으로 유명한 벽화와 그림은 일일이 헤아릴 수 없을 정도로 많습니다. 벽화와 그림은 인류의...",
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=164&menu_no=2645&bno=4742&page=1",
+      "category": "벽화이야기"
     }
   ]
 }

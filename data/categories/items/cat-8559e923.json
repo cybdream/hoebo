@@ -1,0 +1,39 @@
+{
+  "version": "20261201.0052",
+  "generatedAt": "2026-12-12T08:02:31.673Z",
+  "source": "https://webzine.daesoon.org/",
+  "category": "대순사상과 21세기",
+  "categoryId": "cat-8559e923",
+  "articleCount": 2,
+  "latestIssueNo": 64,
+  "articles": [
+    {
+      "id": "w60-b782-m1014",
+      "issueNo": 64,
+      "issueLabel": "64호",
+      "issueDateLabel": "대순129년(1999) 5월",
+      "webzineId": 60,
+      "order": 6,
+      "originalCategory": "대순사상과 21세기(II)",
+      "title": "대순사상과 21세기(Ⅱ)",
+      "author": "백경갑 <대진대학교ㆍ전자공학과교수>",
+      "summary": "대순사상과 21세기( Ⅱ ) 생명윤리의 재조명 대순(大巡)은 보다 큰「나」에 이르는 우주적 생명윤리관 확립의 시금석 백경갑 <대진대학교ㆍ전자공학과교수> 인간의 실천적 특질 누구에게나 자신에게 소중한 사람들이 있기 마련이다. 스스로 소중하게 생각하는 사...",
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=60&menu_no=1014&bno=782&page=1",
+      "category": "대순사상과 21세기"
+    },
+    {
+      "id": "w61-b924-m1037",
+      "issueNo": 63,
+      "issueLabel": "63호",
+      "issueDateLabel": "대순129년(1999) 3월",
+      "webzineId": 61,
+      "order": 6,
+      "originalCategory": "대순사상과 21세기(I)",
+      "title": "大巡思想과 21세기(Ⅰ)",
+      "author": "백경갑< 대진대학교ㆍ전자공학과 교수>",
+      "summary": "大巡思想과 21세기(Ⅰ) 백경갑< 대진대학교ㆍ전자공학과 교수> 20세기 후반에 나타난 과학관에 견주어보면, 비결정론적인 세계관이 과거 어느 시기보다 강하게 대두되었다고 할 수 있다. 또한 환원주의적 과학 프로그램에 대한 반항이 거세게 제기되었고, 각 ...",
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=61&menu_no=1037&bno=924&page=1",
+      "category": "대순사상과 21세기"
+    }
+  ]
+}

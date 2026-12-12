@@ -1,6 +1,6 @@
 {
   "version": "20261201.0052",
-  "generatedAt": "2026-12-01T00:52:53.074Z",
+  "generatedAt": "2026-12-12T08:02:31.669Z",
   "source": "https://webzine.daesoon.org/",
   "category": "춘계대순한마당 취재",
   "categoryId": "cat-fcf887ac",
@@ -14,11 +14,12 @@
       "issueDateLabel": "대순138년(2008) 5월",
       "webzineId": 41,
       "order": 21,
-      "category": "춘계대순한마당 취재",
+      "originalCategory": "춘계대순한마당 취재",
       "title": "화합과 열정으로",
       "author": "",
       "summary": "",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=41&menu_no=588&bno=837&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=41&menu_no=588&bno=837&page=1",
+      "category": "춘계대순한마당 취재"
     }
   ]
 }

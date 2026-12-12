@@ -1,6 +1,6 @@
 {
   "version": "20261201.0052",
-  "generatedAt": "2026-12-01T00:52:53.008Z",
+  "generatedAt": "2026-12-12T08:02:31.611Z",
   "source": "https://webzine.daesoon.org/",
   "category": "분당제생병원 자원봉사자 모집",
   "categoryId": "cat-57a580b4",
@@ -14,11 +14,12 @@
       "issueDateLabel": "대순155년(2025) 9월",
       "webzineId": 341,
       "order": 16,
-      "category": "분당제생병원 자원봉사자 모집",
+      "originalCategory": "분당제생병원 자원봉사자 모집",
       "title": "2025년 하반기 신규 자원봉사자 모집",
       "author": "",
       "summary": "2025년 하반기 신규 자원봉사자 모집",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=341&menu_no=5613&bno=10460&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=341&menu_no=5613&bno=10460&page=1",
+      "category": "분당제생병원 자원봉사자 모집"
     }
   ]
 }

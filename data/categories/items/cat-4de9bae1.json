@@ -1,6 +1,6 @@
 {
   "version": "20261201.0052",
-  "generatedAt": "2026-12-01T00:52:53.017Z",
+  "generatedAt": "2026-12-12T08:02:31.620Z",
   "source": "https://webzine.daesoon.org/",
   "category": "대순문예 수상작 발표",
   "categoryId": "cat-4de9bae1",
@@ -14,11 +14,12 @@
       "issueDateLabel": "대순151년(2021) 11월",
       "webzineId": 293,
       "order": 18,
-      "category": "대순문예 수상작 발표",
+      "originalCategory": "대순문예 수상작 발표",
       "title": "2021년 제13회 대순문예공모전 수상작 발표",
       "author": "",
       "summary": "2021년 제13회 대순문예공모전 수상작 발표 운문 부문 수상작 시상 순위",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=293&menu_no=4979&bno=9227&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=293&menu_no=4979&bno=9227&page=1",
+      "category": "대순문예 수상작 발표"
     }
   ]
 }

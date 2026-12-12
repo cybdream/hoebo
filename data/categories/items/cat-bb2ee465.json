@@ -1,6 +1,6 @@
 {
   "version": "20261201.0052",
-  "generatedAt": "2026-12-01T00:52:53.077Z",
+  "generatedAt": "2026-12-12T08:02:31.672Z",
   "source": "https://webzine.daesoon.org/",
   "category": "2007 춘계체육대회",
   "categoryId": "cat-bb2ee465",
@@ -14,11 +14,12 @@
       "issueDateLabel": "대순137년(2007) 6월",
       "webzineId": 53,
       "order": 14,
-      "category": "2007 춘계체육대회",
+      "originalCategory": "2007 춘계체육대회",
       "title": "2007 춘계체육대회 _ 여주본부도장",
       "author": "",
       "summary": "2007 춘계체육대회 _ 여주본부도장 개회식 (좌)선수대표선서, (우) 안동 장기자랑 (좌)부전 장기자랑, (우) 연합 장기자랑 금릉 장기자랑 연합 1 장기자랑 (좌) 5 ㎞ 단축마라톤 완주 시상식, (우) 체육대회 사진전 줄다리기 원형무지개 장애물경...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=53&menu_no=845&bno=1625&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=53&menu_no=845&bno=1625&page=1",
+      "category": "2007 춘계체육대회"
     },
     {
       "id": "w53-b7804-m845",
@@ -27,11 +28,12 @@
       "issueDateLabel": "대순137년(2007) 6월",
       "webzineId": 53,
       "order": 15,
-      "category": "2007 춘계체육대회",
+      "originalCategory": "2007 춘계체육대회",
       "title": "2007 춘계체육대회 _ 토성수련도장",
       "author": "",
       "summary": "2007 춘계체육대회 _ 토성수련도장 개회식 여자 축구 청백계주 장기자랑 풍선릴레이 OB 축구 응원전 여자발야구 줄다리기",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=53&menu_no=845&bno=7804&page=2"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=53&menu_no=845&bno=7804&page=2",
+      "category": "2007 춘계체육대회"
     }
   ]
 }

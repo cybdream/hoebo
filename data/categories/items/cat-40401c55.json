@@ -1,10 +1,10 @@
 {
   "version": "20261201.0052",
-  "generatedAt": "2026-12-01T00:52:52.986Z",
+  "generatedAt": "2026-12-12T08:02:31.569Z",
   "source": "https://webzine.daesoon.org/",
   "category": "대순포커스",
   "categoryId": "cat-40401c55",
-  "articleCount": 34,
+  "articleCount": 41,
   "latestIssueNo": 312,
   "articles": [
     {
@@ -14,11 +14,12 @@
       "issueDateLabel": "대순156년(2026) 12월",
       "webzineId": 356,
       "order": 18,
-      "category": "대순포커스",
+      "originalCategory": "대순포커스",
       "title": "오오모토, 친환경 농업 현장을 방문하다",
       "author": "",
       "summary": "오오모토, 친환경 농업 현장을 방문하다_ 출판팀 이공균 10월 11일 일본 교단 오오모토(大本)에서 대순진리회 여주본부도장을 찾았다. 오오모토 가메오카본부 유타 야마다(山田歌) 본부장과 오오모토 평화연구소 야노 히로미(矢野裕己) 수석연구원 포함 총 5...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=356&menu_no=5794&bno=10867&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=356&menu_no=5794&bno=10867&page=1",
+      "category": "대순포커스"
     },
     {
       "id": "w355-b10833-m5781",
@@ -27,11 +28,12 @@
       "issueDateLabel": "대순156년(2026) 10월",
       "webzineId": 355,
       "order": 17,
-      "category": "대순포커스",
+      "originalCategory": "대순포커스",
       "title": "대진국제자원봉사단의 도깨비방망이 마음까지 채우는 덕천면 공유냉장고",
       "author": "",
       "summary": "대진국제자원봉사단의 도깨비방망이 마음까지 채우는 덕천면 공유냉장고 출판팀 차익제 ▲ 덕천면 공유냉장고 “오늘은 어떤 맛있는 음식으로 채워질까?” 정읍시 덕천면의 공유냉장고가 요즘 부쩍 풍성해졌다. 처음 문을 열었을 때만 해도 주민들이 기부한 소박한 간...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=355&menu_no=5781&bno=10833&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=355&menu_no=5781&bno=10833&page=1",
+      "category": "대순포커스"
     },
     {
       "id": "w354-b10806-m5770",
@@ -40,11 +42,12 @@
       "issueDateLabel": "대순156년(2026) 10월",
       "webzineId": 354,
       "order": 14,
-      "category": "대순포커스",
+      "originalCategory": "대순포커스",
       "title": "상생스테이에 학술 교류를 담다",
       "author": "출판팀 이공균",
       "summary": "상생스테이에 학술 교류를 담다 출판팀 이공균 상생스테이는 외국인을 대상으로 대순진리회의 사상을 알려주고 한국문화를 체험하며 감사와 어울림의 의미를 나누는 프로그램이다. 이 과정에서 상생과 보은의 가치를 이해하고 서로 다른 문화와 종교 속에서 공감대를 ...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=354&menu_no=5770&bno=10806&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=354&menu_no=5770&bno=10806&page=1",
+      "category": "대순포커스"
     },
     {
       "id": "w352-b10754-m5749",
@@ -53,11 +56,12 @@
       "issueDateLabel": "대순156년(2026) 8월",
       "webzineId": 352,
       "order": 16,
-      "category": "대순포커스",
+      "originalCategory": "대순포커스",
       "title": "따지아하오(大家好),성모궁",
       "author": "출판팀",
       "summary": "따지아하오(大家好),성모궁 출판팀 7월 1일부터 7월 5일까지 대만 종교단체 오일성모궁(烏日聖母宮)에서 여주본부도장을 방문하여 상생스테이를 진행했다. 방문단은 정국남(鄭國南) 주지와 학생 5명으로 구성됐다. 이번 방문은 지난 1월 대만에서 진행한 한ㆍ...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=352&menu_no=5749&bno=10754&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=352&menu_no=5749&bno=10754&page=1",
+      "category": "대순포커스"
     },
     {
       "id": "w344-b10529-m5648",
@@ -66,11 +70,12 @@
       "issueDateLabel": "대순155년(2025) 12월",
       "webzineId": 344,
       "order": 19,
-      "category": "대순포커스",
+      "originalCategory": "대순포커스",
       "title": "모두가 즐겁고 행복한 나눔",
       "author": "출판팀 김인수",
       "summary": "모두가 즐겁고 행복한 나눔 출판팀 김인수 11월 6일 ‘제5회 2025 후원과 나눔의 행복 大바자회’가 대진청소년수련원 앞마당에서 열렸다. 이날 행사에는 이충우 여주시장, 여주시의회 의원을 비롯한 관내 각 기관장 등 여러 외부 인사가 참여했다. 행사는...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=344&menu_no=5648&bno=10529&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=344&menu_no=5648&bno=10529&page=1",
+      "category": "대순포커스"
     },
     {
       "id": "w342-b10472-m5622",
@@ -79,11 +84,26 @@
       "issueDateLabel": "대순155년(2025) 10월",
       "webzineId": 342,
       "order": 12,
-      "category": "대순포커스",
+      "originalCategory": "대순포커스",
       "title": "おはよう 오오모토, thank you 상생스테이",
       "author": "출판팀 이공균",
       "summary": "おはよう 오오모토, thank you 상생스테이 출판팀 이공균 대순진리회 상생스테이, 미국 캔자스주립대에 이어 이번엔 일본 오오모토에서 종단을 방문했다. 가메오카시 시장 국제업무 고문 야노 히로미(矢野裕巳), 오오모토 국제부 부장 오우와키 토시오미(&...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=342&menu_no=5622&bno=10472&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=342&menu_no=5622&bno=10472&page=1",
+      "category": "대순포커스"
+    },
+    {
+      "id": "w340-b10426-m5600",
+      "issueNo": 296,
+      "issueLabel": "296호",
+      "issueDateLabel": "대순155년(2025) 8월",
+      "webzineId": 340,
+      "order": 17,
+      "originalCategory": "대순 포커스",
+      "title": "‘상생에 머무르다’ 대순진리회 상생스테이",
+      "author": "출판팀 이공균",
+      "summary": "‘상생에 머무르다’ 대순진리회 상생스테이 출판팀 이공균 여주본부도장에서 ‘상생스테이’를 열었다. 상생스테이는 외국인을 대상으로 대순진리회의 사상과 한국문화 체험을 통해 감사와 어울림을 깨닫는 것을 목적으로 하는 프로그램이다. 이 프로그램은 해원상생ㆍ보...",
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=340&menu_no=5600&bno=10426&page=1",
+      "category": "대순포커스"
     },
     {
       "id": "w338-b10369-m5577",
@@ -92,11 +112,12 @@
       "issueDateLabel": "대순155년(2025) 6월",
       "webzineId": 338,
       "order": 18,
-      "category": "대순포커스",
+      "originalCategory": "대순포커스",
       "title": "국제연수원, 현재 건설 중",
       "author": "출판팀 김인수",
       "summary": "국제연수원, 현재 건설 중 출판팀 김인수 2006년 세계종교지도자대회 때 종단에 방문한 이들을 시작으로 대순진리회에 대한 외국 종교단체와 외국 학자들의 관심이 커지고 있다. 대만 정일도(2007)와 중국도교협회 대표단(2012) 및 대만 성모궁(201...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=338&menu_no=5577&bno=10369&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=338&menu_no=5577&bno=10369&page=1",
+      "category": "대순포커스"
     },
     {
       "id": "w332-b10199-m5499",
@@ -105,11 +126,12 @@
       "issueDateLabel": "대순155년(2025) 1월",
       "webzineId": 332,
       "order": 23,
-      "category": "대순포커스",
+      "originalCategory": "대순포커스",
       "title": "동지 팥죽에 담긴 정성",
       "author": "출판팀 임정화",
       "summary": "동지 팥죽에 담긴 정성 출판팀 임정화 올해도 어김없이 동짓날 도장에서 팥죽을 먹는다. 그런데 팥죽 먹는 시간이 매년 다르다. 왜냐하면 매해 동지가 시작되는 입기시각이 다르기 때문이다. 지구는 1년 동안 태양 주위를 한 바퀴 도는데 이 궤도를 황도(黃道...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=332&menu_no=5499&bno=10199&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=332&menu_no=5499&bno=10199&page=1",
+      "category": "대순포커스"
     },
     {
       "id": "w332-b10201-m5499",
@@ -118,11 +140,12 @@
       "issueDateLabel": "대순155년(2025) 1월",
       "webzineId": 332,
       "order": 24,
-      "category": "대순포커스",
+      "originalCategory": "대순포커스",
       "title": "10년의 온정, 따뜻한 배달",
       "author": "출판팀",
       "summary": "10년의 온정, 따뜻한 배달 출판팀 굽이굽이 골목을 돌다가 양쪽에 주차된 차 사이로 조심스레 곡예를 탄다. 좁은 길 안으로 들어갔다가 그대로 후진하여 쭈욱 나오기도 하며, 집도 절도 보이지 않는 막다른 곳에 다다르기도 한다. 숨겨져 있는 샛길, 그 길...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=332&menu_no=5499&bno=10201&page=2"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=332&menu_no=5499&bno=10201&page=2",
+      "category": "대순포커스"
     },
     {
       "id": "w331-b10160-m5486",
@@ -131,11 +154,12 @@
       "issueDateLabel": "대순154년(2024) 12월",
       "webzineId": 331,
       "order": 18,
-      "category": "대순포커스",
+      "originalCategory": "대순포커스",
       "title": "베트남 의료봉사를 가다",
       "author": "출판팀",
       "summary": "베트남 의료봉사를 가다 출판팀 아프면 참 서럽다. 무슨 병인지 알기라도 하면 좋으련만, 진료받을 병원조차 없다면 정말 암담하다. 의료지식이 있는 누군가가 와주기만 한다면 꼭두새벽 걸음을 해서라도 갈 것이다. 대진국제자원봉사단(이하 디바)과 대진의료재단...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=331&menu_no=5486&bno=10160&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=331&menu_no=5486&bno=10160&page=1",
+      "category": "대순포커스"
     },
     {
       "id": "w331-b10161-m5486",
@@ -144,11 +168,12 @@
       "issueDateLabel": "대순154년(2024) 12월",
       "webzineId": 331,
       "order": 19,
-      "category": "대순포커스",
+      "originalCategory": "대순포커스",
       "title": "베트남 랑선성 의료봉사를 다녀와서",
       "author": "",
       "summary": "베트남 랑선성 의료봉사를 다녀와서 분당제생병원 치과센터 수석 치위생사 김태희 분당제생병원 의료봉사팀은 지난 10월 8일에서 12일까지 일정으로 베트남의 북부 중국 접경지역인 랑선성으로 의료봉사를 다녀왔습니다. 저는 치과위생사 18년 차로 분당제생병원에...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=331&menu_no=5486&bno=10161&page=2"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=331&menu_no=5486&bno=10161&page=2",
+      "category": "대순포커스"
     },
     {
       "id": "w330-b10126-m5472",
@@ -157,11 +182,12 @@
       "issueDateLabel": "대순154년(2024) 11월",
       "webzineId": 330,
       "order": 16,
-      "category": "대순포커스",
+      "originalCategory": "대순포커스",
       "title": "대진국제자원봉사단의 정을 나누는 식탁",
       "author": "출판팀",
       "summary": "대진국제자원봉사단의 정을 나누는 식탁 출판팀 우리 민족의 대표적 정서를 ‘정(情)’이라고 하는데 반대할 사람은 그리 많지 않다. ‘정’의 표현 중에서도 유독 많이 쓰는 표현이 “밥 한번 같이 먹자”, “언제 밥 한번 먹어야지”이다. 우리에게 ‘밥 한번...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=330&menu_no=5472&bno=10126&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=330&menu_no=5472&bno=10126&page=1",
+      "category": "대순포커스"
     },
     {
       "id": "w327-b10050-m5433",
@@ -170,11 +196,12 @@
       "issueDateLabel": "대순154년(2024) 8월",
       "webzineId": 327,
       "order": 21,
-      "category": "대순포커스",
+      "originalCategory": "대순포커스",
       "title": "2024 대학생 하계수강",
       "author": "출판팀 임정화",
       "summary": "2024 대학생 하계수강 출판팀 임정화 2024학년도 대학생 하계수강이 6월 24일부터 26일까지 2박 3일간 열렸다. 대진대학교 교정원이 주관하고 대진청소년수련원에서 진행한 이번 수강에는 90여 명의 대학생이 참여했다. 첫째 날은 상제님에 대한 강의...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=327&menu_no=5433&bno=10050&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=327&menu_no=5433&bno=10050&page=1",
+      "category": "대순포커스"
     },
     {
       "id": "w325-b9990-m5404",
@@ -183,11 +210,12 @@
       "issueDateLabel": "대순154년(2024) 6월",
       "webzineId": 325,
       "order": 22,
-      "category": "대순포커스",
+      "originalCategory": "대순포커스",
       "title": "해외구호자선사업의 두 번째 이륙 캄보디아로 상생이 착륙하다",
       "author": "",
       "summary": "해외구호자선사업의 두 번째 이륙 캄보디아로 상생이 착륙하다 출판팀 한상덕 대진국제자원봉사단(이하 디바)이 올해 3월 캄보디아에서 본격적인 구호자선사업을 시작했다. 이번 출장은 작년 11월에 있었던 현지 조사와 연계된 활동으로 캄보디아 시엠립(Siem ...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=325&menu_no=5404&bno=9990&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=325&menu_no=5404&bno=9990&page=1",
+      "category": "대순포커스"
     },
     {
       "id": "w324-b9958-m5384",
@@ -196,11 +224,40 @@
       "issueDateLabel": "대순154년(2024) 5월",
       "webzineId": 324,
       "order": 17,
-      "category": "대순포커스",
+      "originalCategory": "대순포커스",
       "title": "간사, 정화(淨化)하다",
       "author": "출판팀 임정화",
       "summary": "간사, 정화(淨化)하다 출판팀 임정화 치성을 모시고 본전 4층에 배례를 드리러 올라갔는데 우연히 앞줄에 서게 되었다. 배례 후 “거수(擧首)” 구령에 고개를 살며시 들었는데 진설된 치성 음식이 눈에 들어왔다. 고기가 켜켜이 쌓인 위로 소머리가 보였는데...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=324&menu_no=5384&bno=9958&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=324&menu_no=5384&bno=9958&page=1",
+      "category": "대순포커스"
+    },
+    {
+      "id": "w321-b9877-m5340",
+      "issueNo": 277,
+      "issueLabel": "277호",
+      "issueDateLabel": "대순154년(2024) 2월",
+      "webzineId": 321,
+      "order": 16,
+      "originalCategory": "대순포커스Ⅰ",
+      "title": "대진국제자원봉사단, 4일간의 러브하우스",
+      "author": "출판팀 임정화",
+      "summary": "대진국제자원봉사단, 4일간의 러브하우스 출판팀 임정화 대진국제자원봉사단(이하 디바)은 대순진리회의 3대 중요사업 중 하나인 구호자선사업의 추진에 앞장서 활동하고 있다. 디바의 주요 활동 중 취약계층을 위한 주거환경개선은 여주시, 포천시, 고성군에서 진...",
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=321&menu_no=5340&bno=9877&page=1",
+      "category": "대순포커스"
+    },
+    {
+      "id": "w321-b9878-m5341",
+      "issueNo": 277,
+      "issueLabel": "277호",
+      "issueDateLabel": "대순154년(2024) 2월",
+      "webzineId": 321,
+      "order": 17,
+      "originalCategory": "대순포커스Ⅱ",
+      "title": "대진국제자원봉사단, 긴 여정과 결실",
+      "author": "출판팀 이공균",
+      "summary": "대진국제자원봉사단, 긴 여정과 결실 출판팀 이공균 종단 대순진리회에서 대진국제자원봉사단이 발족한 지 10년이 훌쩍 지났다. 1972년 도전님께서는 구호자선사업, 사회복지사업, 교육사업을 종단 3대 중요사업으로 정하시고, 종단의 연간예산 70%를 편성해...",
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=321&menu_no=5341&bno=9878&page=1",
+      "category": "대순포커스"
     },
     {
       "id": "w319-b9825-m5316",
@@ -209,11 +266,12 @@
       "issueDateLabel": "대순153년(2023) 12월",
       "webzineId": 319,
       "order": 18,
-      "category": "대순포커스",
+      "originalCategory": "대순포커스",
       "title": "제15회 대순문예공모전 Begin Again",
       "author": "출판팀 이공균",
       "summary": "제15회 대순문예공모전 Begin Again 출판팀 이공균 ▲ 식전 행사 시조창 공연(좌) ▲ 교무부장의 축사(우) 나이가 들수록 짧아지는 가을이 아쉬워지는 건 소싯적 몰랐던 가을의 정취를 더 깊게 느낄 수 있어서이다. 가을 도장의 풍경이 마음속에 진...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=319&menu_no=5316&bno=9825&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=319&menu_no=5316&bno=9825&page=1",
+      "category": "대순포커스"
     },
     {
       "id": "w319-b9826-m5316",
@@ -222,11 +280,12 @@
       "issueDateLabel": "대순153년(2023) 12월",
       "webzineId": 319,
       "order": 19,
-      "category": "대순포커스",
+      "originalCategory": "대순포커스",
       "title": "떡잎부터 남다른 우리 김장배추",
       "author": "출판팀",
       "summary": "떡잎부터 남다른 우리 김장배추 출판팀 ▲ 여주본부도장 인근(여주시 적금리 소재) 배추 밭과 속이 꽉 찬 배추 (2023년 11월 16일) 입동(立冬)이 지나고 도장에서는 겨울나기를 위해 김장을 준비한다. 김장을 하루 앞두고 배추 수확하는 날, 오전부터...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=319&menu_no=5316&bno=9826&page=2"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=319&menu_no=5316&bno=9826&page=2",
+      "category": "대순포커스"
     },
     {
       "id": "w315-b9719-m5259",
@@ -235,11 +294,26 @@
       "issueDateLabel": "대순153년(2023) 8월",
       "webzineId": 315,
       "order": 14,
-      "category": "대순포커스",
+      "originalCategory": "대순포커스",
       "title": "3년 만에 찾아온 대순캠프 연극, 그 현장을 가다",
       "author": "출판팀 김대현",
       "summary": "3년 만에 찾아온 대순캠프 연극, 그 현장을 가다 출판팀 김대현 코로나19로 인한 3년의 공백을 깨고 대순캠프 상생연극이 8월에 재개된다. 모처럼의 반가운 소식에 리허설 현장을 찾았다. 이번 공연의 제목은 ‘2023 척 풀러 온 그대’, 척과 해원에 ...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=315&menu_no=5259&bno=9719&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=315&menu_no=5259&bno=9719&page=1",
+      "category": "대순포커스"
+    },
+    {
+      "id": "w313-b9667-m5225",
+      "issueNo": 269,
+      "issueLabel": "269호",
+      "issueDateLabel": "대순153년(2023) 6월",
+      "webzineId": 313,
+      "order": 12,
+      "originalCategory": "대순 포커스",
+      "title": "상부상조를 ‘보다’",
+      "author": "출판팀 염장선",
+      "summary": "상부상조를 ‘보다’ 출판팀 염장선 5월 19일 아직은 아침 바람이 쌀쌀한 초여름 새벽, 회관 마당에 모인 임원들의 모습이 다채롭다. 꽃무늬 넓은 챙모자와 고무줄 바지, 수산시장에서나 볼법한 가슴까지 오는 장화 등등. 심지어 장화 색깔도 다 다르다. 코...",
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=313&menu_no=5225&bno=9667&page=1",
+      "category": "대순포커스"
     },
     {
       "id": "w308-b9566-m5170",
@@ -248,11 +322,12 @@
       "issueDateLabel": "대순153년(2023) 1월",
       "webzineId": 308,
       "order": 16,
-      "category": "대순포커스",
+      "originalCategory": "대순포커스",
       "title": "봉사란, 돕는 것이 아닌 서로 의지하는 마음 대진국제자원봉사단",
       "author": "출판팀",
       "summary": "봉사란, 돕는 것이 아닌 서로 의지하는 마음 대진국제자원봉사단 출판팀 “디바의 상생하고자 하는 마음에 사람들의 마음이 더해지다 보니 지금은 소속이 달라도 100명이 넘는 인원이 함께 활동합니다. 사람을 도우려 봉사를 시작했지만 주는 사람도, 받는 사람...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=308&menu_no=5170&bno=9566&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=308&menu_no=5170&bno=9566&page=1",
+      "category": "대순포커스"
     },
     {
       "id": "w307-b9542-m5158",
@@ -261,11 +336,12 @@
       "issueDateLabel": "대순152년(2022) 12월",
       "webzineId": 307,
       "order": 16,
-      "category": "대순포커스",
+      "originalCategory": "대순포커스",
       "title": "디바, 코이카의 상생 개발 협력 ‘2023년도 시민사회협력프로그램’ 선정",
       "author": "대진국제자원봉사단",
       "summary": "디바, 코이카의 상생 개발 협력 ‘2023년도 시민사회협력프로그램’ 선정 대진국제자원봉사단 11월 8일, 대진국제자원봉사단(이하 디바)이 한국국제협력단(Korea International Cooperation Agency, 이하 코이카)에서 주관한 ‘...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=307&menu_no=5158&bno=9542&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=307&menu_no=5158&bno=9542&page=1",
+      "category": "대순포커스"
     },
     {
       "id": "w304-b9468-m5119",
@@ -274,11 +350,54 @@
       "issueDateLabel": "대순152년(2022) 9월",
       "webzineId": 304,
       "order": 10,
-      "category": "대순포커스",
+      "originalCategory": "대순포커스",
       "title": "다시 한번 세상으로의 도약, 대진국제자원봉사단",
       "author": "",
       "summary": "다시 한번 세상으로의 도약, 대진국제자원봉사단 출판팀 ▲ 베트남 NGO 활동허가서 대진국제자원봉사단(이하 디바)은 2018년에 ‘베트남 NGO 활동허가서’를 취득 후(《대순회보》 212호 「대순포커스」 참고) 지금까지 베트남에서 활발하게 활동하고 있다...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=304&menu_no=5119&bno=9468&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=304&menu_no=5119&bno=9468&page=1",
+      "category": "대순포커스"
+    },
+    {
+      "id": "w292-b9199-m4961",
+      "issueNo": 248,
+      "issueLabel": "248호",
+      "issueDateLabel": "대순151년(2021) 10월",
+      "webzineId": 292,
+      "order": 13,
+      "originalCategory": "대순 포커스",
+      "title": "영상으로 나누는 도담 가족 동화 “별똥별”",
+      "author": "출판팀 이공균",
+      "summary": "영상으로 나누는 도담 가족 동화 “별똥별” 출판팀 이공균 코로나19가 장기화되면서 여주본부도장을 방문하기 어렵게 됐다. 연락하고 지내는 도인들도 매번 ‘도장에는 언제 갈 수 있냐’라는 질문으로 아쉬움을 토로한다. 이런 연락 중에서도 가장 안타까웠던 부...",
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=292&menu_no=4961&bno=9199&page=1",
+      "category": "대순포커스"
+    },
+    {
+      "id": "w291-b9176-m4947",
+      "issueNo": 247,
+      "issueLabel": "247호",
+      "issueDateLabel": "대순151년(2021) 9월",
+      "webzineId": 291,
+      "order": 8,
+      "originalCategory": "대순 포커스",
+      "title": "대진국제자원봉사단-vol.2 국내팀을 만나다",
+      "author": "출판팀 한상덕",
+      "summary": "대진국제자원봉사단 vol.2 국내팀을 만나다 출판팀 한상덕 ▲ ① 여주시 수제 마스크 10만장 기증 ▼ ② 마스크 제작 현장 대진국제자원봉사단(Daejin International Volunteers Association, 이하 디바)은 종단의 3대 ...",
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=291&menu_no=4947&bno=9176&page=1",
+      "category": "대순포커스"
+    },
+    {
+      "id": "w290-b9157-m4933",
+      "issueNo": 246,
+      "issueLabel": "246호",
+      "issueDateLabel": "대순151년(2021) 8월",
+      "webzineId": 290,
+      "order": 10,
+      "originalCategory": "대순 포커스",
+      "title": "대진국제자원봉사단-vol.1 국제팀을 만나다",
+      "author": "출판팀 한상덕",
+      "summary": "대진국제자원봉사단 vol.1 국제팀을 만나다 출판팀 한상덕 ▲ ① 상생의 집 4호, 완성된 집을 바라보는 집 주인 라 티 마오씨, ② 재건축 전 천장, ③ 재건축 전 집 대진국제자원봉사단(Daejin International Volunteers Ass...",
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=290&menu_no=4933&bno=9157&page=1",
+      "category": "대순포커스"
     },
     {
       "id": "w274-b8782-m4724",
@@ -287,11 +406,12 @@
       "issueDateLabel": "대순150년(2020) 5월",
       "webzineId": 274,
       "order": 9,
-      "category": "대순포커스",
+      "originalCategory": "대순포커스",
       "title": "코로나 19, 지역 사회와 함께 극복하는 대진국제자원봉사단",
       "author": "출판팀",
       "summary": "코로나 19, 지역 사회와 함께 극복하는 대진국제자원봉사단 출판팀 코로나19, 작년 12월 중국 우한에서 발생해서 전 세계로 퍼져나간 호흡기 감염병이다. 감염자의 비말(침방울)이 호흡기나 점막으로 들어가서 전염된다. 그래서 코로나19의 예방수칙 첫 번...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=274&menu_no=4724&bno=8782&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=274&menu_no=4724&bno=8782&page=1",
+      "category": "대순포커스"
     },
     {
       "id": "w258-b8340-m4502",
@@ -300,11 +420,12 @@
       "issueDateLabel": "대순149년(2019) 5월",
       "webzineId": 258,
       "order": 14,
-      "category": "대순포커스",
+      "originalCategory": "대순포커스",
       "title": "토성 산불, 진화의 현장에서",
       "author": "",
       "summary": "토성 산불, 진화의 현장에서 연구원 이호열 ▲ 2019년 4월 5일 오후 3시경 촬영 지난 4월 4일 강원도 고성, 속초, 인제 등에서 발생한 산불은 여의도 2배에 이르는 면적에 번지며 임야 530ha, 주택 510채, 공공시설 148곳, 축사 71동...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=258&menu_no=4502&bno=8340&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=258&menu_no=4502&bno=8340&page=1",
+      "category": "대순포커스"
     },
     {
       "id": "w258-b8355-m4502",
@@ -313,11 +434,12 @@
       "issueDateLabel": "대순149년(2019) 5월",
       "webzineId": 258,
       "order": 15,
-      "category": "대순포커스",
+      "originalCategory": "대순포커스",
       "title": "대야에 담긴 간절함",
       "author": "",
       "summary": "대야에 담긴 간절함 장림 방면 보정 박정숙 지난 4일 금강산토성수련도장에서 수호를 서고 숙소에서 쉬고 있었다. 어두운 시각에 사람들의 웅성거림이 예사롭지 않아 숙소 밖으로 나오니 도장 종의원 담장 너머로 시뻘건 불길이 보였다. 산불은 닥치는 대로 집어...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=258&menu_no=4502&bno=8355&page=2"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=258&menu_no=4502&bno=8355&page=2",
+      "category": "대순포커스"
     },
     {
       "id": "w255-b8204-m4438",
@@ -326,11 +448,12 @@
       "issueDateLabel": "대순149년(2019) 2월",
       "webzineId": 255,
       "order": 26,
-      "category": "대순포커스",
+      "originalCategory": "대순포커스",
       "title": "2019년 대순청소년 동계캠프",
       "author": "",
       "summary": "2019년 대순청소년 동계캠프 \"소소하지만 확실한 상생\"을 소개합니다 대진청소년수련원 지도자 김하은 매년 여름과 겨울 방학 기간에 실시해 온 대순청소년 캠프가 올해도 어김없이 시작되었습니다. 대순청소년 캠프에서는 대순 사상의 핵심 이념인 상생과 훈회 ...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=255&menu_no=4438&bno=8204&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=255&menu_no=4438&bno=8204&page=1",
+      "category": "대순포커스"
     },
     {
       "id": "w252-b8010-m4349",
@@ -339,11 +462,12 @@
       "issueDateLabel": "대순148년(2018) 11월",
       "webzineId": 252,
       "order": 20,
-      "category": "대순포커스",
+      "originalCategory": "대순포커스",
       "title": "대진국제자원봉사단, 베트남 NGO 활동허가서 취득",
       "author": "",
       "summary": "대진국제자원봉사단, 베트남 NGO 활동허가서 취득 출판팀 지난 7월 구호자선을 위한 NGO 사단법인 단체인 대진국제자원봉사단(DAEJIN International Volunteers Association)이 베트남 정부의 총리 직속기관인 인민원조조정위...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=252&menu_no=4349&bno=8010&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=252&menu_no=4349&bno=8010&page=1",
+      "category": "대순포커스"
     },
     {
       "id": "w246-b7789-m4248",
@@ -352,11 +476,12 @@
       "issueDateLabel": "대순148년(2018) 6월",
       "webzineId": 246,
       "order": 24,
-      "category": "대순포커스",
+      "originalCategory": "대순포커스",
       "title": "‘길벗’의 꿈 대순청소년지도자 양성",
       "author": "",
       "summary": "‘길벗’의 꿈 대순청소년지도자 양성 연구원 이공균 ‘아이들 웃음소리가 끊이지 않는 집은 늘 행복하다’라는 말을 종종 듣는다. 미래를 이끌어갈 아이들의 웃음소리가 희망을 품고 있기에 나온 말일 것이다. 대진청소년수련원 개원 이후 이곳에서도 아이들 웃음소...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=246&menu_no=4248&bno=7789&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=246&menu_no=4248&bno=7789&page=1",
+      "category": "대순포커스"
     },
     {
       "id": "w245-b7749-m4229",
@@ -365,11 +490,12 @@
       "issueDateLabel": "대순148년(2018) 5월",
       "webzineId": 245,
       "order": 25,
-      "category": "대순포커스",
+      "originalCategory": "대순포커스",
       "title": "구호자선사업의 새로운 씨앗 직장인 봉사단 ‘대진WelFare’",
       "author": "",
       "summary": "구호자선사업의 새로운 씨앗 직장인 봉사단 ‘대진WelFare’ 출판팀 내가 그의 이름을 불러 주기 전에는 그는 다만 하나의 몸짓에 지나지 않았다 내가 그의 이름을 불러 주었을 때, 그는 나에게로 와서 꽃이 되었다. -김춘수의 ‘꽃’ 중에서 김춘수 님의...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=245&menu_no=4229&bno=7749&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=245&menu_no=4229&bno=7749&page=1",
+      "category": "대순포커스"
     },
     {
       "id": "w244-b7706-m4211",
@@ -378,11 +504,12 @@
       "issueDateLabel": "대순148년(2018) 4월",
       "webzineId": 244,
       "order": 19,
-      "category": "대순포커스",
+      "originalCategory": "대순포커스",
       "title": "어울림의 정월대보름",
       "author": "",
       "summary": "어울림의 정월대보름 연구원 이공균 여주본부도장 밤골, 멀리서 보니 달집 근처로 제법 많은 사람이 북적거린다. 귀밝이술을 나눠주는 부스 옆에는 윷놀이, 팔씨름, 투호 등의 민속놀이가 한창이다. 윷을 잘 던져 경품으로 쌀을 받은 사람과 아쉽게 못 받은 사...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=244&menu_no=4211&bno=7706&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=244&menu_no=4211&bno=7706&page=1",
+      "category": "대순포커스"
     },
     {
       "id": "w241-b7576-m4159",
@@ -391,11 +518,12 @@
       "issueDateLabel": "대순148년(2018) 1월",
       "webzineId": 241,
       "order": 43,
-      "category": "대순포커스",
+      "originalCategory": "대순포커스",
       "title": "김장 날에 뜬 무지개",
       "author": "",
       "summary": "김장 날에 뜬 무지개 연구원 이공균 ▲ 2017. 11. 29. 오후 2시 36분 촬영 김장은 모내기와 더불어 도인들이 모여 화합할 수 있는 큰 행사 중 하나이다. 종단에서는 매년 수천 포기에서 수만 포기의 배추를 김장해서 도인들은 물론, 주변 독거노...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=241&menu_no=4159&bno=7576&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=241&menu_no=4159&bno=7576&page=1",
+      "category": "대순포커스"
     },
     {
       "id": "w240-b7518-m4136",
@@ -404,11 +532,12 @@
       "issueDateLabel": "대순147년(2017) 12월",
       "webzineId": 240,
       "order": 33,
-      "category": "대순포커스",
+      "originalCategory": "대순포커스",
       "title": "주는 행복, 받는 행복 대바자회",
       "author": "",
       "summary": "주는 행복, 받는 행복 대바자회 연구원 이공균 10월 20일, 대순진리회 청소년수련원 앞 광장에서 ‘주는 행복, 받는 행복 대바자회’가 개최됐다. 사회복지법인 대순진리회 복지재단과 대진국제자원봉사단이 주최하고 대진노인복지센터가 주관한 이번 행사에는 원...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=240&menu_no=4136&bno=7518&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=240&menu_no=4136&bno=7518&page=1",
+      "category": "대순포커스"
     },
     {
       "id": "w239-b7472-m4117",
@@ -417,11 +546,12 @@
       "issueDateLabel": "대순147년(2017) 11월",
       "webzineId": 239,
       "order": 31,
-      "category": "대순포커스",
+      "originalCategory": "대순포커스",
       "title": "제9회 대순문예 공모전 “사람 향기”",
       "author": "",
       "summary": "제9회 대순문예 공모전 “사람 향기” 연구원 이공균 난향백리 묵향천리 덕향만리(蘭香百里 墨香千里 德香萬里) “난의 향기는 백 리를 가고 묵의 향기는 천 리를 가지만 덕의 향기는 만 리를 가고도 남는다”는 교무부장(선감 이태열)의 축사와 함께 시작된 제...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=239&menu_no=4117&bno=7472&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=239&menu_no=4117&bno=7472&page=1",
+      "category": "대순포커스"
     },
     {
       "id": "w228-b7035-m3882",
@@ -430,11 +560,12 @@
       "issueDateLabel": "대순147년(2017) 1월",
       "webzineId": 228,
       "order": 19,
-      "category": "대순포커스",
+      "originalCategory": "대순포커스",
       "title": "‘상부상조’의 유산, 김장",
       "author": "",
       "summary": "‘상부상조’의 유산, 김장 연구원 이공균 김장은 여주본부도장에서도 큰 행사로 매년, 직접 키운 배추 4~5만 포기를 많은 도인이 함께 담근다. 올해는 11월 10일부터 12일까지 700여 명의 수도인이 참여해 3일간 4만 포기의 김치를 담갔다. 첫째 ...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=228&menu_no=3882&bno=7035&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=228&menu_no=3882&bno=7035&page=1",
+      "category": "대순포커스"
     },
     {
       "id": "w227-b6991-m3860",
@@ -443,11 +574,12 @@
       "issueDateLabel": "대순146년(2016) 12월",
       "webzineId": 227,
       "order": 18,
-      "category": "대순포커스",
+      "originalCategory": "대순포커스",
       "title": "『전경』 일본어판 출간기념회",
       "author": "",
       "summary": "『전경』 일본어판 출간기념회 2016년 10월 5일 대진대학교의 대진교육관에서는 종단의 경전인 『전경』, 『대순지침』, 『대순진리회요람』의 일본어판 출간 기념회가 거행되었다. 이 자리에서 발표된 출간 기념사, 경과보고 및 축사를 소개함으로써, 참석하지...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=227&menu_no=3860&bno=6991&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=227&menu_no=3860&bno=6991&page=1",
+      "category": "대순포커스"
     }
   ]
 }

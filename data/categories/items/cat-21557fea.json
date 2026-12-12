@@ -1,6 +1,6 @@
 {
   "version": "20261201.0052",
-  "generatedAt": "2026-12-01T00:52:53.073Z",
+  "generatedAt": "2026-12-12T08:02:31.668Z",
   "source": "https://webzine.daesoon.org/",
   "category": "수칙(守則)",
   "categoryId": "cat-21557fea",
@@ -14,11 +14,12 @@
       "issueDateLabel": "대순138년(2008) 11월",
       "webzineId": 35,
       "order": 24,
-      "category": "수칙(守則)",
+      "originalCategory": "수칙(守則)",
       "title": "수칙(守則)",
       "author": "",
       "summary": "",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=35&menu_no=4140&bno=7526&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=35&menu_no=4140&bno=7526&page=1",
+      "category": "수칙(守則)"
     }
   ]
 }

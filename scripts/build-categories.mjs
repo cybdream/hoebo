@@ -37,17 +37,18 @@ async function main() {
     const articles = Array.isArray(issueData.articles) ? issueData.articles : [];
 
     for (const article of articles) {
-      const category = normalizeCategory(article.category);
-      if (!categoryMap.has(category)) {
-        categoryMap.set(category, {
-          category,
-          categoryId: makeCategoryId(category),
+      const originalCategory = normalizeCategory(article.category);
+      const { key, label } = groupCategory(originalCategory);
+      if (!categoryMap.has(key)) {
+        categoryMap.set(key, {
+          labelCounts: new Map(),
           latestIssueNo: Number(issue.issueNo || 0),
           articles: []
         });
       }
 
-      const bucket = categoryMap.get(category);
+      const bucket = categoryMap.get(key);
+      bucket.labelCounts.set(label, (bucket.labelCounts.get(label) || 0) + 1);
       bucket.latestIssueNo = Math.max(bucket.latestIssueNo, Number(issue.issueNo || 0));
       bucket.articles.push({
         id: article.id,
@@ -56,12 +57,23 @@ async function main() {
         issueDateLabel: issue.dateLabel || "",
         webzineId: Number(issue.webzineId || 0),
         order: Number(article.order || 0),
-        category,
+        originalCategory,
         title: article.title || "",
         author: article.author || "",
         summary: article.summary || "",
         sourceUrl: article.sourceUrl || ""
       });
+    }
+  }
+
+  // [KO] 묶인 코너의 표시 이름은 가장 많이 쓰인 표기로 정하고, 기사에도 같은 이름을 붙입니다.
+  // [EN] Name each grouped corner after its most-used spelling and stamp it on its articles.
+  for (const bucket of categoryMap.values()) {
+    const [label] = [...bucket.labelCounts.entries()].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], "ko"))[0];
+    bucket.category = label;
+    bucket.categoryId = makeCategoryId(label);
+    for (const article of bucket.articles) {
+      article.category = label;
     }
   }
 
@@ -74,6 +86,9 @@ async function main() {
 
   const categoriesDir = path.join(outputDir, "categories");
   const itemsDir = path.join(categoriesDir, "items");
+  // [KO] 묶음 규칙이 바뀌면 예전 코너 파일이 남지 않도록 items 폴더를 비우고 다시 만듭니다.
+  // [EN] Recreate the items folder so files from old grouping rules do not linger.
+  await fs.rm(itemsDir, { recursive: true, force: true });
   await fs.mkdir(itemsDir, { recursive: true });
 
   const indexItems = [];
@@ -129,6 +144,27 @@ async function main() {
 function normalizeCategory(value) {
   const text = String(value || "").trim();
   return text.length > 0 ? text : "미분류";
+}
+
+// [KO] 같은 코너의 여러 표기를 하나로 묶습니다.
+//      - 연재 회차 "(71)", 끝 숫자, 로마 숫자(Ⅱ, (II))를 떼고 띄어쓰기 차이는 무시합니다.
+//      - 캠프 공지·일정·소감문은 "대순청소년 캠프", 문예공모전 안내·발표는 "대순문예공모전"으로 모읍니다.
+// [EN] Group spelling variants of the same corner: drop serial numbers and roman numerals,
+//      ignore spacing, and fold camp and literary-contest notices into one corner each.
+function groupCategory(category) {
+  let label = category.replace(/\s+/g, " ").trim();
+  label = label.replace(/\s*[([]\s*(\d+|[IVX]+)\s*[)\]]\s*$/i, "");
+  label = label.replace(/\s*[ⅠⅡⅢⅣⅤⅥⅦⅧⅨⅩ]+\s*$/, "");
+  label = label.replace(/([가-힣])\s*\d+$/, "$1");
+  label = label.trim() || category;
+
+  if (label.includes("캠프")) {
+    label = "대순청소년 캠프";
+  } else if (/문예\s*공모/.test(label)) {
+    label = "대순문예공모전";
+  }
+
+  return { key: label.replace(/\s+/g, ""), label };
 }
 
 // [KO] 카테고리 이름에서 안정적인 짧은 카테고리 ID를 생성합니다.

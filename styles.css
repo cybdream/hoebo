@@ -114,6 +114,19 @@ body {
   color: var(--accent-strong);
 }
 
+.article-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+button.hero-link {
+  border: 0;
+  font: inherit;
+  cursor: pointer;
+}
+
 .hero-link.is-disabled {
   background: #e8e2dc;
   color: #a09488;

@@ -16,11 +16,20 @@ export function createDataController(deps) {
     renderCornerFilterOptions
   } = deps;
 
+  // KO: 데이터 버전을 붙인 URL을 만듭니다. 새 데이터가 들어오면 version이 바뀌어 캐시가 갱신됩니다.
+  // EN: Build a URL tagged with the data version so caches refresh only when data changes.
+  function versionedUrl(url) {
+    const version = state.payload?.version || state.payload?.generatedAt || "";
+    return version ? `${url}?v=${encodeURIComponent(version)}` : url;
+  }
+
   // KO: 기본 인덱스를 읽어 호수 목록 상태를 초기화합니다.
   // EN: Load the main index and initialize issue state.
   async function loadData() {
     try {
-      const response = await fetch(`${indexUrl}?t=${Date.now()}`);
+      // KO: 인덱스는 항상 서버에 재검증(ETag)하고, 나머지 파일은 인덱스 version으로 캐시를 갱신합니다.
+      // EN: Always revalidate the index (ETag); other files are cache-busted by the index version.
+      const response = await fetch(indexUrl, { cache: "no-cache" });
       if (!response.ok) throw new Error(`HTTP ${response.status}`);
       state.payload = await response.json();
     } catch {
@@ -72,7 +81,8 @@ export function createDataController(deps) {
     const issueMeta = state.issues.find((i) => String(i.webzineId) === key);
     if (!issueMeta?.filePath) return;
 
-    const response = await fetch(`data/${issueMeta.filePath}?t=${Date.now()}`);
+    const response = await fetch(versionedUrl(`data/${issueMeta.filePath}`));
+    if (!response.ok) throw new Error(`HTTP ${response.status}`);
     const data = await response.json();
     const articles = data.articles.map((article) => ({
       ...article,
@@ -89,11 +99,13 @@ export function createDataController(deps) {
 
   // KO: 호수 모드/코너 모드를 전환하고 화면 상태를 맞춥니다.
   // EN: Switch between issue and corner modes and align UI state.
-  function switchViewMode(mode) {
+  // KO: preset으로 진입할 코너/기사를 미리 지정할 수 있습니다(공유 링크 복원용).
+  // EN: preset can pre-select a corner/article (used when restoring a shared link).
+  function switchViewMode(mode, preset = {}) {
     if (state.viewMode === mode) return;
     state.viewMode = mode;
-    state.selectedCorner = "";
-    state.selectedArticleId = null;
+    state.selectedCorner = preset.corner || "";
+    state.selectedArticleId = preset.articleId || null;
 
     if (el.cornerFilterField) {
       el.cornerFilterField.hidden = mode !== "corner";
@@ -142,7 +154,7 @@ export function createDataController(deps) {
   // EN: Prepare default corner and list data when entering corner mode.
   async function initializeCornerMode() {
     await loadCategoryIndex();
-    if (!state.selectedCorner) {
+    if (!state.selectedCorner || !getCornerCategories().includes(state.selectedCorner)) {
       state.selectedCorner = getDefaultCorner();
     }
     await ensureSelectedCornerLoaded();
@@ -155,7 +167,7 @@ export function createDataController(deps) {
       return;
     }
 
-    const response = await fetch(`${categoryIndexUrl}?t=${Date.now()}`);
+    const response = await fetch(versionedUrl(categoryIndexUrl));
     if (!response.ok) {
       throw new Error(`HTTP ${response.status}`);
     }
@@ -199,7 +211,7 @@ export function createDataController(deps) {
         return [];
       }
 
-      const response = await fetch(`data/${entry.filePath}?t=${Date.now()}`);
+      const response = await fetch(versionedUrl(`data/${entry.filePath}`));
       if (!response.ok) {
         throw new Error(`HTTP ${response.status}`);
       }
@@ -264,11 +276,21 @@ export function createDataController(deps) {
   function getVisibleCornerCategories() {
     const pinnedCorner = "도전님 훈시";
     const categories = getCornerCategories();
-    if (state.cornerFilter === "all") {
-      return categories;
+    const filtered = state.cornerFilter === "all"
+      ? categories
+      : categories.filter((category) => category === pinnedCorner || category === state.cornerFilter);
+
+    if (!state.query) {
+      return filtered;
     }
 
-    return categories.filter((category) => category === pinnedCorner || category === state.cornerFilter);
+    // KO: 검색어가 있으면 코너 이름이 맞거나, 이미 불러온 코너 기사 중 검색어가 맞는 코너만 남깁니다.
+    // EN: With a query, keep corners whose name matches or whose loaded articles match.
+    return filtered.filter((category) => {
+      if (category.toLowerCase().includes(state.query)) return true;
+      const articles = state.loadedCategoryArticles.get(category);
+      return Array.isArray(articles) && articles.some((article) => article.searchBlob.includes(state.query));
+    });
   }
 
   // KO: 코너 아코디언 항목의 펼침 여부를 판단합니다.

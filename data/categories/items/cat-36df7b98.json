@@ -1,6 +1,6 @@
 {
   "version": "20261201.0052",
-  "generatedAt": "2026-12-01T00:52:53.068Z",
+  "generatedAt": "2026-12-12T08:02:31.664Z",
   "source": "https://webzine.daesoon.org/",
   "category": "대순진리회 춘계체육대회",
   "categoryId": "cat-36df7b98",
@@ -14,11 +14,12 @@
       "issueDateLabel": "대순140년(2010) 6월",
       "webzineId": 139,
       "order": 14,
-      "category": "대순진리회 춘계체육대회",
+      "originalCategory": "대순진리회 춘계체육대회",
       "title": "2010년 대순진리회 춘계체육대회",
       "author": "",
       "summary": "",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=139&menu_no=2240&bno=4030&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=139&menu_no=2240&bno=4030&page=1",
+      "category": "대순진리회 춘계체육대회"
     }
   ]
 }

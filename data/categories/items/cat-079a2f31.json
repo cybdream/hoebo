@@ -1,6 +1,6 @@
 {
   "version": "20261201.0052",
-  "generatedAt": "2026-12-01T00:52:53.072Z",
+  "generatedAt": "2026-12-12T08:02:31.667Z",
   "source": "https://webzine.daesoon.org/",
   "category": "전경 민속자료",
   "categoryId": "cat-079a2f31",
@@ -14,11 +14,12 @@
       "issueDateLabel": "대순139년(2009) 1월",
       "webzineId": 32,
       "order": 27,
-      "category": "전경 민속자료",
+      "originalCategory": "전경 민속자료",
       "title": "바디[筬]",
       "author": "글 교무부",
       "summary": "바디[筬] 글 교무부 “… ‘이 두 줄은 베 짜는 바디와 머리를 빗는 빗과 같으니라’고 일러주셨도다.”(교운 1장 48절) 바디는 베를 만들 때 촘촘한 살의 틈마다 2올씩의 날실[緯絲]을 꿰어서 베의 날을 고르며, 북[梭 : 피륙이 짜지도록 하는 배 ...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=32&menu_no=378&bno=432&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=32&menu_no=378&bno=432&page=1",
+      "category": "전경 민속자료"
     }
   ]
 }

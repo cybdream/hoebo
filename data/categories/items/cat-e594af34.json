@@ -1,10 +1,10 @@
 {
   "version": "20261201.0052",
-  "generatedAt": "2026-12-01T00:52:53.025Z",
+  "generatedAt": "2026-12-12T08:02:31.634Z",
   "source": "https://webzine.daesoon.org/",
   "category": "치성 이야기",
   "categoryId": "cat-e594af34",
-  "articleCount": 11,
+  "articleCount": 20,
   "latestIssueNo": 209,
   "articles": [
     {
@@ -14,11 +14,26 @@
       "issueDateLabel": "대순148년(2018) 8월",
       "webzineId": 248,
       "order": 27,
-      "category": "치성 이야기",
+      "originalCategory": "치성 이야기",
       "title": "말복(末伏)치성",
       "author": "",
       "summary": "말복(末伏)치성 연구원 김오식 말복(末伏)은 1년 중 여름의 무더위가 끝나갈 무렵에 오는 절기로 입추로부터 첫 번째 오는 경일(庚日)이다. 복은 음력 6월에서 7월 사이에 드는데, 초복, 중복, 말복의 삼복이 있다. 즉 태양이 가장 높이 뜨고 낮의 길...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=248&menu_no=4291&bno=7867&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=248&menu_no=4291&bno=7867&page=1",
+      "category": "치성 이야기"
+    },
+    {
+      "id": "w243-b7662-m4187",
+      "issueNo": 204,
+      "issueLabel": "204호",
+      "issueDateLabel": "대순148년(2018) 3월",
+      "webzineId": 243,
+      "order": 26,
+      "originalCategory": "치성이야기",
+      "title": "경칩(驚蟄)치성",
+      "author": "",
+      "summary": "경칩(驚蟄)치성 연구원 김오식 경칩은 우수(雨水)와 춘분(春分) 사이에 있는 절기(節氣)로서 양력으로는 3월 5일 무렵이다. 경칩은 겨울 동안 잠을 자다 어느 순간 깨어나는 개구리와 벌레들을 떠올려 봄에 대한 상상력을 불러일으키는 시기다. 1년 중 새...",
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=243&menu_no=4187&bno=7662&page=1",
+      "category": "치성 이야기"
     },
     {
       "id": "w242-b7618-m4181",
@@ -27,11 +42,26 @@
       "issueDateLabel": "대순148년(2018) 2월",
       "webzineId": 242,
       "order": 21,
-      "category": "치성 이야기",
+      "originalCategory": "치성 이야기",
       "title": "입춘(立春)치성",
       "author": "",
       "summary": "입춘(立春)치성 연구원 김오식 입춘은 대한(大寒)과 우수(雨水) 사이에 있는 절기(節氣)이다. 태양의 황경(黃經) 01 이 315도일 때이고, 농사와 계절에 편리하게 쓰기 위해 양력으로 구분하여 보통 2월 4일경에 해당한다. 입춘은 주로 음력 정월에 ...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=242&menu_no=4181&bno=7618&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=242&menu_no=4181&bno=7618&page=1",
+      "category": "치성 이야기"
+    },
+    {
+      "id": "w179-b5223-m2935",
+      "issueNo": 142,
+      "issueLabel": "142호",
+      "issueDateLabel": "대순143년(2013) 3월",
+      "webzineId": 179,
+      "order": 16,
+      "originalCategory": "치성이야기",
+      "title": "정월 대보름치성",
+      "author": "글 교무부",
+      "summary": "정월 대보름치성 글 교무부 올해의 정월 대보름치성은 양력으로 2월 24일이다. 정월 대보름은 설날, 추석날과 더불어 우리 겨레가 즐겨온 큰 명절 가운데 하나이다. 한자로는 상원(上元), 상원절(上元節), 원소(元宵), 원소절(元宵節)이라고 하며, 줄여...",
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=179&menu_no=2935&bno=5223&page=1",
+      "category": "치성 이야기"
     },
     {
       "id": "w177-b5146-m2895",
@@ -40,11 +70,12 @@
       "issueDateLabel": "대순143년(2013) 1월",
       "webzineId": 177,
       "order": 18,
-      "category": "치성 이야기",
+      "originalCategory": "치성 이야기",
       "title": "금강산 토성수련도장 영대봉안치성",
       "author": "글 교무부",
       "summary": "금강산 토성수련도장 영대봉안치성 글 교무부 다가오는 2013년 1월 24일(陰 12월 13일)은 금강산 토성수련도장 영대봉안치성일이다. 이 도장은 도전님의 분부로 가장 마지막에 건립된 것으로 1995년의 신구간(新舊間) 01 때 공사를 시작하였는데, ...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=177&menu_no=2895&bno=5146&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=177&menu_no=2895&bno=5146&page=1",
+      "category": "치성 이야기"
     },
     {
       "id": "w176-b5121-m2875",
@@ -53,11 +84,12 @@
       "issueDateLabel": "대순142년(2012) 12월",
       "webzineId": 176,
       "order": 16,
-      "category": "치성 이야기",
+      "originalCategory": "치성 이야기",
       "title": "여주본부도장 영대봉안치성",
       "author": "글 교무부",
       "summary": "여주본부도장 영대봉안치성 글 교무부 다가오는 12월 8일(陰 10월 25일)은 여주본부도장 영대봉안치성일이다. 도전님께서는 1969년 6월 중곡동에 중앙본부도장을 건립하셨다. 1972년 3월부터 대순진리의 포덕·교화·수도를 종단 기본사업으로, 구호자선...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=176&menu_no=2875&bno=5121&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=176&menu_no=2875&bno=5121&page=1",
+      "category": "치성 이야기"
     },
     {
       "id": "w176-b5122-m2875",
@@ -66,11 +98,26 @@
       "issueDateLabel": "대순142년(2012) 12월",
       "webzineId": 176,
       "order": 17,
-      "category": "치성 이야기",
+      "originalCategory": "치성 이야기",
       "title": "동지치성",
       "author": "",
       "summary": "동지치성 동지는 24절기 가운데 하나로, 대설과 소한 사이다. 흔히 음력 11월을 동짓달이라 하며, 12월 21일에서 23일 사이에 드는 경우가 보통이다. 동지가 음력 동짓달 초순에 들면 애동지, 중순에 들면 중동지(中冬至), 그믐 무렵에 들면 노동지...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=176&menu_no=2875&bno=5122&page=2"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=176&menu_no=2875&bno=5122&page=2",
+      "category": "치성 이야기"
+    },
+    {
+      "id": "w172-b4988-m2787",
+      "issueNo": 135,
+      "issueLabel": "135호",
+      "issueDateLabel": "대순142년(2012) 8월",
+      "webzineId": 172,
+      "order": 15,
+      "originalCategory": "치성이야기",
+      "title": "입추치성",
+      "author": "글 교무부",
+      "summary": "입추치성 (立秋致誠) 글 교무부 올해의 입추치성은 구천상제님 화천치성과 나흘 간격이어서 모시지 않지만, 입추는 음력으로 6월 20일, 양력으로는 8월 7일 오시(午時)다. 대서(大暑)의 15일 후인데 태양의 황경이 135˚인 날이 입추 입기일(入氣日)...",
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=172&menu_no=2787&bno=4988&page=1",
+      "category": "치성 이야기"
     },
     {
       "id": "w167-b4815-m2686",
@@ -79,11 +126,12 @@
       "issueDateLabel": "대순142년(2012) 3월",
       "webzineId": 167,
       "order": 13,
-      "category": "치성 이야기",
+      "originalCategory": "치성 이야기",
       "title": "도주님 화천치성(道主任 化天致誠)",
       "author": "글 교무부",
       "summary": "도주님 화천치성 (道主任 化天致誠) 글 교무부 상제님으로부터 천부적인 종통계승을 받으신 도주님께서는 50년 공부(工夫) 종필(終畢)의 과정을 마치신 1958년(戊戌年) 4월 24일(陰曆 3월 6일, 64세 시)에 도전님께 유명(遺命)으로 종통(宗統)을...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=167&menu_no=2686&bno=4815&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=167&menu_no=2686&bno=4815&page=1",
+      "category": "치성 이야기"
     },
     {
       "id": "w165-b4782-m2667",
@@ -92,11 +140,12 @@
       "issueDateLabel": "대순142년(2012) 2월",
       "webzineId": 165,
       "order": 16,
-      "category": "치성 이야기",
+      "originalCategory": "치성 이야기",
       "title": "도주님 감오득도치성(道主任 感悟得道致誠)",
       "author": "",
       "summary": "도주님 감오득도치성 (道主任 感悟得道致誠) 글 교무부 상도를 잃은 삼계를 바로잡아 달라는 천지신명들의 호소에 의하여 구천상제님께서 직접 인세에 내려오셔서 상도를 잃은 천지도수를 정리하시고 널리 천하를 구하시려고 해원상생의 도리를 인계에 선포하시어 이에...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=165&menu_no=2667&bno=4782&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=165&menu_no=2667&bno=4782&page=1",
+      "category": "치성 이야기"
     },
     {
       "id": "w164-b4745-m2648",
@@ -105,11 +154,12 @@
       "issueDateLabel": "대순142년(2012) 1월",
       "webzineId": 164,
       "order": 17,
-      "category": "치성 이야기",
+      "originalCategory": "치성 이야기",
       "title": "원단치성",
       "author": "글 교무부",
       "summary": "원단치성 글 교무부 흑룡(黑龍)의 해인 2012년 새해가 밝았다. 음력으로 정월(正月) 초하루는 우리 민족 최대의 명절의 하나인 ‘설날’이다. 전통적으로 농경문화권에 속했던 우리나라는 춘하추동 4계절의 변화에 맞추어 살아왔고, 역법(曆法)이 도입된 이...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=164&menu_no=2648&bno=4745&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=164&menu_no=2648&bno=4745&page=1",
+      "category": "치성 이야기"
     },
     {
       "id": "w163-b4715-m2630",
@@ -118,11 +168,12 @@
       "issueDateLabel": "대순141년(2011) 12월",
       "webzineId": 163,
       "order": 14,
-      "category": "치성 이야기",
+      "originalCategory": "치성 이야기",
       "title": "도주님 탄강치성(道主任 誕降致誠)",
       "author": "글 교무부",
       "summary": "도주님 탄강치성 (道主任 誕降致誠) 글 교무부 오는 12월 28일은 구천상제님(九天上帝任)의 천지공사(天地公事)를 이으신 도주님께서 탄강하신 날이다. 도주님께서는 구한말(舊韓末)인 1895년[乙未年] 12월 4일[陰] 경상남도 함안군 칠서면 회문리 0...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=163&menu_no=2630&bno=4715&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=163&menu_no=2630&bno=4715&page=1",
+      "category": "치성 이야기"
     },
     {
       "id": "w161-b4645-m2594",
@@ -131,11 +182,12 @@
       "issueDateLabel": "대순141년(2011) 10월",
       "webzineId": 161,
       "order": 15,
-      "category": "치성 이야기",
+      "originalCategory": "치성 이야기",
       "title": "구천상제님 강세치성",
       "author": "",
       "summary": "치성 이야기 ① 구천상제님 강세치성 글 교무부 1871년(辛未年) 음력 9월 19일은 상제님께서 강세하신 날이다. 종단에서는 이날을 기념하여 치성을 올리고 있다. 상제님께서는 구천대원조화주신(九天大元造化主神)으로서 삼계대권을 주재하시고 천하를 대순하시...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=161&menu_no=2594&bno=4645&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=161&menu_no=2594&bno=4645&page=1",
+      "category": "치성 이야기"
     },
     {
       "id": "w161-b4646-m2594",
@@ -144,11 +196,96 @@
       "issueDateLabel": "대순141년(2011) 10월",
       "webzineId": 161,
       "order": 16,
-      "category": "치성 이야기",
+      "originalCategory": "치성 이야기",
       "title": "입동(立冬)치성",
       "author": "",
       "summary": "치성 이야기 ② 입동(立冬)치성 글 교무부 당검(唐儉) 01 이 관장하는 입동은 24절기 중 열아홉 번째 절기이다. 과거 중국에서는 입동을 기점으로 5일씩 묶어 초, 중, 말의 삼후(三候)로 삼았다. 초후에는 비로소 물이 얼기 시작하고, 중후에는 처음...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=161&menu_no=2594&bno=4646&page=2"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=161&menu_no=2594&bno=4646&page=2",
+      "category": "치성 이야기"
+    },
+    {
+      "id": "w160-b4609-m2573",
+      "issueNo": 124,
+      "issueLabel": "124호",
+      "issueDateLabel": "대순141년(2011) 9월",
+      "webzineId": 160,
+      "order": 14,
+      "originalCategory": "치성이야기",
+      "title": "추석(秋夕)치성",
+      "author": "글 교무부",
+      "summary": "추석(秋夕)치성 글 교무부 우리나라는 사계절의 변화가 뚜렷하고 농경생활이 중심이었기 때문에 각 시기에 따른 다양한 세시풍속(歲時風俗) 01 들이 있었다. 그중에서 우리 민족의 가장 큰 명절인 추석은 음력 팔월 보름을 일컫는 것으로 중추절(仲秋節), 한...",
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=160&menu_no=2573&bno=4609&page=1",
+      "category": "치성 이야기"
+    },
+    {
+      "id": "w158-b4536-m2527",
+      "issueNo": 122,
+      "issueLabel": "122호",
+      "issueDateLabel": "대순141년(2011) 7월",
+      "webzineId": 158,
+      "order": 13,
+      "originalCategory": "치성이야기",
+      "title": "구천상제님 화천치성",
+      "author": "글 교무부",
+      "summary": "구천상제님 화천치성 글 교무부 음력으로 6월 24일은 인신(人身)으로 강세하신 구천상제님께서 1909년(기유년)에 40년간 순회 주환(巡回周環)하시며 천지공사를 마치시고 화천하신 날이다. 이날을 기념하여 여주본부도장에서는 구천상제님 화천치성을 모시고 ...",
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=158&menu_no=2527&bno=4536&page=1",
+      "category": "치성 이야기"
+    },
+    {
+      "id": "w157-b4488-m2504",
+      "issueNo": 121,
+      "issueLabel": "121호",
+      "issueDateLabel": "대순141년(2011) 6월",
+      "webzineId": 157,
+      "order": 13,
+      "originalCategory": "치성이야기",
+      "title": "하지(夏至)치성",
+      "author": "글 교무부",
+      "summary": "하지(夏至)치성 글 교무부 하지는 24절후의 하나로 망종과 소서 사이에 들며 음력으로는 5월, 양력으로는 주로 6월 22일 무렵이다. 올해는 양력 6월 22일 오전 2시 16분에 하지가 든다. 동지(冬至)에 가장 길었던 밤이 조금씩 짧아지다 이날에 이...",
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=157&menu_no=2504&bno=4488&page=1",
+      "category": "치성 이야기"
+    },
+    {
+      "id": "w156-b4456-m2485",
+      "issueNo": 120,
+      "issueLabel": "120호",
+      "issueDateLabel": "대순141년(2011) 5월",
+      "webzineId": 156,
+      "order": 12,
+      "originalCategory": "치성이야기",
+      "title": "봉천명(奉天命)치성",
+      "author": "글 교무부",
+      "summary": "봉천명(奉天命)치성 글 교무부 1909 년(기유년) 음력 4월 28일은 대순진리회의 창도주(創道主)이신 도주님께서 15세 시에 부친과 함께 고국을 떠나 이국땅 만주(滿洲) 봉천(奉天)지방으로 가신 날이다. 이는 도주님께서 15진주 01 로서 봉천명하시...",
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=156&menu_no=2485&bno=4456&page=1",
+      "category": "치성 이야기"
+    },
+    {
+      "id": "w155-b4427-m2467",
+      "issueNo": 119,
+      "issueLabel": "119호",
+      "issueDateLabel": "대순141년(2011) 4월",
+      "webzineId": 155,
+      "order": 17,
+      "originalCategory": "치성이야기",
+      "title": "‘치성이야기’를 연재하며",
+      "author": "글 교무부",
+      "summary": "‘치성이야기’를 연재하며 글 교무부 시간이 흘러도 치성은 변함없이 중요한 것인데, 현재에 이르러 돌이켜 보면 치성에 임하는 수도인들의 마음가짐이나 정성은 예전만 못하다는 느낌이 든다. 따라서 수도인들이 치성의 중요성을 되짚어 보는 의미로 그달에 드는 ...",
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=155&menu_no=2467&bno=4427&page=1",
+      "category": "치성 이야기"
+    },
+    {
+      "id": "w155-b4428-m2467",
+      "issueNo": 119,
+      "issueLabel": "119호",
+      "issueDateLabel": "대순141년(2011) 4월",
+      "webzineId": 155,
+      "order": 18,
+      "originalCategory": "치성이야기",
+      "title": "입하(立夏)치성",
+      "author": "",
+      "summary": "입하(立夏)치성 입하는 24절후의 하나로 곡우와 소만 사이에 들어 여름이 시작되었음을 알리는 절후이다. ‘보리가 익을 무렵의 서늘한 날씨’라는 뜻의 맥량(麥凉)ㆍ맥추(麥秋)라고도 하며, ‘초여름’이란 뜻의 맹하(孟夏)ㆍ초하(初夏)ㆍ괴하(槐夏)ㆍ유하(維...",
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=155&menu_no=2467&bno=4428&page=2",
+      "category": "치성 이야기"
     }
   ]
 }

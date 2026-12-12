@@ -1,6 +1,6 @@
 {
   "version": "20261201.0052",
-  "generatedAt": "2026-12-01T00:52:53.094Z",
+  "generatedAt": "2026-12-12T08:02:31.707Z",
   "source": "https://webzine.daesoon.org/",
   "category": "담화문",
   "categoryId": "cat-0887b0fd",
@@ -14,11 +14,12 @@
       "issueDateLabel": "대순118년(1988) 10월",
       "webzineId": 114,
       "order": 36,
-      "category": "담화문",
+      "originalCategory": "담화문",
       "title": "담화문",
       "author": "종무원장 경 석 규",
       "summary": "담화문 종무원장 경 석 규 우리 종단 대순진리회는 계속 발전하여 이제는 도인 수가 백만이 훨씬 넘어 전국에 확고한 기반을 구축하였습니다. 그러나 이러한 발전은 결코 저절로 이루어진 것은 아닙니다. 우리 대순진리회 도인들은 그 동안에 많고 크고 작은 외...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=114&menu_no=1769&bno=2141&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=114&menu_no=1769&bno=2141&page=1",
+      "category": "담화문"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "version": "20261201.0052",
-  "generatedAt": "2026-12-01T00:52:53.083Z",
+  "generatedAt": "2026-12-12T08:02:31.679Z",
   "source": "https://webzine.daesoon.org/",
   "category": "신앙의 대상",
   "categoryId": "cat-495c1105",
@@ -14,11 +14,12 @@
       "issueDateLabel": "대순124년(1994) 2월",
       "webzineId": 83,
       "order": 2,
-      "category": "신앙의 대상",
+      "originalCategory": "신앙의 대상",
       "title": "강성상제는 삼라만상을 삼계대권으로 주재하시는 하느님의 존칭",
       "author": "",
       "summary": "신앙(信仰)의 대상(對象) &#8203; 구천응원뇌성보화천존강성상제(九天應元雷聲普化天尊姜聖上帝 ) &#8203; 1. 구천(九天) 구천(九天)이라 함은 전경(典經)에 『…모든 신성(神聖)·불(佛)·보살(菩薩)들이 회집(會集)하여 구천(九天)에 하소연 ...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=83&menu_no=4395&bno=8120&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=83&menu_no=4395&bno=8120&page=1",
+      "category": "신앙의 대상"
     }
   ]
 }

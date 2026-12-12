@@ -17,9 +17,25 @@ export function createViewController(deps) {
     scrollReaderIntoViewIfMobile,
     resetArticleScrollPosition,
     updateQuickNavVisibility,
-    escapeHtml,
-    escapeAttribute
+    syncLocation
   } = deps;
+
+  // KO: HTML 텍스트를 안전하게 이스케이프합니다.
+  // EN: Escape text for safe HTML rendering.
+  function escapeHtml(value) {
+    return String(value ?? "")
+      .replaceAll("&", "&amp;")
+      .replaceAll("<", "&lt;")
+      .replaceAll(">", "&gt;")
+      .replaceAll('"', "&quot;")
+      .replaceAll("'", "&#39;");
+  }
+
+  // KO: 속성 값에 사용할 텍스트를 안전하게 이스케이프합니다.
+  // EN: Escape text for safe HTML attribute usage.
+  function escapeAttribute(value) {
+    return escapeHtml(value);
+  }
 
   // KO: 호수별 상단 네비게이션 표시 여부를 갱신합니다.
   // EN: Update visibility for the issue navigation bar.
@@ -145,11 +161,17 @@ export function createViewController(deps) {
     el.heroMeta.textContent = `${issueCount}개 호, 총 ${totalArticles}개 기사 · 마지막 생성 ${generatedAt}`;
   }
 
+  // KO: "대순148년(2018) 11월"을 "2018년 11월"로 줄여 좁은 선택 상자에서도 잘리지 않게 합니다.
+  // EN: Shorten "대순148년(2018) 11월" to "2018년 11월" so it fits the narrow selector.
+  function shortDateLabel(label) {
+    return String(label || "").replace(/^대순\d+년\s*\((\d{4})\)\s*/, "$1년 ");
+  }
+
   // KO: 호수 선택 박스와 이전/다음 이동을 표시합니다.
   // EN: Render the issue selector and previous/next navigation.
   function renderIssueNav() {
     el.issueSelect.innerHTML = state.issues
-      .map((issue) => `<option value="${escapeAttribute(String(issue.webzineId))}"${String(issue.webzineId) === state.selectedIssueId ? " selected" : ""}>${escapeHtml(issue.issueLabel)} · ${escapeHtml(issue.dateLabel)}</option>`)
+      .map((issue) => `<option value="${escapeAttribute(String(issue.webzineId))}"${String(issue.webzineId) === state.selectedIssueId ? " selected" : ""}>${escapeHtml(issue.issueLabel)} · ${escapeHtml(shortDateLabel(issue.dateLabel))}</option>`)
       .join("");
 
     const idx = state.issues.findIndex((i) => String(i.webzineId) === state.selectedIssueId);
@@ -291,7 +313,12 @@ export function createViewController(deps) {
   // EN: Render article preview rows inside a corner section.
   function renderCornerInlineArticles(cat, container) {
     const PREVIEW_COUNT = 4;
-    const list = state.loadedCategoryArticles.get(cat);
+    const allArticles = state.loadedCategoryArticles.get(cat);
+    // KO: 코너 이름 자체가 검색어와 맞지 않으면 기사 단위로 검색어를 적용합니다.
+    // EN: Apply the query per article unless the corner name itself matches.
+    const list = allArticles && state.query && !cat.toLowerCase().includes(state.query)
+      ? allArticles.filter((article) => article.searchBlob.includes(state.query))
+      : allArticles;
 
     if (!list) {
       container.innerHTML = `<div class="empty-state small">목록을 불러오는 중입니다...</div>`;
@@ -505,11 +532,15 @@ export function createViewController(deps) {
       img.setAttribute("decoding", "async");
     });
 
-    if (isArticleChanged) {
+    // KO: 첫 렌더링에서는 스크롤하지 않습니다. 모바일에서 첫 진입 시 상단 메뉴와 검색창이 가려지는 문제를 막습니다.
+    // EN: Skip on the first render so mobile visitors still see the header and search on load.
+    if (isArticleChanged && state.hasRenderedArticle) {
       resetArticleScrollPositionInternal();
     }
 
     state.lastRenderedArticleId = article.id;
+    state.hasRenderedArticle = true;
+    syncLocation?.();
     updateQuickNavVisibilityInternal();
   }
 

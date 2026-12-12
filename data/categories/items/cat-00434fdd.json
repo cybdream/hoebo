@@ -1,6 +1,6 @@
 {
   "version": "20261201.0052",
-  "generatedAt": "2026-12-01T00:52:53.026Z",
+  "generatedAt": "2026-12-12T08:02:31.635Z",
   "source": "https://webzine.daesoon.org/",
   "category": "만화",
   "categoryId": "cat-00434fdd",
@@ -14,11 +14,12 @@
       "issueDateLabel": "대순148년(2018) 4월",
       "webzineId": 244,
       "order": 29,
-      "category": "만화",
+      "originalCategory": "만화",
       "title": "석가모니(Ⅲ)",
       "author": "",
       "summary": "",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=244&menu_no=4217&bno=7724&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=244&menu_no=4217&bno=7724&page=1",
+      "category": "만화"
     },
     {
       "id": "w242-b7635-m4176",
@@ -27,11 +28,12 @@
       "issueDateLabel": "대순148년(2018) 2월",
       "webzineId": 242,
       "order": 31,
-      "category": "만화",
+      "originalCategory": "만화",
       "title": "석가모니(Ⅱ)",
       "author": "",
       "summary": "",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=242&menu_no=4176&bno=7635&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=242&menu_no=4176&bno=7635&page=1",
+      "category": "만화"
     },
     {
       "id": "w240-b7524-m4133",
@@ -40,11 +42,12 @@
       "issueDateLabel": "대순147년(2017) 12월",
       "webzineId": 240,
       "order": 29,
-      "category": "만화",
+      "originalCategory": "만화",
       "title": "석가모니(Ⅰ)",
       "author": "",
       "summary": "",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=240&menu_no=4133&bno=7524&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=240&menu_no=4133&bno=7524&page=1",
+      "category": "만화"
     },
     {
       "id": "w238-b7443-m4096",
@@ -53,11 +56,12 @@
       "issueDateLabel": "대순147년(2017) 10월",
       "webzineId": 238,
       "order": 23,
-      "category": "만화",
+      "originalCategory": "만화",
       "title": "진시황 (2)",
       "author": "",
       "summary": "",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=238&menu_no=4096&bno=7443&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=238&menu_no=4096&bno=7443&page=1",
+      "category": "만화"
     },
     {
       "id": "w236-b7374-m4056",
@@ -66,11 +70,12 @@
       "issueDateLabel": "대순147년(2017) 8월",
       "webzineId": 236,
       "order": 22,
-      "category": "만화",
+      "originalCategory": "만화",
       "title": "진시황 (1)",
       "author": "",
       "summary": "",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=236&menu_no=4056&bno=7374&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=236&menu_no=4056&bno=7374&page=1",
+      "category": "만화"
     },
     {
       "id": "w234-b7301-m4013",
@@ -79,11 +84,12 @@
       "issueDateLabel": "대순147년(2017) 7월",
       "webzineId": 234,
       "order": 27,
-      "category": "만화",
+      "originalCategory": "만화",
       "title": "증자, 자사 그리고 맹자(5)",
       "author": "",
       "summary": "",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=234&menu_no=4013&bno=7301&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=234&menu_no=4013&bno=7301&page=1",
+      "category": "만화"
     },
     {
       "id": "w232-b7219-m3972",
@@ -92,11 +98,12 @@
       "issueDateLabel": "대순147년(2017) 5월",
       "webzineId": 232,
       "order": 23,
-      "category": "만화",
+      "originalCategory": "만화",
       "title": "증자, 자사 그리고 맹자(4)",
       "author": "",
       "summary": "",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=232&menu_no=3972&bno=7219&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=232&menu_no=3972&bno=7219&page=1",
+      "category": "만화"
     },
     {
       "id": "w230-b7131-m3935",
@@ -105,11 +112,12 @@
       "issueDateLabel": "대순147년(2017) 3월",
       "webzineId": 230,
       "order": 28,
-      "category": "만화",
+      "originalCategory": "만화",
       "title": "증자, 자사 그리고 맹자(3)",
       "author": "",
       "summary": "",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=230&menu_no=3935&bno=7131&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=230&menu_no=3935&bno=7131&page=1",
+      "category": "만화"
     },
     {
       "id": "w228-b7057-m3892",
@@ -118,11 +126,12 @@
       "issueDateLabel": "대순147년(2017) 1월",
       "webzineId": 228,
       "order": 29,
-      "category": "만화",
+      "originalCategory": "만화",
       "title": "증자, 자사 그리고 맹자(2)",
       "author": "",
       "summary": "",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=228&menu_no=3892&bno=7057&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=228&menu_no=3892&bno=7057&page=1",
+      "category": "만화"
     },
     {
       "id": "w226-b6972-m3845",
@@ -131,11 +140,12 @@
       "issueDateLabel": "대순146년(2016) 11월",
       "webzineId": 226,
       "order": 25,
-      "category": "만화",
+      "originalCategory": "만화",
       "title": "증자, 자사 그리고 맹자(1)",
       "author": "",
       "summary": "",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=226&menu_no=3845&bno=6972&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=226&menu_no=3845&bno=6972&page=1",
+      "category": "만화"
     },
     {
       "id": "w224-b6896-m3807",
@@ -144,11 +154,12 @@
       "issueDateLabel": "대순146년(2016) 9월",
       "webzineId": 224,
       "order": 22,
-      "category": "만화",
+      "originalCategory": "만화",
       "title": "손빈(孫&#33231;)",
       "author": "",
       "summary": "",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=224&menu_no=3807&bno=6896&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=224&menu_no=3807&bno=6896&page=1",
+      "category": "만화"
     },
     {
       "id": "w222-b6812-m3766",
@@ -157,11 +168,12 @@
       "issueDateLabel": "대순146년(2016) 7월",
       "webzineId": 222,
       "order": 28,
-      "category": "만화",
+      "originalCategory": "만화",
       "title": "공자(후)",
       "author": "",
       "summary": "",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=222&menu_no=3766&bno=6812&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=222&menu_no=3766&bno=6812&page=1",
+      "category": "만화"
     },
     {
       "id": "w220-b6735-m3720",
@@ -170,11 +182,12 @@
       "issueDateLabel": "대순146년(2016) 5월",
       "webzineId": 220,
       "order": 25,
-      "category": "만화",
+      "originalCategory": "만화",
       "title": "공자(전)",
       "author": "",
       "summary": "",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=220&menu_no=3720&bno=6735&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=220&menu_no=3720&bno=6735&page=1",
+      "category": "만화"
     },
     {
       "id": "w218-b6650-m3680",
@@ -183,11 +196,12 @@
       "issueDateLabel": "대순146년(2016) 3월",
       "webzineId": 218,
       "order": 31,
-      "category": "만화",
+      "originalCategory": "만화",
       "title": "주문왕과 강태공(Ⅱ)",
       "author": "",
       "summary": "주문왕과 강태공(Ⅱ)",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=218&menu_no=3680&bno=6650&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=218&menu_no=3680&bno=6650&page=1",
+      "category": "만화"
     },
     {
       "id": "w216-b6546-m3638",
@@ -196,11 +210,12 @@
       "issueDateLabel": "대순146년(2016) 1월",
       "webzineId": 216,
       "order": 32,
-      "category": "만화",
+      "originalCategory": "만화",
       "title": "주문왕과 강태공(Ⅰ)",
       "author": "",
       "summary": "주문왕과 강태공(Ⅰ)",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=216&menu_no=3638&bno=6546&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=216&menu_no=3638&bno=6546&page=1",
+      "category": "만화"
     },
     {
       "id": "w214-b6462-m3596",
@@ -209,11 +224,12 @@
       "issueDateLabel": "대순145년(2015) 11월",
       "webzineId": 214,
       "order": 26,
-      "category": "만화",
+      "originalCategory": "만화",
       "title": "하걸(夏桀)과 성탕(成湯) 그리고 이윤(伊尹)",
       "author": "",
       "summary": "",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=214&menu_no=3596&bno=6462&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=214&menu_no=3596&bno=6462&page=1",
+      "category": "만화"
     },
     {
       "id": "w212-b6335-m3554",
@@ -222,11 +238,12 @@
       "issueDateLabel": "대순145년(2015) 9월",
       "webzineId": 212,
       "order": 27,
-      "category": "만화",
+      "originalCategory": "만화",
       "title": "우임금 이야기",
       "author": "",
       "summary": "",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=212&menu_no=3554&bno=6335&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=212&menu_no=3554&bno=6335&page=1",
+      "category": "만화"
     },
     {
       "id": "w210-b6260-m3513",
@@ -235,11 +252,12 @@
       "issueDateLabel": "대순145년(2015) 7월",
       "webzineId": 210,
       "order": 25,
-      "category": "만화",
+      "originalCategory": "만화",
       "title": "삼황오제 제순중화",
       "author": "",
       "summary": "",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=210&menu_no=3513&bno=6260&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=210&menu_no=3513&bno=6260&page=1",
+      "category": "만화"
     },
     {
       "id": "w208-b6182-m3471",
@@ -248,11 +266,12 @@
       "issueDateLabel": "대순145년(2015) 5월",
       "webzineId": 208,
       "order": 26,
-      "category": "만화",
+      "originalCategory": "만화",
       "title": "삼황오제 제곡고신과 제요도당",
       "author": "",
       "summary": "삼황오제 제곡고신과 제요도당 글·그림 최의중",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=208&menu_no=3471&bno=6182&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=208&menu_no=3471&bno=6182&page=1",
+      "category": "만화"
     },
     {
       "id": "w206-b6090-m3426",
@@ -261,11 +280,12 @@
       "issueDateLabel": "대순145년(2015) 3월",
       "webzineId": 206,
       "order": 31,
-      "category": "만화",
+      "originalCategory": "만화",
       "title": "삼황오제 소호금천과 전욱고양",
       "author": "",
       "summary": "삼황오제 소호금천과 전욱고양 글·그림 최의중",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=206&menu_no=3426&bno=6090&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=206&menu_no=3426&bno=6090&page=1",
+      "category": "만화"
     },
     {
       "id": "w204-b6017-m3388",
@@ -274,11 +294,12 @@
       "issueDateLabel": "대순145년(2015) 1월",
       "webzineId": 204,
       "order": 23,
-      "category": "만화",
+      "originalCategory": "만화",
       "title": "삼황오제 염제신농과 황제헌원",
       "author": "",
       "summary": "",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=204&menu_no=3388&bno=6017&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=204&menu_no=3388&bno=6017&page=1",
+      "category": "만화"
     },
     {
       "id": "w201-b5897-m3330",
@@ -287,11 +308,12 @@
       "issueDateLabel": "대순144년(2014) 10월",
       "webzineId": 201,
       "order": 29,
-      "category": "만화",
+      "originalCategory": "만화",
       "title": "삼황오제 태호복희씨 편",
       "author": "",
       "summary": "",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=201&menu_no=3330&bno=5897&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=201&menu_no=3330&bno=5897&page=1",
+      "category": "만화"
     },
     {
       "id": "w198-b5800-m3271",
@@ -300,11 +322,12 @@
       "issueDateLabel": "대순144년(2014) 8월",
       "webzineId": 198,
       "order": 22,
-      "category": "만화",
+      "originalCategory": "만화",
       "title": "여동빈 이야기(후편)",
       "author": "",
       "summary": "여동빈 이야기(후편)",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=198&menu_no=3271&bno=5800&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=198&menu_no=3271&bno=5800&page=1",
+      "category": "만화"
     },
     {
       "id": "w197-b5757-m3252",
@@ -313,11 +336,12 @@
       "issueDateLabel": "대순144년(2014) 7월",
       "webzineId": 197,
       "order": 21,
-      "category": "만화",
+      "originalCategory": "만화",
       "title": "여동빈 이야기(전편)",
       "author": "",
       "summary": "여동빈 이야기(전편)",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=197&menu_no=3252&bno=5757&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=197&menu_no=3252&bno=5757&page=1",
+      "category": "만화"
     },
     {
       "id": "w196-b5726-m3236",
@@ -326,11 +350,12 @@
       "issueDateLabel": "대순144년(2014) 6월",
       "webzineId": 196,
       "order": 25,
-      "category": "만화",
+      "originalCategory": "만화",
       "title": "금산사미륵전과 진표율사",
       "author": "",
       "summary": "금산사미륵전과 진표율사 글·그림 최의중",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=196&menu_no=3236&bno=5726&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=196&menu_no=3236&bno=5726&page=1",
+      "category": "만화"
     },
     {
       "id": "w192-b5660-m3189",
@@ -339,11 +364,12 @@
       "issueDateLabel": "대순144년(2014) 4월",
       "webzineId": 192,
       "order": 20,
-      "category": "만화",
+      "originalCategory": "만화",
       "title": "치우와 황제",
       "author": "",
       "summary": "치우와 황제 글·그림 최의중",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=192&menu_no=3189&bno=5660&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=192&menu_no=3189&bno=5660&page=1",
+      "category": "만화"
     }
   ]
 }

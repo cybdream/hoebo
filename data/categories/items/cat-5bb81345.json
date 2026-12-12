@@ -1,6 +1,6 @@
 {
   "version": "20261201.0052",
-  "generatedAt": "2026-12-01T00:52:53.066Z",
+  "generatedAt": "2026-12-12T08:02:31.662Z",
   "source": "https://webzine.daesoon.org/",
   "category": "설문조사",
   "categoryId": "cat-5bb81345",
@@ -14,11 +14,12 @@
       "issueDateLabel": "대순141년(2011) 1월",
       "webzineId": 152,
       "order": 23,
-      "category": "설문조사",
+      "originalCategory": "설문조사",
       "title": "2010년 대순회보, 어떻게 보셨습니까?",
       "author": "",
       "summary": "설문조사 2010년 대순회보, 어떻게 보셨습니까? 교무부에서는 2011년에는 보다 알차고 실질적인 도움을 줄 수 있는 내용으로 거듭나기 위해 2010년 12월 9일부터 2011년 1월 9일까지 독자 여러분을 대상으로 ‘회보 선호도 조사’를 실시하였습니...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=152&menu_no=2414&bno=4311&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=152&menu_no=2414&bno=4311&page=1",
+      "category": "설문조사"
     }
   ]
 }

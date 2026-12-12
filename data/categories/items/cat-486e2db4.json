@@ -1,6 +1,6 @@
 {
   "version": "20261201.0052",
-  "generatedAt": "2026-12-01T00:52:53.105Z",
+  "generatedAt": "2026-12-12T08:02:31.715Z",
   "source": "https://webzine.daesoon.org/",
   "category": "대순진리회의 상생운동",
   "categoryId": "cat-486e2db4",
@@ -14,11 +14,12 @@
       "issueDateLabel": "대순113년(1983) 7월",
       "webzineId": 123,
       "order": 15,
-      "category": "대순진리회의 상생운동",
+      "originalCategory": "대순진리회의 상생운동",
       "title": "대순진리회의 相生운동",
       "author": "",
       "summary": "대순진리회의 相生운동 대순진리회는 이런 活動을 하고 있다 고등학교 설립추진...사회교육에 이바지 국리민복에 입박, 복지사업을 다양히 상생의 실천운동을 신앙적 생활화로 ▲ 남·여도인의 교화장면 종교의 본질은 구제신앙에 있다. 그것의 구체화는 민생을 구호...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=123&menu_no=1892&bno=1231&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=123&menu_no=1892&bno=1231&page=1",
+      "category": "대순진리회의 상생운동"
     }
   ]
 }

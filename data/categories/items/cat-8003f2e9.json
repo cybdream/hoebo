@@ -1,6 +1,6 @@
 {
   "version": "20261201.0052",
-  "generatedAt": "2026-12-01T00:52:53.083Z",
+  "generatedAt": "2026-12-12T08:02:31.679Z",
   "source": "https://webzine.daesoon.org/",
   "category": "제주도연수",
   "categoryId": "cat-8003f2e9",
@@ -14,11 +14,12 @@
       "issueDateLabel": "대순124년(1994) 6월",
       "webzineId": 82,
       "order": 7,
-      "category": "제주도연수",
+      "originalCategory": "제주도연수",
       "title": "제주도연수 소감문",
       "author": "조 은 희 <평도인 · 잠실 2방면>",
       "summary": "제주도연수 소감문 조 은 희 <평도인 · 잠실 2방면> 제주도 연수는 대전환의 계기가 되었다. 오전에는 교화를 듣고 오후에는 제주도에 주요명승지를 관람했다. 제주도 이곳 저곳을 돌아다니면서 보고 깨달은 것도 많지만 백 명이 넘는 개개인이 한 몸이 되어...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=82&menu_no=1361&bno=3059&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=82&menu_no=1361&bno=3059&page=1",
+      "category": "제주도연수"
     },
     {
       "id": "w82-b8116-m1361",
@@ -27,11 +28,12 @@
       "issueDateLabel": "대순124년(1994) 6월",
       "webzineId": 82,
       "order": 8,
-      "category": "제주도연수",
+      "originalCategory": "제주도연수",
       "title": "濟州島 연수",
       "author": "",
       "summary": "",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=82&menu_no=1361&bno=8116&page=2"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=82&menu_no=1361&bno=8116&page=2",
+      "category": "제주도연수"
     }
   ]
 }

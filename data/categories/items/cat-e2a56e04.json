@@ -1,6 +1,6 @@
 {
   "version": "20261201.0052",
-  "generatedAt": "2026-12-01T00:52:53.067Z",
+  "generatedAt": "2026-12-12T08:02:31.663Z",
   "source": "https://webzine.daesoon.org/",
   "category": "기획연재-숨겨진 이야기(결의편)",
   "categoryId": "cat-e2a56e04",
@@ -14,11 +14,12 @@
       "issueDateLabel": "대순140년(2010) 9월",
       "webzineId": 143,
       "order": 20,
-      "category": "기획연재-숨겨진 이야기(결의편)",
+      "originalCategory": "기획연재-숨겨진 이야기(결의편)",
       "title": "금강석 같은 충의(忠義)의 얼, 적을 감동시키다",
       "author": "글 교무부",
       "summary": "금강석 같은 충의(忠義)의 얼, 적을 감동시키다 글 교무부 역사의 어둠이 깊을수록 그 길을 비추는 별빛은 더 깊고 밝은 법이다. 올해로 국권 피탈 100주년을 맞은 이 때, 그 빛에 대한 새삼스런 그리움은 잊혀가는 우리 마음의 충의(忠義)에 대한 진한...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=143&menu_no=2325&bno=4169&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=143&menu_no=2325&bno=4169&page=1",
+      "category": "기획연재-숨겨진 이야기(결의편)"
     }
   ]
 }

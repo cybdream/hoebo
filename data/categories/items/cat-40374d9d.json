@@ -1,6 +1,6 @@
 {
   "version": "20261201.0052",
-  "generatedAt": "2026-12-01T00:52:53.084Z",
+  "generatedAt": "2026-12-12T08:02:31.690Z",
   "source": "https://webzine.daesoon.org/",
   "category": "대순진리회",
   "categoryId": "cat-40374d9d",
@@ -14,11 +14,12 @@
       "issueDateLabel": "대순123년(1993) 7월",
       "webzineId": 86,
       "order": 2,
-      "category": "대순진리회",
+      "originalCategory": "대순진리회",
       "title": "대순진리회(大巡眞理會)",
       "author": "",
       "summary": "대순진리회 (大巡眞理會) 대순(大巡)이 원(圓)이며 원(圓)이 무극(無極)이고 무극(無極)이 곧 태극(太極)이라. 우주(宇宙)가 우주된 본연(本然)의 법칙(法則)은 그 신비(神秘)의 묘(妙)함이 태극에 재(在)한바 태극은 외차무극(外此無極)하고 유일무...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=86&menu_no=1404&bno=3208&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=86&menu_no=1404&bno=3208&page=1",
+      "category": "대순진리회"
     }
   ]
 }

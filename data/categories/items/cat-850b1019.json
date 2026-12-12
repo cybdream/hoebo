@@ -1,6 +1,6 @@
 {
   "version": "20261201.0052",
-  "generatedAt": "2026-12-01T00:52:53.059Z",
+  "generatedAt": "2026-12-12T08:02:31.654Z",
   "source": "https://webzine.daesoon.org/",
   "category": "참관기(학술대회)",
   "categoryId": "cat-850b1019",
@@ -14,11 +14,12 @@
       "issueDateLabel": "대순142년(2012) 9월",
       "webzineId": 173,
       "order": 20,
-      "category": "참관기(학술대회)",
+      "originalCategory": "참관기(학술대회)",
       "title": "제3회 동아시아 도문화 국제학술대회를 다녀와서",
       "author": "연구위원 박인규",
       "summary": "제3회 동아시아 도문화 국제학술대회를 다녀와서 연구위원 박인규 제3회 동아시아 도문화 국제학술대회가 7월 7일 북경대에서 열렸다. 한국, 중국, 일본의 3개국 학자들이 한 자리에 모여 동아시아의 문화의 공통 분모인 ‘도(道)’의 사상에 대해 학술교류를...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=173&menu_no=2815&bno=5028&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=173&menu_no=2815&bno=5028&page=1",
+      "category": "참관기(학술대회)"
     }
   ]
 }

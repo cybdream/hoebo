@@ -1,6 +1,6 @@
 {
   "version": "20261201.0052",
-  "generatedAt": "2026-12-01T00:52:53.104Z",
+  "generatedAt": "2026-12-12T08:02:31.714Z",
   "source": "https://webzine.daesoon.org/",
   "category": "종단 3대사업",
   "categoryId": "cat-bc6241d2",
@@ -14,11 +14,12 @@
       "issueDateLabel": "대순114년(1984) 6월",
       "webzineId": 122,
       "order": 12,
-      "category": "종단 3대사업",
+      "originalCategory": "종단 3대사업",
       "title": "相生운동이 뿌리 내린다",
       "author": "",
       "summary": "相生운동이 뿌리 내린다 사회속에 장착하는 종단 3대사업 “나라를 이롭게 겨레를 복되게” 상생사상의 신앙실천으로 보답 종단 에산70% 3대복지사업에 들여 83년 기본사업실적 한 종교가 단체로서 형성되어 존재하게되면 의례히 그 신앙의 실천이 있어야 한다....",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=122&menu_no=1871&bno=1116&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=122&menu_no=1871&bno=1116&page=1",
+      "category": "종단 3대사업"
     }
   ]
 }

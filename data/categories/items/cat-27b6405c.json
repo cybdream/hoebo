@@ -1,6 +1,6 @@
 {
   "version": "20261201.0052",
-  "generatedAt": "2026-12-01T00:52:53.087Z",
+  "generatedAt": "2026-12-12T08:02:31.694Z",
   "source": "https://webzine.daesoon.org/",
   "category": "고전성구",
   "categoryId": "cat-27b6405c",
@@ -14,11 +14,12 @@
       "issueDateLabel": "대순121년(1991) 10월",
       "webzineId": 96,
       "order": 25,
-      "category": "고전성구",
+      "originalCategory": "고전성구",
       "title": "이제삼왕지도 본어심(二帝三王之道 本於心)",
       "author": "<연구실>",
       "summary": "이제삼왕지도 본어심(二帝三王之道 本於心) 天은 마음의 유래(由來)한 곳이요. 民은 마음의 베푸는 것을 삼가함이라. <연구실> 『상제께서 항상 말씀하시기를 서전(書傳) 서문을 많이 읽으면 도에 통하고… 」하셨느니라. 상제의 부친께서는 말씀하신 대로 많이...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=96&menu_no=1546&bno=3158&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=96&menu_no=1546&bno=3158&page=1",
+      "category": "고전성구"
     }
   ]
 }

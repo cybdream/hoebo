@@ -1,6 +1,6 @@
 {
   "version": "20261201.0052",
-  "generatedAt": "2026-12-01T00:52:53.084Z",
+  "generatedAt": "2026-12-12T08:02:31.680Z",
   "source": "https://webzine.daesoon.org/",
   "category": "도장성화",
   "categoryId": "cat-19135d61",
@@ -14,11 +14,12 @@
       "issueDateLabel": "대순123년(1993) 9월",
       "webzineId": 85,
       "order": 24,
-      "category": "도장성화",
+      "originalCategory": "도장성화",
       "title": "상호이해",
       "author": "",
       "summary": "",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=85&menu_no=4424&bno=8172&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=85&menu_no=4424&bno=8172&page=1",
+      "category": "도장성화"
     },
     {
       "id": "w86-b8174-m4426",
@@ -27,11 +28,12 @@
       "issueDateLabel": "대순123년(1993) 7월",
       "webzineId": 86,
       "order": 11,
-      "category": "도장성화",
+      "originalCategory": "도장성화",
       "title": "소지황금출",
       "author": "",
       "summary": "▲ 掃地黃金出",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=86&menu_no=4426&bno=8174&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=86&menu_no=4426&bno=8174&page=1",
+      "category": "도장성화"
     }
   ]
 }

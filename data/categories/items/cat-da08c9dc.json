@@ -1,10 +1,10 @@
 {
   "version": "20261201.0052",
-  "generatedAt": "2026-12-01T00:52:53.015Z",
+  "generatedAt": "2026-12-12T08:02:31.619Z",
   "source": "https://webzine.daesoon.org/",
   "category": "문화 산책",
   "categoryId": "cat-da08c9dc",
-  "articleCount": 3,
+  "articleCount": 4,
   "latestIssueNo": 263,
   "articles": [
     {
@@ -14,11 +14,12 @@
       "issueDateLabel": "대순152년(2022) 12월",
       "webzineId": 307,
       "order": 17,
-      "category": "문화 산책",
+      "originalCategory": "문화 산책",
       "title": "『전경』 속 동물, 고양이",
       "author": "교무부 주소연",
       "summary": "『전경』 속 동물, 고양이 교무부 주소연 어느 때 고양이를 보시고 嘴力未穩全信母 卵心常在不驚人 (취력미온전신모 난심상재불경인) 身來城國三千里 眼辨西天十二時 (신래성국삼천리 안변서천십이시) 라고 지으셨도다. (행록 3장 43절) 『전경』에는 상제님께서 ...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=307&menu_no=5159&bno=9543&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=307&menu_no=5159&bno=9543&page=1",
+      "category": "문화 산책"
     },
     {
       "id": "w294-b9250-m4992",
@@ -27,11 +28,12 @@
       "issueDateLabel": "대순151년(2021) 12월",
       "webzineId": 294,
       "order": 20,
-      "category": "문화 산책",
+      "originalCategory": "문화 산책",
       "title": "오징어 게임의 세계적 유행을 바라보며",
       "author": "교무부 주소연",
       "summary": "오징어 게임의 세계적 유행을 바라보며 교무부 주소연 한국형 서바이벌게임 드라마 《오징어 게임》이 지난 9월 넷플릭스에서 공개된 후 전 세계가 말 그대로 ‘오징어 게임 열풍’에 빠졌다. 넷플릭스 사상 한 콘텐츠가 전 세계에서 1위를 달성한 것은 《오징어...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=294&menu_no=4992&bno=9250&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=294&menu_no=4992&bno=9250&page=1",
+      "category": "문화 산책"
     },
     {
       "id": "w287-b9092-m4901",
@@ -40,11 +42,26 @@
       "issueDateLabel": "대순151년(2021) 5월",
       "webzineId": 287,
       "order": 12,
-      "category": "문화 산책",
+      "originalCategory": "문화 산책",
       "title": "소와 목동",
       "author": "교무부 주소연",
       "summary": "소와 목동 교무부 주소연 2021년 신축년은 ‘소’의 해이다. 소는 대순진리회 도인들에게 남다른 의미가 있다. 도장 참배를 가면 언제나 보게 되는 「심우도(尋牛圖)」에서 소는 1년 12월 ‘도’이며 우리가 수도를 통해 궁극적으로 합일되어야 할 상징적 ...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=287&menu_no=4901&bno=9092&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=287&menu_no=4901&bno=9092&page=1",
+      "category": "문화 산책"
+    },
+    {
+      "id": "w286-b9075-m4890",
+      "issueNo": 242,
+      "issueLabel": "242호",
+      "issueDateLabel": "대순151년(2021) 4월",
+      "webzineId": 286,
+      "order": 14,
+      "originalCategory": "문화산책",
+      "title": "영화 《미나리》에 나타난 아름다운 화합",
+      "author": "교무부 주소연",
+      "summary": "영화 《미나리》에 나타난 아름다운 화합 교무부 주소연 최근 영화 《미나리》가 세계적인 영화상을 휩쓸며 작년의 《기생충》 이후 한국문화의 힘을 다시 한번 전 세계에 알리고 있다. 《미나리》는 한국인을 다룬 영화지만 사실 한국 영화는 아니다. 브래드 피트...",
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=286&menu_no=4890&bno=9075&page=1",
+      "category": "문화 산책"
     }
   ]
 }

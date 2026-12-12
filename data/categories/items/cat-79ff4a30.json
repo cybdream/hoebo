@@ -1,6 +1,6 @@
 {
   "version": "20261201.0052",
-  "generatedAt": "2026-12-01T00:52:53.024Z",
+  "generatedAt": "2026-12-12T08:02:31.632Z",
   "source": "https://webzine.daesoon.org/",
   "category": "상생포럼 홍보",
   "categoryId": "cat-79ff4a30",
@@ -14,11 +14,12 @@
       "issueDateLabel": "대순148년(2018) 10월",
       "webzineId": 250,
       "order": 21,
-      "category": "상생포럼 홍보",
+      "originalCategory": "상생포럼 홍보",
       "title": "제2회 세계상생포럼 국제학술대회",
       "author": "",
       "summary": "제2회 세계상생포럼 국제학술대회 ◆ 주 제 : 지상천국을 향하여-대순사상과 인간 그리고 미래 ◆ 일 정 : 10월 20일(토)~21일(일) ◆ 장 소 : 대진대학교 중앙도서관 6층 / 대진교육관 2층 ◆ 주 최 : 대순사상학술원 ◆ 참 가 : 15개국...",
-      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=250&menu_no=4325&bno=7943&page=1"
+      "sourceUrl": "https://webzine.daesoon.org/board/readcnt.asp?webzine=250&menu_no=4325&bno=7943&page=1",
+      "category": "상생포럼 홍보"
     }
   ]
 }
