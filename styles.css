@@ -144,6 +144,10 @@ button.hero-link {
   border-radius: 14px;
 }
 
+.mobile-issue-nav-slot {
+  display: none;
+}
+
 .mobile-issue-toggle {
   display: none;
   width: 100%;
@@ -859,6 +863,14 @@ button.hero-link {
 
   .left-panel {
     display: none;
+  }
+
+  .mobile-issue-nav-slot {
+    display: block;
+  }
+
+  .mobile-issue-nav-slot .issue-nav {
+    margin: 10px 0 0;
   }
 
   .left-panel.is-open {
