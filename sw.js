@@ -7,7 +7,7 @@
 // [EN] Service worker: makes the viewer installable and lets pages/articles already seen open offline.
 //      App shell and data are both network-first so deploys and the daily data update are never hidden behind a stale cache.
 //      Cross-origin requests (images, web fonts) are not intercepted. Bump CACHE_VERSION when the shell file list changes.
-const CACHE_VERSION = "v1";
+const CACHE_VERSION = "v2";
 const SHELL_CACHE = `hoebo-shell-${CACHE_VERSION}`;
 const DATA_CACHE = `hoebo-data-${CACHE_VERSION}`;
 const DATA_CACHE_LIMIT = 80;
@@ -22,6 +22,9 @@ const SHELL_FILES = [
   "styles.css",
   "manifest.webmanifest",
   "assets/daesoon-logo-transparent.png",
+  "assets/favicon-32.png",
+  "assets/favicon-48.png",
+  "assets/favicon-96.png",
   "assets/icon-192.png",
   "assets/icon-512.png",
   "assets/apple-touch-icon.png"
