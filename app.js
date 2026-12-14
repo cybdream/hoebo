@@ -221,9 +221,29 @@ async function copyCurrentLink() {
   }, 1500);
 }
 
+// [KO] 모바일에서는 호수 선택(◀ 호수 ▶)을 접힌 목록 패널 밖, 검색창 아래로 옮겨 항상 보이게 합니다.
+// [EN] On mobile, move the issue picker out of the collapsed list panel so it stays visible.
+function bindMobileIssueNavPlacement() {
+  const slot = document.querySelector("#mobileIssueNavSlot");
+  const home = el.issueNav.parentElement;
+  if (!slot || !home) return;
+  const media = window.matchMedia("(max-width: 1100px)");
+  const place = () => {
+    if (media.matches) {
+      slot.append(el.issueNav);
+    } else {
+      home.prepend(el.issueNav);
+    }
+  };
+  place();
+  media.addEventListener("change", place);
+}
+
 // [KO] 화면 상호작용 이벤트를 한 곳에서 연결합니다.
 // [EN] Binds all UI interaction events in one place.
 function bindEvents() {
+  bindMobileIssueNavPlacement();
+
   el.mobileIssuePanelToggle.addEventListener("click", () => {
     setMobileIssuePanelOpen(!state.isMobileIssuePanelOpen);
   });
